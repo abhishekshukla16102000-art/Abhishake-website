@@ -63,11 +63,8 @@ export default function Navigation() {
           <img
             src="/sps-nexus-tech-private-limited-logo.webp"
             alt="SPS Nexus Tech Private Limited"
-            className="h-[68px] w-[118px] object-contain sm:h-[78px] sm:w-[140px]"
+            className="h-[96px] w-[144px] object-contain sm:h-[112px] sm:w-[168px] lg:h-[128px] lg:w-[192px]"
           />
-          <span className="hidden text-sm font-semibold tracking-tight text-slate-900 transition-colors group-hover:text-[#0284c7] sm:block">
-            Abhishek Shukla
-          </span>
         </a>
 
         {/* Desktop Links */}
