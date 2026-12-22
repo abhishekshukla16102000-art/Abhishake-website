@@ -130,9 +130,9 @@ export default function CustomerSupportOutsourcingPage() {
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-5 sm:px-8">
           <Link href="/" className="inline-flex items-center" aria-label="SPS Nexus Tech home">
             <img
-              src="/sps-nexus-tech-official-logo.png"
-              alt="SPS Nexus Tech"
-              className="h-12 w-auto max-w-[220px] object-contain"
+              src="/sps-nexus-tech-approved-logo.webp"
+              alt="SPS Nexus Tech Private Limited"
+              className="block h-auto w-[104px] max-w-[calc(100vw-190px)] object-contain sm:w-[120px]"
             />
           </Link>
           <a
@@ -275,11 +275,11 @@ export default function CustomerSupportOutsourcingPage() {
         <div className="mx-auto flex max-w-6xl flex-col justify-between gap-4 text-sm text-slate-500 sm:flex-row sm:items-center">
           <div className="flex flex-col gap-2">
             <img
-              src="/sps-nexus-tech-official-logo.png"
-              alt="SPS Nexus Tech"
-              className="h-10 w-auto max-w-[190px] object-contain"
+              src="/sps-nexus-tech-approved-logo.webp"
+              alt="SPS Nexus Tech Private Limited"
+              className="block h-auto w-[90px] object-contain"
             />
-            <p>© {new Date().getFullYear()} SPS Nexus Tech</p>
+            <p>© {new Date().getFullYear()} SPS Nexus Tech Pvt. Ltd.</p>
           </div>
           <div className="flex gap-5">
             <Link href="/privacy" className="hover:text-slate-900">Privacy</Link>
