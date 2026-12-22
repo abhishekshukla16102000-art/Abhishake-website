@@ -63,7 +63,7 @@ export default function Navigation() {
           <img
             src="/sps-nexus-tech-approved-logo.webp"
             alt="SPS Nexus Tech Private Limited"
-            className="block h-auto w-[220px] max-w-[calc(100vw-84px)] object-contain sm:w-[230px] lg:w-[220px] xl:w-[240px]"
+            className="block h-auto w-[126px] max-w-[calc(100vw-84px)] object-contain sm:w-[142px] lg:w-[150px] xl:w-[160px]"
           />
         </a>
 
