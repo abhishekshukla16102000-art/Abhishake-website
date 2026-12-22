@@ -52,9 +52,9 @@ export default function Navigation() {
   };
 
   return (
-    <nav className="fixed inset-x-0 top-0 z-50 border-b border-slate-200 bg-white/95 py-2 shadow-sm backdrop-blur-md">
+    <nav className="fixed inset-x-0 top-0 z-50 border-b border-slate-200 bg-white/95 py-1.5 shadow-sm backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 sm:gap-4 sm:px-6">
-        {/* Small, proportional brand mark keeps the navigation visually balanced. */}
+        {/* Larger responsive brand mark keeps the full company name legible. */}
         <a
           href="#home"
           onClick={(e) => handleLinkClick(e, "#home")}
@@ -63,7 +63,7 @@ export default function Navigation() {
           <img
             src="/sps-nexus-tech-private-limited-logo.webp"
             alt="SPS Nexus Tech Private Limited"
-            className="h-[60px] w-[90px] object-contain sm:h-[66px] sm:w-[99px]"
+            className="h-[68px] w-[118px] object-contain sm:h-[78px] sm:w-[140px]"
           />
           <span className="hidden text-sm font-semibold tracking-tight text-slate-900 transition-colors group-hover:text-[#0284c7] sm:block">
             Abhishek Shukla
