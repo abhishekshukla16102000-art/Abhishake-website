@@ -103,13 +103,13 @@ export function Hero() {
             </div>
             <div className="border-t border-white/10 bg-gradient-to-br from-slate-900 via-slate-900 to-slate-800 p-6 sm:p-7">
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-sky-300">
-                Your consulting partner
+                Founder · MD & CEO
               </p>
               <h2 className="mt-2 text-2xl font-semibold tracking-tight text-white sm:text-3xl">
                 Abhishek Shukla
               </h2>
               <p className="mt-2 text-sm leading-6 text-slate-300">
-                Customer experience, operations improvement, and practical AI adoption.
+                Founder, MD & CEO of SPS Nexus Tech Private Limited.
               </p>
             </div>
           </div>

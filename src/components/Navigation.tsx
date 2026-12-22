@@ -61,9 +61,9 @@ export default function Navigation() {
           className="group z-50 flex shrink-0 items-center gap-2"
         >
           <img
-            src="/sps-nexus-tech-official-logo.png"
-            alt="SPS Nexus Tech"
-            className="h-[48px] w-[68px] object-contain sm:h-[54px] sm:w-[76px]"
+            src="/sps-nexus-tech-private-limited-logo.webp"
+            alt="SPS Nexus Tech Private Limited"
+            className="h-[60px] w-[90px] object-contain sm:h-[66px] sm:w-[99px]"
           />
           <span className="hidden text-sm font-semibold tracking-tight text-slate-900 transition-colors group-hover:text-[#0284c7] sm:block">
             Abhishek Shukla

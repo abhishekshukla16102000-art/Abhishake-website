@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: 'Abhishek Shukla',
-  role: 'CX & AI Leader | Consultant | Project Leader | Author',
+  role: 'Founder, MD & CEO of SPS Nexus Tech Private Limited',
   email: 'abhishek@iabhishekshukla.com',
   phone: '+91 8860220070',
   location: 'Delhi, India (Global Remote)',
@@ -20,7 +20,7 @@ export const siteConfig = {
   hero: {
     greeting: '',
     name: 'Abhishek Shukla',
-    subtitle: 'CX & AI Leader | Consultant | Project Leader | Author',
+    subtitle: 'Founder, MD & CEO of SPS Nexus Tech Private Limited',
     headline: 'Better customer experiences. Smarter operations. Practical AI.',
     supporting: 'I help organizations improve customer support, streamline workflows, and identify where AI can genuinely help their teams. We start with the business problem and choose the right solution based on your needs.',
     cta1: { text: 'Discuss a Business Challenge', href: '#contact' },
