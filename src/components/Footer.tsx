@@ -67,7 +67,7 @@ export default function Footer() {
         </div>
 
         <div className="pt-8 border-t border-slate-800 text-sm text-slate-500 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p>&copy; {currentYear} {siteConfig.name}. All rights reserved.</p>
+          <p>&copy; {currentYear} SPS Nexus Tech Pvt. Ltd. All rights reserved.</p>
           <p>{siteConfig.location}</p>
         </div>
       </div>
