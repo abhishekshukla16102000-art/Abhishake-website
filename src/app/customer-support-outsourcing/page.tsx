@@ -278,7 +278,7 @@ export default function CustomerSupportOutsourcingPage() {
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-sky-700">Corporate information</p>
               <h2 className="mt-2 text-lg font-semibold text-slate-950">SPS Nexus Tech Private Limited</h2>
               <p className="mt-1 text-sm leading-6 text-slate-600">CIN: U82200DL2026PTC473526 <span className="mx-1 text-slate-400">•</span> Incorporated: 21 December 2026</p>
-              <p className="mt-1 text-sm leading-6 text-slate-600">Registered office: T-Hut-1, Opp. C-1-132, Lajpat Nagar-I, New Delhi, Delhi 110024, India</p>
+              <p className="mt-1 text-sm leading-6 text-slate-600">Location: New Delhi, Delhi</p>
             </div>
             <a
               href="https://companies.dubleu.co/company/sps-nexus-tech-private-limited-U82200DL2026PTC473526"
