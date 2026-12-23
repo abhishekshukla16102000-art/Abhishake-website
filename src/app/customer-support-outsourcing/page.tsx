@@ -304,10 +304,10 @@ export default function CustomerSupportOutsourcingPage() {
                 <img
                   src="/images/abhishek-shukla-leadership-full.webp"
                   alt="Abhishek Shukla, Founder, Director and CEO of SPS Nexus Tech"
-                  width={848}
-                  height={1264}
+                  width={384}
+                  height={426}
                   loading="lazy"
-                  className="h-40 w-36 shrink-0 rounded-xl border border-white/10 bg-white/[0.03] object-cover object-center"
+                  className="h-40 w-36 shrink-0 rounded-xl border border-white/10 bg-white/[0.03] object-contain object-center"
                 />
                 <div className="flex min-w-0 flex-1 flex-col justify-center">
                   <h3 className="text-lg font-semibold leading-tight text-white sm:text-xl">Abhishek Shukla</h3>
