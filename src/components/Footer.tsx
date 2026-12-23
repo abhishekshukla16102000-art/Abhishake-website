@@ -21,7 +21,7 @@ export default function Footer() {
                 CIN: U82200DL2026PTC473526 <span className="mx-2 text-slate-600">•</span> Incorporated: 21 December 2026
               </p>
               <p className="mt-1 text-sm text-slate-400">
-                Registered office: T-Hut-1, Opp. C-1-132, Lajpat Nagar-I, New Delhi, Delhi 110024, India
+                Location: New Delhi, Delhi
               </p>
             </div>
             <a
