@@ -132,7 +132,7 @@ export default function CustomerSupportOutsourcingPage() {
             <img
               src="/sps-nexus-tech-approved-logo.webp"
               alt="SPS Nexus Tech Private Limited"
-              className="block h-auto w-[104px] max-w-[calc(100vw-190px)] object-contain sm:w-[120px]"
+              className="block h-auto w-[84px] max-w-[calc(100vw-190px)] object-contain sm:w-[92px]"
             />
           </Link>
           <a
@@ -277,7 +277,7 @@ export default function CustomerSupportOutsourcingPage() {
             <img
               src="/sps-nexus-tech-approved-logo.webp"
               alt="SPS Nexus Tech Private Limited"
-              className="block h-auto w-[90px] object-contain"
+              className="block h-auto w-[76px] object-contain"
             />
             <p>© {new Date().getFullYear()} SPS Nexus Tech Pvt. Ltd.</p>
           </div>
