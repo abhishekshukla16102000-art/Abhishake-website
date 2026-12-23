@@ -302,12 +302,12 @@ export default function CustomerSupportOutsourcingPage() {
             <article className="h-48 overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.07] to-white/[0.02] p-4">
               <div className="flex h-full items-center gap-4">
                 <img
-                  src="/images/abhishek-shukla-leadership.webp"
+                  src="/images/abhishek-shukla-leadership-full.webp"
                   alt="Abhishek Shukla, Founder, Director and CEO of SPS Nexus Tech"
                   width={848}
                   height={1264}
                   loading="lazy"
-                  className="h-40 w-28 shrink-0 rounded-xl border border-white/10 bg-white/[0.03] object-cover object-center"
+                  className="h-40 w-36 shrink-0 rounded-xl border border-white/10 bg-white/[0.03] object-cover object-center"
                 />
                 <div className="flex min-w-0 flex-1 flex-col justify-center">
                   <h3 className="text-lg font-semibold leading-tight text-white sm:text-xl">Abhishek Shukla</h3>
@@ -327,7 +327,7 @@ export default function CustomerSupportOutsourcingPage() {
                   width={848}
                   height={1264}
                   loading="lazy"
-                  className="h-40 w-28 shrink-0 rounded-xl border border-white/10 bg-white/[0.03] object-cover object-center"
+                  className="h-40 w-36 shrink-0 rounded-xl border border-white/10 bg-white/[0.03] object-cover object-center"
                 />
                 <div className="flex min-w-0 flex-1 flex-col justify-center">
                   <h3 className="text-lg font-semibold leading-tight text-white sm:text-xl">Abhay Shukla</h3>
