@@ -106,9 +106,14 @@ export default function Home() {
             <article className="flex flex-col justify-center rounded-3xl border border-white/10 bg-gradient-to-br from-white/[0.07] to-white/[0.02] p-7 sm:p-9">
               <p className="text-xs font-bold uppercase tracking-[0.18em] text-cyan-300">Our leadership</p>
               <div className="mt-6 flex items-center gap-5">
-                <div className="flex h-24 w-24 shrink-0 items-center justify-center rounded-2xl border border-cyan-300/30 bg-cyan-300/10 text-3xl font-semibold text-cyan-200" aria-label="Abhay Shukla portrait placeholder">
-                  AS
-                </div>
+                <img
+                  src="https://wmntszoaeernhtogiqal.supabase.co/storage/v1/object/public/company-media/U82200DL2026PTC473526/photo-45680e55163040f287840ea66f42f383.webp"
+                  alt="Abhay Shukla, Co-founder and CHRO of SPS Nexus Tech"
+                  width={848}
+                  height={1264}
+                  loading="lazy"
+                  className="h-32 w-auto max-w-[112px] shrink-0 rounded-2xl border border-white/10 object-contain"
+                />
                 <div>
                   <h3 className="text-2xl font-semibold text-white">Abhay Shukla</h3>
                   <p className="mt-1 text-sm font-medium text-cyan-200">Co-founder &amp; CHRO</p>
