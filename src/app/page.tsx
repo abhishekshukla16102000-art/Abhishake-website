@@ -117,10 +117,10 @@ export default function Home() {
                   />
                   <div className="flex min-w-0 flex-1 flex-col justify-center">
                     <h3 className="text-lg font-semibold leading-tight text-white sm:text-xl">Abhishek Shukla</h3>
-                    <p className="mt-1 text-sm font-medium text-cyan-200">Founder, MD &amp; CEO</p>
+                    <p className="mt-1 text-sm font-medium text-cyan-200">Founder, Managing Director &amp; CEO</p>
                     <p className="mt-1 text-xs text-slate-400">SPS Nexus Tech Pvt. Ltd.</p>
                     <p className="mt-2 text-xs leading-5 text-slate-300 sm:text-[13px]">
-                      Driving the company’s vision, strategy and business growth across human-led customer support operations.
+                      Leading company strategy, client partnerships and business development, with a focus on dependable, people-led customer operations.
                     </p>
                   </div>
                 </div>
