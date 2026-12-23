@@ -103,27 +103,49 @@ export default function Home() {
               </a>
             </article>
 
-            <article className="flex flex-col justify-center rounded-3xl border border-white/10 bg-gradient-to-br from-white/[0.07] to-white/[0.02] p-7 sm:p-9">
+            <div className="flex flex-col justify-center gap-5">
               <p className="text-xs font-bold uppercase tracking-[0.18em] text-cyan-300">Our leadership</p>
-              <div className="mt-6 flex items-center gap-5">
-                <img
-                  src="https://wmntszoaeernhtogiqal.supabase.co/storage/v1/object/public/company-media/U82200DL2026PTC473526/photo-45680e55163040f287840ea66f42f383.webp"
-                  alt="Abhay Shukla, Co-founder and CHRO of SPS Nexus Tech"
-                  width={848}
-                  height={1264}
-                  loading="lazy"
-                  className="h-32 w-auto max-w-[112px] shrink-0 rounded-2xl border border-white/10 object-contain"
-                />
-                <div>
-                  <h3 className="text-2xl font-semibold text-white">Abhay Shukla</h3>
-                  <p className="mt-1 text-sm font-medium text-cyan-200">Co-founder &amp; CHRO</p>
-                  <p className="mt-1 text-sm text-slate-400">SPS Nexus Tech Pvt. Ltd.</p>
+              <article className="rounded-3xl border border-white/10 bg-gradient-to-br from-white/[0.07] to-white/[0.02] p-6 sm:p-8">
+                <div className="flex items-center gap-5">
+                  <img
+                    src="https://wmntszoaeernhtogiqal.supabase.co/storage/v1/object/public/company-media/U82200DL2026PTC473526/photo-846793b0dbab4497a02659c36a917ebe.webp"
+                    alt="Abhishek Shukla, Founder, Managing Director and CEO of SPS Nexus Tech"
+                    width={848}
+                    height={1264}
+                    loading="lazy"
+                    className="h-32 w-auto max-w-[112px] shrink-0 rounded-2xl border border-white/10 object-contain"
+                  />
+                  <div>
+                    <h3 className="text-2xl font-semibold text-white">Abhishek Shukla</h3>
+                    <p className="mt-1 text-sm font-medium text-cyan-200">Founder, MD &amp; CEO</p>
+                    <p className="mt-1 text-sm text-slate-400">SPS Nexus Tech Pvt. Ltd.</p>
+                  </div>
                 </div>
-              </div>
-              <p className="mt-6 leading-7 text-slate-300">
-                Leading people and HR initiatives, team development, and workplace culture as Co-founder and Chief Human Resources Officer.
-              </p>
-            </article>
+                <p className="mt-5 leading-7 text-slate-300">
+                  Leading the company’s vision, strategy, business development and overall operations, with a focus on building dependable human-led customer support services.
+                </p>
+              </article>
+              <article className="rounded-3xl border border-white/10 bg-gradient-to-br from-white/[0.07] to-white/[0.02] p-6 sm:p-8">
+                <div className="flex items-center gap-5">
+                  <img
+                    src="https://wmntszoaeernhtogiqal.supabase.co/storage/v1/object/public/company-media/U82200DL2026PTC473526/photo-45680e55163040f287840ea66f42f383.webp"
+                    alt="Abhay Shukla, Co-founder and CHRO of SPS Nexus Tech"
+                    width={848}
+                    height={1264}
+                    loading="lazy"
+                    className="h-32 w-auto max-w-[112px] shrink-0 rounded-2xl border border-white/10 object-contain"
+                  />
+                  <div>
+                    <h3 className="text-2xl font-semibold text-white">Abhay Shukla</h3>
+                    <p className="mt-1 text-sm font-medium text-cyan-200">Co-founder &amp; CHRO</p>
+                    <p className="mt-1 text-sm text-slate-400">SPS Nexus Tech Pvt. Ltd.</p>
+                  </div>
+                </div>
+                <p className="mt-5 leading-7 text-slate-300">
+                  Leading people and HR initiatives, team development, and workplace culture as Co-founder and Chief Human Resources Officer.
+                </p>
+              </article>
+            </div>
           </div>
         </section>
       </main>
