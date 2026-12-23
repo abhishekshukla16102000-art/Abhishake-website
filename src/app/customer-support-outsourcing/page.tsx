@@ -271,6 +271,78 @@ export default function CustomerSupportOutsourcingPage() {
         </div>
       </section>
 
+      <section id="sps-company-profile" aria-labelledby="sps-company-heading" className="bg-slate-950 px-5 py-16 text-white sm:px-8 sm:py-20">
+        <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[1.1fr_0.9fr]">
+          <article className="rounded-3xl border border-white/10 bg-white/[0.04] p-6 sm:p-8">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-sky-300">Corporate information</p>
+            <h2 id="sps-company-heading" className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">
+              SPS Nexus Tech Private Limited
+            </h2>
+            <p className="mt-4 max-w-2xl text-sm leading-7 text-slate-300 sm:text-base">
+              An India-based BPO and customer operations company delivering human-led customer support, contact centre and back-office outsourcing services.
+            </p>
+            <div className="mt-6 grid gap-3 border-t border-white/10 pt-5 text-sm sm:grid-cols-2">
+              <p><span className="text-slate-400">CIN</span><br /><span className="mt-1 inline-block font-medium text-white">U82200DL2026PTC473526</span></p>
+              <p><span className="text-slate-400">Incorporated</span><br /><span className="mt-1 inline-block font-medium text-white">21 December 2026</span></p>
+              <p><span className="text-slate-400">Location</span><br /><span className="mt-1 inline-block font-medium text-white">New Delhi, Delhi</span></p>
+              <p><span className="text-slate-400">Tagline</span><br /><span className="mt-1 inline-block font-medium text-white">Human Connections. Smarter Support. Stronger Businesses.</span></p>
+            </div>
+            <a
+              href="https://companies.dubleu.co/company/sps-nexus-tech-private-limited-U82200DL2026PTC473526"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-7 inline-flex min-h-11 items-center gap-2 rounded-full bg-sky-300 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-sky-200"
+            >
+              View Company Profile <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <div className="flex flex-col justify-center gap-5">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-sky-300">Our leadership</p>
+            <article className="h-48 overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.07] to-white/[0.02] p-4">
+              <div className="flex h-full items-center gap-4">
+                <img
+                  src="https://wmntszoaeernhtogiqal.supabase.co/storage/v1/object/public/company-media/U82200DL2026PTC473526/photo-846793b0dbab4497a02659c36a917ebe.webp"
+                  alt="Abhishek Shukla, Founder, Managing Director and CEO of SPS Nexus Tech"
+                  width={848}
+                  height={1264}
+                  loading="lazy"
+                  className="h-40 w-28 shrink-0 rounded-xl border border-white/10 bg-white/[0.03] object-cover object-center"
+                />
+                <div className="flex min-w-0 flex-1 flex-col justify-center">
+                  <h3 className="text-lg font-semibold leading-tight text-white sm:text-xl">Abhishek Shukla</h3>
+                  <p className="mt-1 text-sm font-medium text-sky-200">Founder, MD &amp; CEO</p>
+                  <p className="mt-1 text-xs text-slate-400">SPS Nexus Tech Pvt. Ltd.</p>
+                  <p className="mt-2 text-xs leading-5 text-slate-300 sm:text-[13px]">
+                    Driving the company’s vision, strategy and business growth across human-led customer support operations.
+                  </p>
+                </div>
+              </div>
+            </article>
+            <article className="h-48 overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.07] to-white/[0.02] p-4">
+              <div className="flex h-full items-center gap-4">
+                <img
+                  src="https://wmntszoaeernhtogiqal.supabase.co/storage/v1/object/public/company-media/U82200DL2026PTC473526/photo-a0669ecee69741e197e90a9c3c43c366.webp"
+                  alt="Abhay Shukla, Co-founder and CHRO of SPS Nexus Tech"
+                  width={848}
+                  height={1264}
+                  loading="lazy"
+                  className="h-40 w-28 shrink-0 rounded-xl border border-white/10 bg-white/[0.03] object-cover object-center"
+                />
+                <div className="flex min-w-0 flex-1 flex-col justify-center">
+                  <h3 className="text-lg font-semibold leading-tight text-white sm:text-xl">Abhay Shukla</h3>
+                  <p className="mt-1 text-sm font-medium text-sky-200">Co-founder &amp; CHRO</p>
+                  <p className="mt-1 text-xs text-slate-400">SPS Nexus Tech Pvt. Ltd.</p>
+                  <p className="mt-2 text-xs leading-5 text-slate-300 sm:text-[13px]">
+                    Leading people strategy, HR, talent development and a positive workplace culture.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <footer className="border-t border-slate-200 px-5 py-7 sm:px-8">
         <div className="mx-auto max-w-6xl">
           <div className="mt-6 flex flex-col justify-between gap-4 text-sm text-slate-500 sm:flex-row sm:items-center">
