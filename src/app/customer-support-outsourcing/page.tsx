@@ -273,22 +273,6 @@ export default function CustomerSupportOutsourcingPage() {
 
       <footer className="border-t border-slate-200 px-5 py-7 sm:px-8">
         <div className="mx-auto max-w-6xl">
-          <div className="flex flex-col gap-5 rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
-            <div className="max-w-2xl">
-              <p className="text-xs font-bold uppercase tracking-[0.16em] text-sky-700">Corporate information</p>
-              <h2 className="mt-2 text-lg font-semibold text-slate-950">SPS Nexus Tech Private Limited</h2>
-              <p className="mt-1 text-sm leading-6 text-slate-600">CIN: U82200DL2026PTC473526 <span className="mx-1 text-slate-400">•</span> Incorporated: 21 December 2026</p>
-              <p className="mt-1 text-sm leading-6 text-slate-600">Location: New Delhi, Delhi</p>
-            </div>
-            <a
-              href="https://companies.dubleu.co/company/sps-nexus-tech-private-limited-U82200DL2026PTC473526"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-10 shrink-0 items-center justify-center gap-2 self-start rounded-full border border-slate-300 px-4 py-2.5 text-sm font-semibold text-slate-800 transition hover:border-sky-600 hover:text-sky-700 sm:self-center"
-            >
-              View Company Profile <span aria-hidden="true">↗</span>
-            </a>
-          </div>
           <div className="mt-6 flex flex-col justify-between gap-4 text-sm text-slate-500 sm:flex-row sm:items-center">
             <div className="flex flex-col gap-2">
               <img
