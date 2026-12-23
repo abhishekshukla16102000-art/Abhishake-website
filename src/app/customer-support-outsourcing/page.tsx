@@ -303,7 +303,7 @@ export default function CustomerSupportOutsourcingPage() {
               <div className="flex h-full items-center gap-4">
                 <img
                   src="https://wmntszoaeernhtogiqal.supabase.co/storage/v1/object/public/company-media/U82200DL2026PTC473526/photo-846793b0dbab4497a02659c36a917ebe.webp"
-                  alt="Abhishek Shukla, Founder, Managing Director and CEO of SPS Nexus Tech"
+                  alt="Abhishek Shukla, Founder, Executive Director and CEO of SPS Nexus Tech"
                   width={848}
                   height={1264}
                   loading="lazy"
@@ -311,7 +311,7 @@ export default function CustomerSupportOutsourcingPage() {
                 />
                 <div className="flex min-w-0 flex-1 flex-col justify-center">
                   <h3 className="text-lg font-semibold leading-tight text-white sm:text-xl">Abhishek Shukla</h3>
-                  <p className="mt-1 text-sm font-medium text-sky-200">Founder, Managing Director &amp; CEO</p>
+                  <p className="mt-1 text-sm font-medium text-sky-200">Founder, Executive Director &amp; CEO</p>
                   <p className="mt-1 text-xs text-slate-400">SPS Nexus Tech Pvt. Ltd.</p>
                   <p className="mt-2 text-xs leading-5 text-slate-300 sm:text-[13px]">
                     Leading company strategy, client partnerships and business development, with a focus on dependable, people-led customer operations.
@@ -323,7 +323,7 @@ export default function CustomerSupportOutsourcingPage() {
               <div className="flex h-full items-center gap-4">
                 <img
                   src="https://wmntszoaeernhtogiqal.supabase.co/storage/v1/object/public/company-media/U82200DL2026PTC473526/photo-a0669ecee69741e197e90a9c3c43c366.webp"
-                  alt="Abhay Shukla, Director of SPS Nexus Tech"
+                  alt="Abhay Shukla, Executive Director of SPS Nexus Tech"
                   width={848}
                   height={1264}
                   loading="lazy"
@@ -331,7 +331,7 @@ export default function CustomerSupportOutsourcingPage() {
                 />
                 <div className="flex min-w-0 flex-1 flex-col justify-center">
                   <h3 className="text-lg font-semibold leading-tight text-white sm:text-xl">Abhay Shukla</h3>
-                  <p className="mt-1 text-sm font-medium text-sky-200">Director</p>
+                  <p className="mt-1 text-sm font-medium text-sky-200">Executive Director</p>
                   <p className="mt-1 text-xs text-slate-400">SPS Nexus Tech Pvt. Ltd.</p>
                   <p className="mt-2 text-xs leading-5 text-slate-300 sm:text-[13px]">
                     Leading people strategy, HR, talent development and a positive workplace culture.
