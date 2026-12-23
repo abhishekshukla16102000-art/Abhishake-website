@@ -108,7 +108,7 @@ export default function Home() {
               <article className="h-48 overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.07] to-white/[0.02] p-4">
                 <div className="flex h-full items-center gap-4">
                   <img
-                    src="https://wmntszoaeernhtogiqal.supabase.co/storage/v1/object/public/company-media/U82200DL2026PTC473526/photo-846793b0dbab4497a02659c36a917ebe.webp"
+                    src="/images/abhishek-shukla-leadership.webp"
                     alt="Abhishek Shukla, Founder, Director and CEO of SPS Nexus Tech"
                     width={848}
                     height={1264}
