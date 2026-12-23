@@ -128,7 +128,7 @@ export default function Home() {
               <article className="h-48 overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.07] to-white/[0.02] p-4">
                 <div className="flex h-full items-center gap-4">
                   <img
-                    src="https://wmntszoaeernhtogiqal.supabase.co/storage/v1/object/public/company-media/U82200DL2026PTC473526/photo-45680e55163040f287840ea66f42f383.webp"
+                    src="https://wmntszoaeernhtogiqal.supabase.co/storage/v1/object/public/company-media/U82200DL2026PTC473526/photo-a0669ecee69741e197e90a9c3c43c366.webp"
                     alt="Abhay Shukla, Co-founder and CHRO of SPS Nexus Tech"
                     width={848}
                     height={1264}
