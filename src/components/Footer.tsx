@@ -33,9 +33,6 @@ export default function Footer() {
               View Company Profile <span aria-hidden="true">↗</span>
             </a>
           </div>
-          <p className="mt-5 border-t border-slate-700 pt-4 text-xs leading-5 text-slate-500">
-            Public company profile and company information. For statutory verification, refer to the Ministry of Corporate Affairs records.
-          </p>
         </section>
 
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
