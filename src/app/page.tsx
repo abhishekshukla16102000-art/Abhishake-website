@@ -76,6 +76,51 @@ export default function Home() {
         <PublishedBook />
         <Insights />
         <Collaborations />
+
+        <section id="sps-nexus-tech" aria-labelledby="sps-company-heading" className="bg-slate-950 px-6 py-16 text-white sm:py-20">
+          <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[1.1fr_0.9fr]">
+            <article className="rounded-3xl border border-white/10 bg-white/[0.04] p-7 sm:p-9">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-cyan-300">Corporate information</p>
+              <h2 id="sps-company-heading" className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">
+                SPS Nexus Tech Private Limited
+              </h2>
+              <p className="mt-4 max-w-2xl leading-7 text-slate-300">
+                An India-based BPO and customer operations company delivering human-led customer support, contact centre and back-office outsourcing services.
+              </p>
+              <div className="mt-6 grid gap-3 border-t border-white/10 pt-5 text-sm sm:grid-cols-2">
+                <p><span className="text-slate-400">CIN</span><br /><span className="mt-1 inline-block font-medium text-white">U82200DL2026PTC473526</span></p>
+                <p><span className="text-slate-400">Incorporated</span><br /><span className="mt-1 inline-block font-medium text-white">21 December 2026</span></p>
+                <p><span className="text-slate-400">Location</span><br /><span className="mt-1 inline-block font-medium text-white">New Delhi, Delhi</span></p>
+                <p><span className="text-slate-400">Tagline</span><br /><span className="mt-1 inline-block font-medium text-white">Human Connections. Smarter Support. Stronger Businesses.</span></p>
+              </div>
+              <a
+                href="https://companies.dubleu.co/company/sps-nexus-tech-private-limited-U82200DL2026PTC473526"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-7 inline-flex min-h-11 items-center gap-2 rounded-full bg-cyan-300 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-200"
+              >
+                View Company Profile <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+
+            <article className="flex flex-col justify-center rounded-3xl border border-white/10 bg-gradient-to-br from-white/[0.07] to-white/[0.02] p-7 sm:p-9">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-cyan-300">Our leadership</p>
+              <div className="mt-6 flex items-center gap-5">
+                <div className="flex h-24 w-24 shrink-0 items-center justify-center rounded-2xl border border-cyan-300/30 bg-cyan-300/10 text-3xl font-semibold text-cyan-200" aria-label="Abhay Shukla portrait placeholder">
+                  AS
+                </div>
+                <div>
+                  <h3 className="text-2xl font-semibold text-white">Abhay Shukla</h3>
+                  <p className="mt-1 text-sm font-medium text-cyan-200">Co-founder &amp; CHRO</p>
+                  <p className="mt-1 text-sm text-slate-400">SPS Nexus Tech Pvt. Ltd.</p>
+                </div>
+              </div>
+              <p className="mt-6 leading-7 text-slate-300">
+                Leading people and HR initiatives, team development, and workplace culture as Co-founder and Chief Human Resources Officer.
+              </p>
+            </article>
+          </div>
+        </section>
       </main>
       <Footer />
       <SiteAssistant variant="general" />
