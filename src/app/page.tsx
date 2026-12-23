@@ -113,7 +113,7 @@ export default function Home() {
                     width={848}
                     height={1264}
                     loading="lazy"
-                    className="h-32 w-auto max-w-[112px] shrink-0 rounded-2xl border border-white/10 object-contain"
+                    className="h-60 w-40 shrink-0 rounded-2xl border border-white/10 bg-white/[0.03] object-contain"
                   />
                   <div>
                     <h3 className="text-2xl font-semibold text-white">Abhishek Shukla</h3>
@@ -133,7 +133,7 @@ export default function Home() {
                     width={848}
                     height={1264}
                     loading="lazy"
-                    className="h-32 w-auto max-w-[112px] shrink-0 rounded-2xl border border-white/10 object-contain"
+                    className="h-60 w-40 shrink-0 rounded-2xl border border-white/10 bg-white/[0.03] object-contain"
                   />
                   <div>
                     <h3 className="text-2xl font-semibold text-white">Abhay Shukla</h3>
