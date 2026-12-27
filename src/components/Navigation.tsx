@@ -61,9 +61,9 @@ export default function Navigation() {
           className="group z-50 flex shrink-0 items-center gap-2"
         >
           <img
-            src="/sps-nexus-tech-symbol.webp"
-            alt="SPS Nexus Tech logo"
-            className="block h-[40px] w-[46px] object-contain sm:h-[44px] sm:w-[51px] lg:h-[48px] lg:w-[55px]"
+            src="/sps-nexus-tech-private-limited-logo.webp"
+            alt="SPS Nexus Tech Private Limited"
+            className="block h-auto w-[84px] max-w-[calc(100vw-84px)] object-contain sm:w-[92px] lg:w-[100px] xl:w-[108px]"
           />
         </a>
 
