@@ -13,7 +13,6 @@ import {
   Headphones,
   Mail,
   MapPin,
-  Linkedin,
   MessageSquareText,
   PhoneCall,
   ShieldCheck,
@@ -518,7 +517,7 @@ export default function CustomerSupportOutsourcingPage() {
                   className="mt-4 inline-flex w-fit items-center gap-2 rounded-full border border-[#b8dfe0] bg-white px-4 py-2 text-xs font-bold text-[#087f91] transition hover:border-[#087f91] hover:bg-[#eefafa]"
                   aria-label="Connect with Abhishek Shukla on LinkedIn"
                 >
-                  <Linkedin size={15} aria-hidden="true" /> Connect on LinkedIn <ArrowUpRight size={14} aria-hidden="true" />
+                  <span aria-hidden="true" className="inline-flex h-4 w-4 items-center justify-center rounded-[3px] bg-[#0A66C2] text-[10px] font-extrabold leading-none text-white">in</span> Connect on LinkedIn <ArrowUpRight size={14} aria-hidden="true" />
                 </a>
               </div>
             </article>
@@ -610,7 +609,7 @@ export default function CustomerSupportOutsourcingPage() {
             <p className="text-xs text-slate-500">© {new Date().getFullYear()} All rights reserved.</p>
           </div>
           <div className="flex flex-wrap gap-x-5 gap-y-3 text-sm">
-            <a href="https://www.linkedin.com/in/abhishek-shukla-cx" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 transition hover:text-white"><Linkedin size={15} /> LinkedIn</a>
+            <a href="https://www.linkedin.com/in/abhishek-shukla-cx" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 transition hover:text-white"><span aria-hidden="true" className="inline-flex h-4 w-4 items-center justify-center rounded-[3px] bg-[#0A66C2] text-[10px] font-extrabold leading-none text-white">in</span> LinkedIn</a>
             <a href="mailto:abhishek@iabhishekshukla.com" className="transition hover:text-white">Business enquiries</a>
             <a href="https://companies.dubleu.co/company/sps-nexus-tech-private-limited-U82200DL2026PTC473526" target="_blank" rel="noopener noreferrer" className="transition hover:text-white">Company profile</a>
             <a href="/privacy" className="transition hover:text-white">Privacy</a>
