@@ -5,11 +5,10 @@ import SpsBpoNavigation from "@/components/SpsBpoNavigation";
 import {
   ArrowRight,
   ArrowUpRight,
-  BadgeCheck,
   Building2,
   Check,
-  ClipboardCheck,
   Clock3,
+  ClipboardCheck,
   Headphones,
   Mail,
   MapPin,
@@ -24,138 +23,122 @@ import {
 export const metadata: Metadata = {
   title: "Customer Support Outsourcing for US & UK Businesses | SPS Nexus Tech",
   description:
-    "India-based, human-led customer support and back-office outsourcing for growing US and UK businesses. Discuss inbound, outbound, e-commerce and service operations with SPS Nexus Tech.",
+    "Human-led customer support and back-office outsourcing from India. SPS Nexus Tech works with US and UK businesses on clearly scoped voice, email, e-commerce and operations projects.",
   alternates: { canonical: "/customer-support-outsourcing" },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: "https://www.iabhishekshukla.com/customer-support-outsourcing",
-    title: "Human-led BPO & Customer Support Outsourcing | SPS Nexus Tech",
+    title: "Human-led Customer Support Outsourcing | SPS Nexus Tech",
     description:
-      "A people-led approach to customer support and back-office operations. Discuss a project or 10–20 seat pilot with SPS Nexus Tech.",
+      "People-led customer support, contact centre and back-office services, planned around your business and customer journey.",
     siteName: "SPS Nexus Tech",
   },
   twitter: {
     card: "summary_large_image",
     title: "Customer Support Outsourcing | SPS Nexus Tech",
     description:
-      "Human-led customer support, contact centre and back-office services, planned around your requirements.",
-    creator: "@Abhishek1610200",
+      "Human-led customer support and back-office services for clearly scoped business requirements.",
   },
 };
 
-const services = [
+const serviceGroups = [
   {
-    icon: PhoneCall,
-    number: "01",
-    title: "Inbound call handling",
-    text: "Customer enquiries, product and service questions, appointment requests, and agreed call-routing or escalation workflows.",
-    examples: ["Customer enquiries", "Appointment requests", "Service follow-ups"],
+    kicker: "01 / Customer conversations",
+    title: "Be there when your customers need you.",
+    intro:
+      "Support your customer-facing teams with clear, consistent communication across the channels your customers already use.",
+    services: [
+      ["Inbound call handling", "Product and service enquiries, appointment requests and agreed call-routing workflows."],
+      ["Outbound follow-ups", "Appointment confirmations, customer follow-ups, feedback calls and defined campaigns."],
+      ["Email & query support", "Customer email and ticket queues supported by agreed response guidance and escalation rules."],
+    ],
   },
   {
-    icon: Headphones,
-    number: "02",
-    title: "Outbound calling",
-    text: "Structured follow-ups, appointment confirmations, feedback calls and other clearly scoped calling campaigns.",
-    examples: ["Customer follow-ups", "Appointment confirmation", "Feedback calls"],
-  },
-  {
-    icon: Mail,
-    number: "03",
-    title: "Email & query support",
-    text: "Customer email and agreed ticket queues supported by documented response guidelines and escalation rules.",
-    examples: ["Email queues", "Customer queries", "Escalation handling"],
-  },
-  {
-    icon: ShoppingBag,
-    number: "04",
-    title: "E-commerce & order support",
-    text: "Order-status questions, delivery updates, return and exchange enquiries, and customer follow-ups based on your policies.",
-    examples: ["Order status", "Delivery updates", "Returns & exchanges"],
-  },
-  {
-    icon: ClipboardCheck,
-    number: "05",
-    title: "Back-office operations",
-    text: "Project-defined administrative work such as data entry, documentation, verification and routine process support.",
-    examples: ["Data entry", "Document processing", "Verification tasks"],
-  },
-  {
-    icon: Users,
-    number: "06",
-    title: "Project-based team setup",
-    text: "Role definition, recruitment planning, process familiarisation and training preparation for an agreed project scope.",
-    examples: ["Role profiles", "Recruitment planning", "Process training"],
+    kicker: "02 / Operational support",
+    title: "Keep the work behind the experience moving.",
+    intro:
+      "Bring routine operational tasks into a documented workflow, with responsibilities and quality expectations agreed upfront.",
+    services: [
+      ["E-commerce & order support", "Order status, delivery updates, returns, exchanges and post-purchase enquiries."],
+      ["Back-office operations", "Project-defined data entry, documentation, verification and administrative process support."],
+      ["Project-based team setup", "Role definition, recruitment planning, process familiarisation and training preparation."],
+    ],
   },
 ];
 
 const industries = [
   {
     title: "E-commerce & DTC",
-    text: "Order questions, delivery updates, returns, exchanges and post-purchase support.",
+    description: "Order questions, delivery updates, returns and post-purchase care.",
     icon: ShoppingBag,
   },
   {
     title: "Logistics & delivery",
-    text: "Shipment enquiries, delivery coordination, status updates and customer follow-ups.",
+    description: "Shipment enquiries, delivery coordination and status updates.",
     icon: Workflow,
   },
   {
     title: "Travel & hospitality",
-    text: "Booking enquiries, reservation support, itinerary questions and service follow-ups.",
+    description: "Booking enquiries, reservation support and itinerary questions.",
     icon: Clock3,
   },
   {
     title: "Home & field services",
-    text: "Appointment coordination, service enquiries, scheduling updates and routine follow-ups.",
+    description: "Appointment coordination, service enquiries and scheduling updates.",
     icon: Building2,
   },
   {
     title: "Education & training",
-    text: "Learner enquiries, course information, enrolment follow-ups and administrative support.",
+    description: "Learner enquiries, course information and enrolment follow-ups.",
     icon: MessageSquareText,
   },
 ];
 
-const delivery = [
+const pilotChecks = [
+  "Expected calls, emails, cases or records",
+  "Required service hours and time zones",
+  "Role profiles, language and training needs",
+  "Scripts, SOPs and escalation requirements",
+  "Systems, access and data-handling expectations",
+  "Quality measures and reporting cadence",
+];
+
+const deliverySteps = [
   {
-    step: "01",
-    title: "Understand the requirement",
-    text: "We review your customer journey, channels, expected volumes, operating hours, languages and target outcomes.",
+    number: "01",
+    title: "Understand",
+    text: "We learn about your customers, workflows, channels, volumes and desired outcomes.",
   },
   {
-    step: "02",
-    title: "Check operational feasibility",
-    text: "We assess role profiles, recruitment needs, training effort, systems, quality expectations, data controls and launch dependencies.",
+    number: "02",
+    title: "Assess",
+    text: "We check role requirements, coverage, training, systems, quality and delivery feasibility.",
   },
   {
-    step: "03",
-    title: "Agree the engagement",
-    text: "Scope, pricing, responsibilities, service measures, escalation paths, reporting and milestones are documented before work begins.",
+    number: "03",
+    title: "Agree",
+    text: "Scope, responsibilities, commercials, measures and milestones are documented together.",
   },
   {
-    step: "04",
-    title: "Mobilise for the project",
-    text: "Following contract approval, project-specific recruitment and training can be arranged against the agreed plan. Start dates are confirmed only after readiness is assessed.",
+    number: "04",
+    title: "Mobilise",
+    text: "Recruitment and training are planned against the approved scope. Start dates follow readiness checks.",
   },
 ];
 
-const operatingControls = [
+const operatingPrinciples = [
   {
-    title: "Process & knowledge",
-    text: "Document the workflows, scripts, knowledge resources and escalation paths that the team will follow.",
+    title: "A process people can follow",
+    text: "Workflows, scripts, knowledge resources and escalation paths are documented before delivery.",
   },
   {
-    title: "Quality approach",
-    text: "Agree the quality scorecard, review method, calibration rhythm and corrective-action ownership.",
+    title: "Quality with clear ownership",
+    text: "Scorecards, review methods, calibration and corrective actions are agreed with the client.",
   },
   {
-    title: "Coverage & planning",
-    text: "Confirm shifts, volumes, language requirements, attendance expectations and service windows.",
-  },
-  {
-    title: "Reporting & review",
-    text: "Define the operational measures, reporting frequency, review meetings and decision owners.",
+    title: "Visibility that supports decisions",
+    text: "Reporting measures, review frequency and decision owners are defined in the operating plan.",
   },
 ];
 
@@ -192,15 +175,6 @@ const faqs = [
   },
 ];
 
-const pilotItems = [
-  "Expected calls, emails, cases or records",
-  "Required service hours and time zones",
-  "Role profiles, language and training needs",
-  "Scripts, SOPs and escalation requirements",
-  "Systems, access and data-handling expectations",
-  "Quality measures and reporting cadence",
-];
-
 export default function CustomerSupportOutsourcingPage() {
   const faqSchema = {
     "@context": "https://schema.org",
@@ -213,271 +187,252 @@ export default function CustomerSupportOutsourcingPage() {
   };
 
   return (
-    <main className="min-h-screen bg-[#f7f9fc] text-[#10233f]">
+    <main className="min-h-screen bg-[#fbfcfa] text-[#14283f]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
-
       <SpsBpoNavigation />
 
-
-      <section className="relative isolate overflow-hidden bg-[#071a33] text-white">
-        <div className="pointer-events-none absolute -right-40 -top-44 h-[34rem] w-[34rem] rounded-full bg-[#0cb7c6]/15 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-64 left-[38%] h-[34rem] w-[34rem] rounded-full bg-[#9bcf36]/10 blur-3xl" />
-        <div className="relative mx-auto grid max-w-7xl gap-12 px-5 pb-16 pt-14 sm:px-8 sm:pb-20 sm:pt-20 lg:grid-cols-[1.08fr_0.92fr] lg:items-center lg:gap-16 lg:py-24">
-          <div>
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-3.5 py-2 text-xs font-semibold uppercase tracking-[0.15em] text-[#a8edf0]">
-              <span className="h-2 w-2 rounded-full bg-[#9bcf36]" />
-              SPS Nexus Tech · Human-led BPO
-            </div>
-            <h1 className="mt-7 max-w-3xl text-[2.6rem] font-semibold leading-[1.08] tracking-[-0.04em] sm:text-5xl lg:text-[3.65rem]">
-              Customer support and back-office outsourcing{" "}
-              <span className="text-[#8de0e4]">built around your business.</span>
-            </h1>
-            <p className="mt-6 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
-              SPS Nexus Tech is an India-based, human-led BPO company. We invite growing businesses in the US and UK to discuss clearly scoped inbound, outbound, email, e-commerce and back-office support projects.
+      <section className="relative overflow-hidden bg-[#f1f6f3]">
+        <div className="pointer-events-none absolute -left-40 top-0 h-[28rem] w-[28rem] rounded-full bg-[#d8eee8]/70 blur-3xl" />
+        <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 pb-16 pt-10 sm:px-8 sm:pb-20 sm:pt-14 lg:grid-cols-[1.02fr_0.98fr] lg:gap-16 lg:py-20">
+          <div className="relative z-10">
+            <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.19em] text-[#087f91]">
+              <span className="h-2 w-2 rounded-full bg-[#a8d544]" />
+              Customer support outsourcing · India
             </p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <h1 className="mt-6 max-w-3xl text-[2.65rem] font-semibold leading-[1.08] tracking-[-0.055em] text-[#10243b] sm:text-5xl lg:text-[3.9rem]">
+              Make every customer conversation feel{" "}
+              <span className="text-[#087f91]">well cared for.</span>
+            </h1>
+            <p className="mt-6 max-w-xl text-base leading-8 text-[#536477] sm:text-lg">
+              Human-led customer support and back-office operations for businesses that want dependable day-to-day execution, clear ownership and a service experience that reflects their brand.
+            </p>
+            <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-4">
               <a
                 href="#project-enquiry"
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#a9d847] px-6 py-3.5 font-bold text-[#09213e] shadow-[0_12px_34px_rgba(169,216,71,0.18)] transition hover:bg-[#b9e85b]"
+                className="inline-flex min-h-13 items-center justify-center gap-3 rounded-full bg-[#09213e] px-7 py-4 text-sm font-bold text-white shadow-[0_12px_28px_rgba(9,33,62,0.16)] transition hover:-translate-y-0.5 hover:bg-[#12395f]"
               >
-                Plan a 10–20 seat pilot <ArrowRight size={17} aria-hidden="true" />
+                Discuss your support needs <ArrowRight size={17} aria-hidden="true" />
               </a>
               <a
                 href="#services"
-                className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/20 px-6 py-3.5 font-semibold text-white transition hover:border-white/40 hover:bg-white/[0.06]"
+                className="inline-flex items-center gap-2 text-sm font-bold text-[#087f91] transition hover:text-[#075b67]"
               >
-                Explore our services
+                Explore our services <ArrowUpRight size={16} aria-hidden="true" />
               </a>
             </div>
-            <p className="mt-5 max-w-2xl text-sm leading-6 text-slate-400">
-              US and UK project enquiries welcome. Team size, time-zone coverage and launch dates are confirmed only after a feasibility review.
-            </p>
-            <div className="mt-10 flex flex-wrap gap-x-7 gap-y-3 border-t border-white/10 pt-6 text-sm text-slate-300">
-              <span className="inline-flex items-center gap-2"><Check size={15} className="text-[#a9d847]" /> People-led support</span>
-              <span className="inline-flex items-center gap-2"><Check size={15} className="text-[#a9d847]" /> Project-scoped delivery</span>
-              <span className="inline-flex items-center gap-2"><Check size={15} className="text-[#a9d847]" /> India-based company</span>
+            <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-[#d9e4df] pt-6 text-sm font-medium text-[#536477]">
+              <span className="inline-flex items-center gap-2"><Check size={16} className="text-[#7fa92a]" /> People-led support</span>
+              <span className="inline-flex items-center gap-2"><Check size={16} className="text-[#7fa92a]" /> Project-specific delivery</span>
+              <span className="inline-flex items-center gap-2"><Check size={16} className="text-[#7fa92a]" /> US & UK enquiries</span>
             </div>
+            <p className="mt-4 text-xs leading-5 text-[#718092]">
+              A 10–20 seat pilot can be explored subject to scope, recruitment and operational feasibility.
+            </p>
           </div>
 
-          <div className="relative mx-auto w-full max-w-[34rem]">
-            <div className="absolute -inset-5 rounded-[2.2rem] border border-white/10" />
-            <div className="relative overflow-hidden rounded-[1.8rem] border border-white/15 bg-[#102b4c] p-5 shadow-[0_32px_90px_rgba(0,0,0,0.28)] sm:p-7">
-              <div className="flex items-center justify-between border-b border-white/10 pb-5">
-                <div>
-                  <p className="text-xs font-semibold uppercase tracking-[0.17em] text-[#8de0e4]">Your support operation</p>
-                  <h2 className="mt-2 text-xl font-semibold text-white sm:text-2xl">One plan. Clear ownership.</h2>
-                </div>
-                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#a9d847] text-[#09213e]">
-                  <Headphones size={22} aria-hidden="true" />
-                </div>
+          <div className="relative mx-auto w-full max-w-[38rem] lg:justify-self-end">
+            <div className="absolute -bottom-5 -left-5 h-32 w-32 rounded-[2rem] bg-[#a8d544]/70" />
+            <div className="absolute -right-4 -top-4 h-28 w-28 rounded-full border border-[#087f91]/20" />
+            <div className="relative overflow-hidden rounded-[2rem] bg-[#d7e3df] shadow-[0_28px_70px_rgba(20,40,63,0.16)]">
+              <img
+                src="https://images.unsplash.com/photo-1712159018726-4564d92f3ec2?auto=format&fit=crop&w=1800&q=85"
+                alt="Illustrative customer support representative working with a headset in a modern office"
+                width={1800}
+                height={2200}
+                fetchPriority="high"
+                className="h-[27rem] w-full object-cover object-center sm:h-[34rem] lg:h-[37rem]"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#081d35]/75 via-transparent to-transparent" />
+              <div className="absolute left-5 top-5 rounded-full border border-white/50 bg-white/90 px-4 py-2 text-[11px] font-bold uppercase tracking-[0.15em] text-[#17324a] shadow-lg backdrop-blur">
+                India-based · US & UK projects
               </div>
-              <div className="mt-5 grid grid-cols-2 gap-3">
-                <div className="rounded-2xl border border-white/10 bg-white/[0.055] p-4">
-                  <PhoneCall size={21} className="text-[#8de0e4]" aria-hidden="true" />
-                  <p className="mt-3 text-sm font-semibold text-white">Voice support</p>
-                  <p className="mt-1 text-xs leading-5 text-slate-400">Inbound & outbound calls</p>
-                </div>
-                <div className="rounded-2xl border border-white/10 bg-white/[0.055] p-4">
-                  <Mail size={21} className="text-[#a9d847]" aria-hidden="true" />
-                  <p className="mt-3 text-sm font-semibold text-white">Email & queries</p>
-                  <p className="mt-1 text-xs leading-5 text-slate-400">Customer communication</p>
-                </div>
-                <div className="rounded-2xl border border-white/10 bg-white/[0.055] p-4">
-                  <ShoppingBag size={21} className="text-[#a9d847]" aria-hidden="true" />
-                  <p className="mt-3 text-sm font-semibold text-white">Order operations</p>
-                  <p className="mt-1 text-xs leading-5 text-slate-400">Status, delivery & returns</p>
-                </div>
-                <div className="rounded-2xl border border-white/10 bg-white/[0.055] p-4">
-                  <ClipboardCheck size={21} className="text-[#8de0e4]" aria-hidden="true" />
-                  <p className="mt-3 text-sm font-semibold text-white">Back office</p>
-                  <p className="mt-1 text-xs leading-5 text-slate-400">Admin & process support</p>
-                </div>
+              <div className="absolute bottom-6 left-6 right-6 text-white sm:bottom-8 sm:left-8 sm:right-8">
+                <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#c9ee8c]">The human difference</p>
+                <p className="mt-2 max-w-sm text-2xl font-semibold leading-tight tracking-[-0.03em] sm:text-3xl">
+                  Thoughtful people. Clear processes. Better customer moments.
+                </p>
+                <p className="mt-3 text-xs text-white/70">Illustrative workplace image · Vagaro / Unsplash</p>
               </div>
-              <div className="mt-5 rounded-2xl border border-[#8de0e4]/20 bg-[#0a3c57]/55 p-4 sm:p-5">
-                <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#8de0e4]">How we approach a project</p>
-                <div className="mt-4 flex items-center gap-2">
-                  {["Understand", "Plan", "Mobilise", "Review"].map((item, index) => (
-                    <div key={item} className="flex min-w-0 flex-1 items-center gap-2">
-                      <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#a9d847] text-xs font-bold text-[#09213e]">{index + 1}</div>
-                      <span className="hidden text-xs font-medium text-slate-200 sm:inline">{item}</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section aria-label="Our approach" className="border-y border-[#e2eae5] bg-white">
+        <div className="mx-auto grid max-w-7xl gap-0 px-5 sm:px-8 md:grid-cols-3">
+          <div className="flex items-center gap-4 border-b border-[#e7ede9] py-6 md:border-b-0 md:border-r md:py-7 md:pr-8">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#edf7f5] text-[#087f91]"><Users size={20} /></span>
+            <div><p className="font-semibold text-[#14283f]">People-led service</p><p className="mt-1 text-sm text-[#718092]">Human conversations, handled with care.</p></div>
+          </div>
+          <div className="flex items-center gap-4 border-b border-[#e7ede9] py-6 md:border-b-0 md:border-r md:px-8 md:py-7">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#f2f7e8] text-[#668b1d]"><ClipboardCheck size={20} /></span>
+            <div><p className="font-semibold text-[#14283f]">Agreed operating model</p><p className="mt-1 text-sm text-[#718092]">Scope and expectations set before launch.</p></div>
+          </div>
+          <div className="flex items-center gap-4 py-6 md:pl-8 md:py-7">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#eff2f8] text-[#385477]"><ShieldCheck size={20} /></span>
+            <div><p className="font-semibold text-[#14283f]">Clear accountability</p><p className="mt-1 text-sm text-[#718092]">Quality, escalation and reporting defined.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" className="scroll-mt-28 px-5 py-20 sm:px-8 sm:py-28">
+        <div className="mx-auto max-w-7xl">
+          <div className="grid gap-7 lg:grid-cols-[0.85fr_1.15fr] lg:items-end">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.19em] text-[#087f91]">What we do</p>
+              <h2 className="mt-4 max-w-xl text-3xl font-semibold leading-[1.12] tracking-[-0.04em] text-[#10243b] sm:text-4xl lg:text-[3.1rem]">
+                Support that fits the way your business works.
+              </h2>
+            </div>
+            <p className="max-w-2xl text-base leading-8 text-[#5e6e80] lg:justify-self-end">
+              From customer conversations to the operational work behind them, we start with your workflow—not a pre-packed service bundle. Together, we define what should be handled, how it should be handled and when to escalate.
+            </p>
+          </div>
+
+          <div className="mt-12 grid gap-5 lg:grid-cols-2">
+            {serviceGroups.map((group, groupIndex) => (
+              <article
+                key={group.kicker}
+                className={groupIndex === 0
+                  ? "rounded-[1.8rem] bg-[#09213e] p-7 text-white sm:p-9"
+                  : "rounded-[1.8rem] border border-[#dfe8e3] bg-white p-7 shadow-[0_12px_40px_rgba(20,40,63,0.04)] sm:p-9"}
+              >
+                <p className={groupIndex === 0 ? "text-xs font-bold uppercase tracking-[0.17em] text-[#b7e66a]" : "text-xs font-bold uppercase tracking-[0.17em] text-[#087f91]"}>{group.kicker}</p>
+                <h3 className={groupIndex === 0 ? "mt-5 max-w-md text-2xl font-semibold leading-tight tracking-[-0.035em] text-white sm:text-3xl" : "mt-5 max-w-md text-2xl font-semibold leading-tight tracking-[-0.035em] text-[#10243b] sm:text-3xl"}>{group.title}</h3>
+                <p className={groupIndex === 0 ? "mt-4 max-w-lg text-sm leading-7 text-slate-300" : "mt-4 max-w-lg text-sm leading-7 text-[#667789]"}>{group.intro}</p>
+                <div className={groupIndex === 0 ? "mt-8 divide-y divide-white/12" : "mt-8 divide-y divide-[#e7ede9]"}>
+                  {group.services.map(([name, description], index) => (
+                    <div key={name} className="grid gap-2 py-5 sm:grid-cols-[2.1rem_1fr] sm:gap-4">
+                      <span className={groupIndex === 0 ? "pt-0.5 text-xs font-bold tracking-[0.15em] text-[#a8d544]" : "pt-0.5 text-xs font-bold tracking-[0.15em] text-[#087f91]"}>0{index + 1}</span>
+                      <div>
+                        <h4 className={groupIndex === 0 ? "font-semibold text-white" : "font-semibold text-[#14283f]"}>{name}</h4>
+                        <p className={groupIndex === 0 ? "mt-1.5 text-sm leading-6 text-slate-300" : "mt-1.5 text-sm leading-6 text-[#667789]"}>{description}</p>
+                      </div>
                     </div>
                   ))}
                 </div>
-                <p className="mt-4 text-xs leading-5 text-slate-400">The delivery plan is agreed before recruitment, training or launch commitments are made.</p>
-              </div>
-            </div>
-            <p className="relative mt-5 text-center text-xs leading-5 text-slate-400">
-              Illustrative service model. Specific channels, staffing and operating hours are confirmed per project.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="border-b border-slate-200 bg-white">
-        <div className="mx-auto grid max-w-7xl gap-6 px-5 py-7 sm:grid-cols-3 sm:px-8 lg:gap-10 lg:py-8">
-          <div className="flex items-start gap-3">
-            <div className="rounded-xl bg-[#e9f8f8] p-2.5 text-[#087f91]"><Users size={20} /></div>
-            <div><h2 className="text-sm font-bold text-[#10233f]">Human-led by design</h2><p className="mt-1 text-sm leading-6 text-slate-500">Real people following agreed processes and customer-care standards.</p></div>
-          </div>
-          <div className="flex items-start gap-3">
-            <div className="rounded-xl bg-[#f1f7e5] p-2.5 text-[#648e16]"><Workflow size={20} /></div>
-            <div><h2 className="text-sm font-bold text-[#10233f]">Scope before promises</h2><p className="mt-1 text-sm leading-6 text-slate-500">Capacity, coverage, pricing and timelines checked before commitment.</p></div>
-          </div>
-          <div className="flex items-start gap-3">
-            <div className="rounded-xl bg-[#edf2fa] p-2.5 text-[#294b78]"><BadgeCheck size={20} /></div>
-            <div><h2 className="text-sm font-bold text-[#10233f]">Clear accountability</h2><p className="mt-1 text-sm leading-6 text-slate-500">Responsibilities, escalation and reporting defined in the project plan.</p></div>
-          </div>
-        </div>
-      </section>
-
-      <section id="services" className="scroll-mt-28 px-5 py-20 sm:px-8 sm:py-24">
-        <div className="mx-auto max-w-7xl">
-          <div className="flex flex-col justify-between gap-5 lg:flex-row lg:items-end">
-            <div className="max-w-3xl">
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#087f91]">Customer support & back-office services</p>
-              <h2 className="mt-4 text-3xl font-semibold leading-tight tracking-tight text-[#10233f] sm:text-4xl lg:text-[2.7rem]">
-                The right support for the moments that matter to your customers.
-              </h2>
-              <p className="mt-4 max-w-2xl text-base leading-7 text-slate-600">
-                Start with a defined workflow or explore a wider support requirement. The final service mix is agreed around your customer journey, workload and operating model.
-              </p>
-            </div>
-            <a href="#project-enquiry" className="inline-flex shrink-0 items-center gap-2 text-sm font-bold text-[#087f91] transition hover:text-[#075c69]">
-              Scope a service requirement <ArrowUpRight size={17} />
-            </a>
-          </div>
-
-          <div className="mt-11 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-            {services.map((service) => {
-              const Icon = service.icon;
-              return (
-                <article key={service.number} className="group rounded-[1.35rem] border border-slate-200 bg-white p-6 shadow-[0_3px_14px_rgba(15,35,63,0.025)] transition duration-300 hover:-translate-y-1 hover:border-[#9ad8dc] hover:shadow-[0_20px_45px_rgba(15,35,63,0.08)] sm:p-7">
-                  <div className="flex items-center justify-between">
-                    <span className="text-xs font-bold tracking-[0.16em] text-slate-400">{service.number}</span>
-                    <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#eaf7f7] text-[#087f91] transition group-hover:bg-[#d9f2f3]">
-                      <Icon size={21} aria-hidden="true" />
-                    </div>
-                  </div>
-                  <h3 className="mt-6 text-xl font-semibold tracking-tight text-[#10233f]">{service.title}</h3>
-                  <p className="mt-3 min-h-[5.5rem] text-sm leading-7 text-slate-600">{service.text}</p>
-                  <div className="mt-5 flex flex-wrap gap-2">
-                    {service.examples.map((example) => (
-                      <span key={example} className="rounded-full bg-[#f1f5f9] px-3 py-1.5 text-xs font-medium text-slate-600">{example}</span>
-                    ))}
-                  </div>
-                </article>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      <section id="industries" className="scroll-mt-28 bg-white px-5 py-20 sm:px-8 sm:py-24">
-        <div className="mx-auto max-w-7xl">
-          <div className="max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#087f91]">Where we can help</p>
-            <h2 className="mt-4 text-3xl font-semibold tracking-tight text-[#10233f] sm:text-4xl">Support shaped around the way your industry works.</h2>
-            <p className="mt-4 text-base leading-7 text-slate-600">These are the sectors we are prioritising for project discussions. The exact work, systems and delivery requirements are assessed individually.</p>
-          </div>
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-            {industries.map((industry) => {
-              const Icon = industry.icon;
-              return (
-                <article key={industry.title} className="rounded-2xl border border-slate-200 bg-[#f9fbfd] p-5 transition hover:border-[#9ad8dc] hover:bg-white hover:shadow-lg">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#eaf7f7] text-[#087f91]"><Icon size={20} aria-hidden="true" /></div>
-                  <h3 className="mt-5 text-base font-bold text-[#10233f]">{industry.title}</h3>
-                  <p className="mt-2 text-sm leading-6 text-slate-600">{industry.text}</p>
-                </article>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      <section className="px-5 py-20 sm:px-8 sm:py-24">
-        <div className="mx-auto grid max-w-7xl overflow-hidden rounded-[2rem] bg-[#eaf4f4] lg:grid-cols-[0.9fr_1.1fr]">
-          <div className="relative flex flex-col justify-center overflow-hidden bg-[#0b2947] p-7 text-white sm:p-10 lg:p-12">
-            <div className="pointer-events-none absolute -bottom-24 -right-24 h-72 w-72 rounded-full border-[42px] border-[#0fb5c1]/15" />
-            <div className="relative">
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#8de0e4]">Start with a focused pilot</p>
-              <h2 className="mt-4 text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">Considering a 10–20 seat support pilot?</h2>
-              <p className="mt-5 max-w-lg text-sm leading-7 text-slate-300 sm:text-base">
-                Tell us what your customers need, when they need it and how much work is expected. We will review the operational requirements and determine whether a pilot can be planned responsibly.
-              </p>
-              <a href="#project-enquiry" className="mt-8 inline-flex min-h-12 items-center gap-2 rounded-full bg-[#a9d847] px-5 py-3 text-sm font-bold text-[#09213e] transition hover:bg-[#b9e85b]">
-                Discuss your pilot <ArrowRight size={17} />
-              </a>
-            </div>
-          </div>
-          <div className="p-7 sm:p-10 lg:p-12">
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#087f91]">What we assess before confirming</p>
-            <h3 className="mt-3 text-2xl font-semibold tracking-tight text-[#10233f]">A practical mobilisation checklist.</h3>
-            <div className="mt-7 grid gap-x-6 gap-y-5 sm:grid-cols-2">
-              {pilotItems.map((item) => (
-                <div key={item} className="flex items-start gap-3">
-                  <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#d9efad] text-[#42650d]"><Check size={14} /></span>
-                  <span className="text-sm leading-6 text-slate-700">{item}</span>
-                </div>
-              ))}
-            </div>
-            <p className="mt-8 border-t border-[#cbdedd] pt-5 text-xs leading-5 text-slate-500">
-              Pilot size, recruitment, training and go-live dates are subject to feasibility and are not represented as an already deployed team.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section id="delivery" className="scroll-mt-28 bg-[#071a33] px-5 py-20 text-white sm:px-8 sm:py-24">
-        <div className="mx-auto max-w-7xl">
-          <div className="max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#8de0e4]">A clear path from brief to launch</p>
-            <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">A delivery plan before a delivery promise.</h2>
-            <p className="mt-4 text-base leading-7 text-slate-300">We do not assume every enquiry is operationally suitable. Each project moves through scope, feasibility and written agreement before mobilisation begins.</p>
-          </div>
-          <div className="relative mt-12 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
-            {delivery.map((item, index) => (
-              <article key={item.step} className="relative rounded-2xl border border-white/10 bg-white/[0.045] p-6">
-                <div className="flex items-center justify-between">
-                  <span className="text-xs font-bold tracking-[0.2em] text-[#8de0e4]">{item.step}</span>
-                  <span className="h-2 w-2 rounded-full bg-[#a9d847]" />
-                </div>
-                <h3 className="mt-7 text-lg font-semibold text-white">{item.title}</h3>
-                <p className="mt-3 text-sm leading-7 text-slate-300">{item.text}</p>
-                {index < delivery.length - 1 && <div className="absolute -right-3 top-8 z-10 hidden h-6 w-6 items-center justify-center rounded-full bg-[#a9d847] text-[#09213e] xl:flex"><ArrowRight size={13} /></div>}
               </article>
             ))}
           </div>
-          <div className="mt-8 rounded-2xl border border-[#8de0e4]/20 bg-[#0b2947] p-5 sm:p-6">
-            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-              <div className="flex items-start gap-3">
-                <ShieldCheck className="mt-0.5 shrink-0 text-[#8de0e4]" size={22} />
-                <div>
-                  <h3 className="font-semibold text-white">Data handling is part of project design.</h3>
-                  <p className="mt-1 max-w-3xl text-sm leading-6 text-slate-300">Access, confidentiality, data categories, retention and security responsibilities must be reviewed and agreed before operational access is granted. Please do not send customer personal data, passwords or live credentials with an initial enquiry.</p>
-                </div>
-              </div>
-              <a href="#project-enquiry" className="inline-flex shrink-0 items-center gap-2 text-sm font-bold text-[#a9d847] hover:text-white">Discuss requirements <ArrowUpRight size={16} /></a>
+        </div>
+      </section>
+
+      <section id="industries" className="scroll-mt-28 border-y border-[#e2eae5] bg-[#f2f6f3] px-5 py-20 sm:px-8 sm:py-24">
+        <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.72fr_1.28fr]">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-[0.19em] text-[#087f91]">Who we can support</p>
+            <h2 className="mt-4 max-w-md text-3xl font-semibold leading-[1.12] tracking-[-0.04em] text-[#10243b] sm:text-4xl">
+              Built around the realities of your industry.
+            </h2>
+            <p className="mt-5 max-w-md text-base leading-7 text-[#667789]">
+              We welcome enquiries from businesses with customer journeys that benefit from reliable communication and well-managed routine operations.
+            </p>
+          </div>
+          <div className="grid gap-x-8 sm:grid-cols-2">
+            {industries.map((industry, index) => {
+              const Icon = industry.icon;
+              return (
+                <article key={industry.title} className={"flex gap-4 border-[#d8e3dd] py-5 " + (index < 3 ? "border-b" : "border-b-0")}>
+                  <span className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white text-[#087f91] shadow-sm"><Icon size={19} /></span>
+                  <div>
+                    <h3 className="font-semibold text-[#14283f]">{industry.title}</h3>
+                    <p className="mt-1.5 text-sm leading-6 text-[#667789]">{industry.description}</p>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      <section className="px-5 py-20 sm:px-8 sm:py-28">
+        <div className="mx-auto grid max-w-7xl overflow-hidden rounded-[2rem] bg-[#e9f2eb] lg:grid-cols-[0.82fr_1.18fr]">
+          <div className="relative overflow-hidden bg-[#a8d544] px-7 py-10 sm:px-10 sm:py-12">
+            <div className="absolute -bottom-20 -right-12 h-64 w-64 rounded-full border-[42px] border-white/20" />
+            <p className="relative text-xs font-bold uppercase tracking-[0.18em] text-[#294312]">A practical place to begin</p>
+            <div className="relative mt-6 flex items-end gap-3">
+              <span className="text-[5.8rem] font-semibold leading-[0.85] tracking-[-0.09em] text-[#10243b] sm:text-[7.5rem]">10–20</span>
+              <span className="pb-2 text-lg font-semibold leading-tight text-[#294312]">seat<br />pilot</span>
             </div>
+            <p className="relative mt-7 max-w-sm text-base leading-7 text-[#314a1d]">
+              Exploring a focused pilot? We can assess the right team size, scope and mobilisation plan around your actual workload.
+            </p>
+            <p className="relative mt-5 text-xs leading-5 text-[#405d25]">
+              A pilot is subject to recruitment, training, commercial agreement and operational readiness.
+            </p>
+          </div>
+          <div className="px-7 py-10 sm:px-10 sm:py-12 lg:px-12">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#087f91]">What we assess together</p>
+            <h2 className="mt-4 max-w-xl text-2xl font-semibold leading-tight tracking-[-0.035em] text-[#10243b] sm:text-3xl">
+              A sound launch starts with the right questions.
+            </h2>
+            <p className="mt-4 max-w-xl text-sm leading-7 text-[#667789]">
+              Before confirming capacity or timing, we review the operational details that make a project workable.
+            </p>
+            <div className="mt-8 grid gap-x-7 gap-y-5 sm:grid-cols-2">
+              {pilotChecks.map((item) => (
+                <div key={item} className="flex items-start gap-3">
+                  <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white text-[#668b1d]"><Check size={13} strokeWidth={3} /></span>
+                  <span className="text-sm leading-6 text-[#405267]">{item}</span>
+                </div>
+              ))}
+            </div>
+            <a href="#project-enquiry" className="mt-9 inline-flex items-center gap-2 text-sm font-bold text-[#087f91] transition hover:text-[#075b67]">
+              Talk through a pilot <ArrowUpRight size={16} />
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="delivery" className="scroll-mt-28 border-y border-[#e2eae5] bg-white px-5 py-20 sm:px-8 sm:py-28">
+        <div className="mx-auto max-w-7xl">
+          <div className="grid gap-7 lg:grid-cols-[0.85fr_1.15fr] lg:items-end">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.19em] text-[#087f91]">How we work</p>
+              <h2 className="mt-4 max-w-lg text-3xl font-semibold leading-[1.12] tracking-[-0.04em] text-[#10243b] sm:text-4xl lg:text-[3rem]">
+                A clear path from first conversation to launch.
+              </h2>
+            </div>
+            <p className="max-w-2xl text-base leading-8 text-[#667789] lg:justify-self-end">
+              We keep the process practical and transparent. Each stage has a clear purpose, and commitments are made only when the details are understood.
+            </p>
+          </div>
+          <div className="mt-14 grid gap-9 md:grid-cols-4 md:gap-6">
+            {deliverySteps.map((step, index) => (
+              <article key={step.number} className="relative border-t border-[#cad9d1] pt-6">
+                <span className="absolute -top-[5px] left-0 h-2.5 w-2.5 rounded-full bg-[#a8d544] ring-4 ring-white" />
+                <p className="text-sm font-bold tracking-[0.16em] text-[#087f91]">{step.number}</p>
+                <h3 className="mt-4 text-xl font-semibold tracking-[-0.025em] text-[#14283f]">{step.title}</h3>
+                <p className="mt-3 text-sm leading-7 text-[#667789]">{step.text}</p>
+                {index < deliverySteps.length - 1 ? <ArrowRight size={17} className="mt-6 hidden text-[#9bacb8] md:block" aria-hidden="true" /> : null}
+              </article>
+            ))}
           </div>
         </div>
       </section>
 
       <section className="px-5 py-20 sm:px-8 sm:py-24">
-        <div className="mx-auto max-w-7xl">
-          <div className="max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#087f91]">Operating discipline</p>
-            <h2 className="mt-4 text-3xl font-semibold tracking-tight text-[#10233f] sm:text-4xl">The controls are agreed before the work begins.</h2>
-            <p className="mt-4 text-base leading-7 text-slate-600">A support operation needs more than people answering calls. These are the operating areas we expect to define with each client and document in the project plan.</p>
+        <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.78fr_1.22fr]">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-[0.19em] text-[#087f91]">The way we operate</p>
+            <h2 className="mt-4 max-w-md text-3xl font-semibold leading-[1.12] tracking-[-0.04em] text-[#10243b] sm:text-4xl">
+              Good service needs good operating habits.
+            </h2>
+            <p className="mt-5 max-w-md text-base leading-7 text-[#667789]">
+              Customer experience is shaped by the work behind every interaction. We expect the operating basics to be visible, agreed and reviewed.
+            </p>
           </div>
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {operatingControls.map((control, index) => (
-              <article key={control.title} className="rounded-2xl border border-slate-200 bg-white p-6">
-                <span className="text-xs font-bold tracking-[0.16em] text-[#087f91]">0{index + 1}</span>
-                <h3 className="mt-4 text-lg font-semibold text-[#10233f]">{control.title}</h3>
-                <p className="mt-3 text-sm leading-7 text-slate-600">{control.text}</p>
+          <div className="divide-y divide-[#dfe8e3] border-y border-[#dfe8e3]">
+            {operatingPrinciples.map((principle, index) => (
+              <article key={principle.title} className="grid gap-3 py-6 sm:grid-cols-[3.25rem_1fr] sm:gap-5 sm:py-7">
+                <span className="text-sm font-bold tracking-[0.16em] text-[#087f91]">0{index + 1}</span>
+                <div>
+                  <h3 className="text-lg font-semibold text-[#14283f]">{principle.title}</h3>
+                  <p className="mt-2 max-w-2xl text-sm leading-7 text-[#667789]">{principle.text}</p>
+                </div>
               </article>
             ))}
           </div>
@@ -486,134 +441,141 @@ export default function CustomerSupportOutsourcingPage() {
 
       <SpsFaqAccordion />
 
-      <section id="leadership" className="scroll-mt-28 bg-white px-5 py-20 sm:px-8 sm:py-24">
+      <section id="leadership" className="scroll-mt-28 border-y border-[#e2eae5] bg-[#f1f6f3] px-5 py-20 sm:px-8 sm:py-24">
         <div className="mx-auto max-w-7xl">
-          <div className="grid gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:items-end">
+          <div className="grid gap-8 lg:grid-cols-[0.78fr_1.22fr] lg:items-end">
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#087f91]">Leadership</p>
-              <h2 className="mt-4 text-3xl font-semibold tracking-tight text-[#10233f] sm:text-4xl">Direct leadership. Clear ownership.</h2>
+              <p className="text-xs font-bold uppercase tracking-[0.19em] text-[#087f91]">The people behind SPS</p>
+              <h2 className="mt-4 max-w-md text-3xl font-semibold leading-[1.12] tracking-[-0.04em] text-[#10243b] sm:text-4xl">
+                Leadership that stays close to the work.
+              </h2>
             </div>
-            <p className="max-w-2xl text-base leading-7 text-slate-600">SPS Nexus Tech is led by its founders. Client requirements, people planning and project readiness are reviewed with leadership involvement.</p>
+            <p className="max-w-2xl text-base leading-7 text-[#667789]">
+              Company direction, client relationships and people planning are led by the founders, with project requirements reviewed before delivery commitments are made.
+            </p>
           </div>
-          <div className="mt-10 grid gap-5 md:grid-cols-2">
-            <article className="flex flex-col gap-5 rounded-[1.6rem] border border-slate-200 bg-[#f8fafc] p-5 sm:flex-row sm:items-center sm:p-6">
-              <img
-                src="/images/abhishek-shukla-leadership-full.webp"
-                alt="Abhishek Shukla"
-                width={384}
-                height={426}
-                loading="lazy"
-                className="h-52 w-full shrink-0 rounded-2xl border border-slate-200 bg-white object-contain sm:h-48 sm:w-40"
-              />
-              <div>
+
+          <div className="mt-11 grid gap-5 lg:grid-cols-2">
+            <article className="grid overflow-hidden rounded-[1.7rem] border border-[#e0e8e3] bg-white shadow-[0_12px_36px_rgba(20,40,63,0.05)] sm:grid-cols-[0.82fr_1.18fr]">
+              <div className="min-h-[17rem] bg-[#e7eee9]">
+                <img
+                  src="/images/abhishek-shukla-leadership-full.webp"
+                  alt="Abhishek Shukla, Founder, Director and CEO"
+                  width={384}
+                  height={426}
+                  loading="lazy"
+                  className="h-full min-h-[17rem] w-full object-contain"
+                />
+              </div>
+              <div className="flex flex-col justify-center p-6 sm:p-7">
                 <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#087f91]">Founder</p>
-                <h3 className="mt-2 text-xl font-semibold text-[#10233f]">Abhishek Shukla</h3>
+                <h3 className="mt-2 text-2xl font-semibold tracking-[-0.03em] text-[#10243b]">Abhishek Shukla</h3>
                 <p className="mt-1 text-sm font-semibold text-[#087f91]">Founder, Director &amp; CEO</p>
-                <p className="mt-3 text-sm leading-6 text-slate-600">Leads company direction, client relationships and business development, bringing 7+ years of personal experience across customer experience and operations.</p>
-                <a
-                  href="https://www.linkedin.com/in/abhishek-shukla-cx"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-4 inline-flex w-fit items-center gap-2 rounded-full border border-[#b8dfe0] bg-white px-4 py-2 text-xs font-bold text-[#087f91] transition hover:border-[#087f91] hover:bg-[#eefafa]"
-                  aria-label="Connect with Abhishek Shukla on LinkedIn"
-                >
-                  <span aria-hidden="true" className="inline-flex h-4 w-4 items-center justify-center rounded-[3px] bg-[#0A66C2] text-[10px] font-extrabold leading-none text-white">in</span> Connect on LinkedIn <ArrowUpRight size={14} aria-hidden="true" />
+                <p className="mt-4 text-sm leading-7 text-[#667789]">Leads company direction, client relationships and business development, drawing on 7+ years of personal experience across customer experience and operations.</p>
+                <a href="https://www.linkedin.com/in/abhishek-shukla-cx" target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex w-fit items-center gap-2 text-sm font-bold text-[#087f91] hover:text-[#075b67]" aria-label="Connect with Abhishek Shukla on LinkedIn">
+                  <span aria-hidden="true" className="inline-flex h-5 w-5 items-center justify-center rounded-[3px] bg-[#0A66C2] text-[11px] font-extrabold leading-none text-white">in</span>
+                  Connect on LinkedIn <ArrowUpRight size={15} />
                 </a>
               </div>
             </article>
-            <article className="flex flex-col gap-5 rounded-[1.6rem] border border-slate-200 bg-[#f8fafc] p-5 sm:flex-row sm:items-center sm:p-6">
-              <img
-                src="https://wmntszoaeernhtogiqal.supabase.co/storage/v1/object/public/company-media/U82200DL2026PTC473526/photo-a0669ecee69741e197e90a9c3c43c366.webp"
-                alt="Abhay Shukla"
-                width={848}
-                height={1264}
-                loading="lazy"
-                className="h-52 w-full shrink-0 rounded-2xl border border-slate-200 bg-white object-cover sm:h-48 sm:w-40"
-              />
-              <div>
+
+            <article className="grid overflow-hidden rounded-[1.7rem] border border-[#e0e8e3] bg-white shadow-[0_12px_36px_rgba(20,40,63,0.05)] sm:grid-cols-[0.82fr_1.18fr]">
+              <div className="min-h-[17rem] bg-[#e7eee9]">
+                <img
+                  src="https://wmntszoaeernhtogiqal.supabase.co/storage/v1/object/public/company-media/U82200DL2026PTC473526/photo-a0669ecee69741e197e90a9c3c43c366.webp"
+                  alt="Abhay Shukla, Co-Founder, Director and CHRO"
+                  width={848}
+                  height={1264}
+                  loading="lazy"
+                  className="h-full min-h-[17rem] w-full object-cover object-center"
+                />
+              </div>
+              <div className="flex flex-col justify-center p-6 sm:p-7">
                 <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#087f91]">Co-founder</p>
-                <h3 className="mt-2 text-xl font-semibold text-[#10233f]">Abhay Shukla</h3>
+                <h3 className="mt-2 text-2xl font-semibold tracking-[-0.03em] text-[#10243b]">Abhay Shukla</h3>
                 <p className="mt-1 text-sm font-semibold text-[#087f91]">Co-Founder, Director &amp; CHRO</p>
-                <p className="mt-3 text-sm leading-6 text-slate-600">Leads people strategy, HR, talent planning and workplace development to support project-specific team mobilisation.</p>
+                <p className="mt-4 text-sm leading-7 text-[#667789]">Leads people strategy, HR, talent planning and workplace development to support project-specific team mobilisation.</p>
               </div>
             </article>
           </div>
-          <p className="mt-5 text-xs leading-5 text-slate-500">The experience stated above refers to the founder’s professional background, not the operating history of SPS Nexus Tech Private Limited.</p>
+          <p className="mt-5 text-xs leading-5 text-[#819092]">The experience stated above refers to the founder’s professional background, not the operating history of SPS Nexus Tech Private Limited.</p>
         </div>
       </section>
 
-      <section id="company" className="scroll-mt-28 border-y border-slate-200 bg-[#f0f5f8] px-5 py-16 sm:px-8 sm:py-20">
-        <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[1fr_1fr] lg:items-center">
-          <div>
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#087f91]">Corporate information</p>
-            <h2 className="mt-4 text-3xl font-semibold tracking-tight text-[#10233f] sm:text-4xl">SPS Nexus Tech Private Limited</h2>
-            <p className="mt-4 max-w-xl text-base leading-7 text-slate-600">An India-based company focused on human-led customer support, contact centre and back-office outsourcing project opportunities.</p>
-            <p className="mt-5 text-sm font-medium text-[#10233f]">Human Connections. Smarter Support. Stronger Businesses.</p>
-          </div>
-          <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
-            <div className="grid gap-5 sm:grid-cols-2">
-              <div><p className="text-xs font-semibold uppercase tracking-[0.13em] text-slate-400">Corporate identity number</p><p className="mt-2 font-semibold text-[#10233f]">U82200DL2026PTC473526</p></div>
-              <div><p className="text-xs font-semibold uppercase tracking-[0.13em] text-slate-400">Incorporated</p><p className="mt-2 font-semibold text-[#10233f]">21 December 2026</p></div>
-              <div><p className="text-xs font-semibold uppercase tracking-[0.13em] text-slate-400">Registered location</p><p className="mt-2 inline-flex items-center gap-2 font-semibold text-[#10233f]"><MapPin size={16} className="text-[#087f91]" /> New Delhi, Delhi, India</p></div>
-              <div><p className="text-xs font-semibold uppercase tracking-[0.13em] text-slate-400">Enquiries</p><a href="mailto:abhishek@iabhishekshukla.com" className="mt-2 inline-flex items-center gap-2 font-semibold text-[#087f91] hover:underline"><Mail size={16} /> Email the company</a></div>
+      <section id="company" className="scroll-mt-28 px-5 py-16 sm:px-8 sm:py-20">
+        <div className="mx-auto max-w-7xl">
+          <div className="flex flex-col gap-5 border-b border-[#dfe8e3] pb-8 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.19em] text-[#087f91]">Corporate information</p>
+              <h2 className="mt-3 text-2xl font-semibold tracking-[-0.035em] text-[#10243b] sm:text-3xl">SPS Nexus Tech Private Limited</h2>
+              <p className="mt-2 max-w-2xl text-sm leading-6 text-[#667789]">An India-based company focused on human-led customer support, contact centre and back-office outsourcing project opportunities.</p>
             </div>
-            <p className="mt-6 border-t border-slate-100 pt-5 text-xs leading-5 text-slate-500">Company identity details are provided for transparency. Project availability and delivery commitments are confirmed separately for each requirement.</p>
-            <a
-              href="https://companies.dubleu.co/company/sps-nexus-tech-private-limited-U82200DL2026PTC473526"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-[#087f91] transition hover:text-[#075c69]"
-            >
-              View company registration profile <ArrowUpRight size={16} aria-hidden="true" />
-            </a>
+            <p className="text-sm font-semibold text-[#087f91]">Human Connections. Smarter Support. Stronger Businesses.</p>
           </div>
+          <div className="grid gap-6 py-8 sm:grid-cols-2 lg:grid-cols-4">
+            <div><p className="text-[11px] font-bold uppercase tracking-[0.15em] text-[#87959f]">Corporate identity number</p><p className="mt-2 text-sm font-semibold text-[#14283f]">U82200DL2026PTC473526</p></div>
+            <div><p className="text-[11px] font-bold uppercase tracking-[0.15em] text-[#87959f]">Date of incorporation</p><p className="mt-2 text-sm font-semibold text-[#14283f]">21 December 2026</p></div>
+            <div><p className="text-[11px] font-bold uppercase tracking-[0.15em] text-[#87959f]">Registered location</p><p className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-[#14283f]"><MapPin size={15} className="text-[#087f91}" /> New Delhi, Delhi, India</p></div>
+            <div><p className="text-[11px] font-bold uppercase tracking-[0.15em] text-[#87959f]">Business enquiries</p><a href="mailto:abhishek@iabhishekshukla.com" className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-[#087f91] hover:underline"><Mail size={15} /> Email the company</a></div>
+          </div>
+          <a href="https://companies.dubleu.co/company/sps-nexus-tech-private-limited-U82200DL2026PTC473526" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-bold text-[#087f91] hover:text-[#075b67]">
+            View company registration profile <ArrowUpRight size={16} />
+          </a>
         </div>
       </section>
 
       <section className="bg-[#071a33] px-5 py-20 text-white sm:px-8 sm:py-24">
-        <div className="mx-auto max-w-7xl">
-          <div className="grid gap-10 lg:grid-cols-[0.72fr_1.28fr] lg:items-start">
-            <div className="lg:sticky lg:top-32">
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#8de0e4]">Start a conversation</p>
-              <h2 className="mt-4 text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">Tell us what your customers need.</h2>
-              <p className="mt-5 text-base leading-7 text-slate-300">Share a brief outline of your requirement. We will use it to understand the scope and whether a project discussion is appropriate.</p>
-              <div className="mt-8 space-y-4 border-t border-white/10 pt-6">
-                <div className="flex items-start gap-3">
-                  <Mail size={19} className="mt-0.5 text-[#8de0e4]" />
-                  <div><p className="text-xs uppercase tracking-[0.13em] text-slate-400">Business enquiries</p><a href="mailto:abhishek@iabhishekshukla.com" className="mt-1 inline-block font-semibold text-white hover:text-[#8de0e4]">abhishek@iabhishekshukla.com</a></div>
-                </div>
-                <div className="flex items-start gap-3">
-                  <MapPin size={19} className="mt-0.5 text-[#a9d847]" />
-                  <div><p className="text-xs uppercase tracking-[0.13em] text-slate-400">Company location</p><p className="mt-1 font-semibold text-white">New Delhi, India</p></div>
-                </div>
+        <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.68fr_1.32fr] lg:gap-14">
+          <div className="lg:sticky lg:top-32 lg:self-start">
+            <p className="text-xs font-bold uppercase tracking-[0.19em] text-[#b7e66a]">Start a conversation</p>
+            <h2 className="mt-5 max-w-md text-3xl font-semibold leading-[1.1] tracking-[-0.04em] sm:text-4xl lg:text-[3.15rem]">
+              Let’s understand what your customers need.
+            </h2>
+            <p className="mt-5 max-w-md text-base leading-7 text-slate-300">
+              Tell us a little about your operation. We’ll use the brief to understand the requirement and whether a project discussion is the right next step.
+            </p>
+            <div className="mt-8 space-y-4 border-t border-white/15 pt-6">
+              <div className="flex items-start gap-3">
+                <Mail size={18} className="mt-0.5 text-[#b7e66a]" />
+                <div><p className="text-[11px] font-bold uppercase tracking-[0.14em] text-slate-400">Business enquiries</p><a href="mailto:abhishek@iabhishekshukla.com" className="mt-1 inline-block text-sm font-semibold text-white hover:text-[#b7e66a]">abhishek@iabhishekshukla.com</a></div>
               </div>
-              <p className="mt-8 text-xs leading-5 text-slate-500">Please do not include passwords, system credentials or customer personal data in this initial enquiry.</p>
+              <div className="flex items-start gap-3">
+                <MapPin size={18} className="mt-0.5 text-[#b7e66a]" />
+                <div><p className="text-[11px] font-bold uppercase tracking-[0.14em] text-slate-400">Based in</p><p className="mt-1 text-sm font-semibold text-white">New Delhi, India</p></div>
+              </div>
             </div>
-            <div id="project-enquiry" className="scroll-mt-28">
-              <SpsBpoEnquiryForm />
-            </div>
+            <p className="mt-8 text-xs leading-5 text-slate-400">Please do not include passwords, system credentials or customer personal data in an initial enquiry.</p>
+          </div>
+          <div id="project-enquiry" className="scroll-mt-28">
+            <SpsBpoEnquiryForm />
           </div>
         </div>
       </section>
 
       <footer className="bg-[#041225] px-5 py-8 text-slate-400 sm:px-8">
-        <div className="mx-auto flex max-w-7xl flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
-          <div className="flex items-center gap-4">
-            <img
-              src="/sps-nexus-tech-private-limited-logo.webp"
-              alt="SPS Nexus Tech Private Limited"
-              width={500}
-              height={300}
-              className="h-[58px] w-[104px] object-contain"
-            />
-            <p className="text-xs text-slate-500">© {new Date().getFullYear()} All rights reserved.</p>
+        <div className="mx-auto max-w-7xl">
+          <div className="grid gap-8 border-b border-white/10 pb-8 md:grid-cols-[1fr_auto] md:items-center">
+            <div className="flex items-center gap-5">
+              <img src="/sps-nexus-tech-private-limited-logo.webp" alt="SPS Nexus Tech Private Limited" width={500} height={300} className="h-[76px] w-[132px] object-contain" />
+              <div><p className="text-sm font-semibold text-white">SPS Nexus Tech Private Limited</p><p className="mt-1 text-xs text-slate-500">Human Connections. Smarter Support. Stronger Businesses.</p></div>
+            </div>
+            <div className="flex flex-wrap gap-x-6 gap-y-3 text-sm">
+              <a href="#services" className="hover:text-white">Services</a>
+              <a href="#industries" className="hover:text-white">Industries</a>
+              <a href="#delivery" className="hover:text-white">How we work</a>
+              <a href="#leadership" className="hover:text-white">Leadership</a>
+              <a href="#company" className="hover:text-white">Company</a>
+            </div>
           </div>
-          <div className="flex flex-wrap gap-x-5 gap-y-3 text-sm">
-            <a href="https://www.linkedin.com/in/abhishek-shukla-cx" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 transition hover:text-white"><span aria-hidden="true" className="inline-flex h-4 w-4 items-center justify-center rounded-[3px] bg-[#0A66C2] text-[10px] font-extrabold leading-none text-white">in</span> LinkedIn</a>
-            <a href="mailto:abhishek@iabhishekshukla.com" className="transition hover:text-white">Business enquiries</a>
-            <a href="https://companies.dubleu.co/company/sps-nexus-tech-private-limited-U82200DL2026PTC473526" target="_blank" rel="noopener noreferrer" className="transition hover:text-white">Company profile</a>
-            <a href="/privacy" className="transition hover:text-white">Privacy</a>
-            <a href="/terms" className="transition hover:text-white">Terms</a>
+          <div className="flex flex-col gap-4 pt-6 text-xs sm:flex-row sm:items-center sm:justify-between">
+            <p>© {new Date().getFullYear()} SPS Nexus Tech Private Limited. All rights reserved.</p>
+            <div className="flex flex-wrap gap-x-5 gap-y-3">
+              <a href="https://www.linkedin.com/in/abhishek-shukla-cx" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 hover:text-white"><span aria-hidden="true" className="inline-flex h-4 w-4 items-center justify-center rounded-[3px] bg-[#0A66C2] text-[10px] font-extrabold leading-none text-white">in</span> LinkedIn</a>
+              <a href="mailto:abhishek@iabhishekshukla.com" className="hover:text-white">Business enquiries</a>
+              <a href="https://companies.dubleu.co/company/sps-nexus-tech-private-limited-U82200DL2026PTC473526" target="_blank" rel="noopener noreferrer" className="hover:text-white">Company profile</a>
+              <a href="/privacy" className="hover:text-white">Privacy</a>
+              <a href="/terms" className="hover:text-white">Terms</a>
+            </div>
           </div>
         </div>
       </footer>
