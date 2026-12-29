@@ -557,7 +557,7 @@ export default function CustomerSupportOutsourcingPage() {
           <div className="grid gap-8 border-b border-white/10 pb-8 md:grid-cols-[1fr_auto] md:items-center">
             <div className="flex items-center gap-5">
               <img src="/sps-nexus-tech-private-limited-logo.webp" alt="SPS Nexus Tech Private Limited" width={500} height={300} className="h-[76px] w-[132px] object-contain" />
-              <div><p className="text-sm font-semibold text-white">SPS Nexus Tech Private Limited</p><p className="mt-1 text-xs text-slate-500">Human Connections. Smarter Support. Stronger Businesses.</p></div>
+              <p className="max-w-xs text-xs leading-5 text-slate-500">Human Connections. Smarter Support. Stronger Businesses.</p>
             </div>
             <div className="flex flex-wrap gap-x-6 gap-y-3 text-sm">
               <a href="#services" className="hover:text-white">Services</a>
