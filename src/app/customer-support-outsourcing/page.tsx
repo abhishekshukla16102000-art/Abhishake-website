@@ -13,6 +13,7 @@ import {
   Headphones,
   Mail,
   MapPin,
+  Linkedin,
   MessageSquareText,
   PhoneCall,
   ShieldCheck,
@@ -510,6 +511,15 @@ export default function CustomerSupportOutsourcingPage() {
                 <h3 className="mt-2 text-xl font-semibold text-[#10233f]">Abhishek Shukla</h3>
                 <p className="mt-1 text-sm font-semibold text-[#087f91]">Founder, Director &amp; CEO</p>
                 <p className="mt-3 text-sm leading-6 text-slate-600">Leads company direction, client relationships and business development, bringing 7+ years of personal experience across customer experience and operations.</p>
+                <a
+                  href="https://www.linkedin.com/in/abhishek-shukla-cx"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-4 inline-flex w-fit items-center gap-2 rounded-full border border-[#b8dfe0] bg-white px-4 py-2 text-xs font-bold text-[#087f91] transition hover:border-[#087f91] hover:bg-[#eefafa]"
+                  aria-label="Connect with Abhishek Shukla on LinkedIn"
+                >
+                  <Linkedin size={15} aria-hidden="true" /> Connect on LinkedIn <ArrowUpRight size={14} aria-hidden="true" />
+                </a>
               </div>
             </article>
             <article className="flex flex-col gap-5 rounded-[1.6rem] border border-slate-200 bg-[#f8fafc] p-5 sm:flex-row sm:items-center sm:p-6">
@@ -549,6 +559,14 @@ export default function CustomerSupportOutsourcingPage() {
               <div><p className="text-xs font-semibold uppercase tracking-[0.13em] text-slate-400">Enquiries</p><a href="mailto:abhishek@iabhishekshukla.com" className="mt-2 inline-flex items-center gap-2 font-semibold text-[#087f91] hover:underline"><Mail size={16} /> Email the company</a></div>
             </div>
             <p className="mt-6 border-t border-slate-100 pt-5 text-xs leading-5 text-slate-500">Company identity details are provided for transparency. Project availability and delivery commitments are confirmed separately for each requirement.</p>
+            <a
+              href="https://companies.dubleu.co/company/sps-nexus-tech-private-limited-U82200DL2026PTC473526"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-[#087f91] transition hover:text-[#075c69]"
+            >
+              View company registration profile <ArrowUpRight size={16} aria-hidden="true" />
+            </a>
           </div>
         </div>
       </section>
@@ -587,15 +605,16 @@ export default function CustomerSupportOutsourcingPage() {
               alt="SPS Nexus Tech Private Limited"
               width={500}
               height={300}
-              className="h-[56px] w-[94px] object-contain"
+              className="h-[58px] w-[104px] object-contain"
             />
-            <div><p className="text-sm font-semibold text-white">SPS Nexus Tech Pvt. Ltd.</p><p className="mt-1 text-xs">© {new Date().getFullYear()} All rights reserved.</p></div>
+            <p className="text-xs text-slate-500">© {new Date().getFullYear()} All rights reserved.</p>
           </div>
           <div className="flex flex-wrap gap-x-5 gap-y-3 text-sm">
+            <a href="https://www.linkedin.com/in/abhishek-shukla-cx" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 transition hover:text-white"><Linkedin size={15} /> LinkedIn</a>
+            <a href="mailto:abhishek@iabhishekshukla.com" className="transition hover:text-white">Business enquiries</a>
+            <a href="https://companies.dubleu.co/company/sps-nexus-tech-private-limited-U82200DL2026PTC473526" target="_blank" rel="noopener noreferrer" className="transition hover:text-white">Company profile</a>
             <a href="/privacy" className="transition hover:text-white">Privacy</a>
             <a href="/terms" className="transition hover:text-white">Terms</a>
-            <a href="mailto:abhishek@iabhishekshukla.com" className="transition hover:text-white">Contact</a>
-            <a href="/" className="transition hover:text-white">Founder profile</a>
           </div>
         </div>
       </footer>
