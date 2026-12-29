@@ -81,7 +81,7 @@ export default function SpsBpoEnquiryForm() {
         <div>
           <label htmlFor="sps-service" className={labelClass}>Service required *</label>
           <select id="sps-service" name="service" required defaultValue="" className={fieldClass}>
-            <option value="" disabled>Select a service</option>
+            <option value="" disabled>Choose a service…</option>
             <option>Inbound call handling</option>
             <option>Outbound calling</option>
             <option>Customer email / query support</option>
@@ -109,14 +109,14 @@ export default function SpsBpoEnquiryForm() {
         </div>
         <div className="flex items-end">
           <button type="submit" className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-[#09213e] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#12395f]">
-            Prepare enquiry email <ArrowUpRight size={16} />
+            Open enquiry email draft <ArrowUpRight size={16} />
           </button>
         </div>
       </form>
 
       <div className="mt-6 flex items-start gap-3 rounded-xl bg-[#f2f7f8] p-4">
         <ShieldCheck size={18} className="mt-0.5 shrink-0 text-[#087f91]" />
-        <p className="text-xs leading-5 text-slate-600">Selecting the button opens your email application with a draft. Review it and press Send in your email app. This form does not transmit or store your information automatically.</p>
+        <p className="text-xs leading-5 text-slate-600">Selecting the button opens your email application with a draft. Review it and press Send in your email app. This form opens a draft in your email application. It does not send or store your information automatically.</p>
       </div>
       <p className="mt-5 text-sm text-slate-500">Prefer to write directly? <a href="mailto:abhishek@iabhishekshukla.com" className="font-semibold text-[#087f91] hover:underline">abhishek@iabhishekshukla.com</a></p>
     </div>

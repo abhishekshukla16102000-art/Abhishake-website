@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import SpsBpoEnquiryForm from "@/components/SpsBpoEnquiryForm";
 import SpsFaqAccordion from "@/components/SpsFaqAccordion";
+import SpsBpoNavigation from "@/components/SpsBpoNavigation";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -21,15 +22,15 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Customer Support Outsourcing & BPO Services | SPS Nexus Tech",
+  title: "Customer Support Outsourcing for US & UK Businesses | SPS Nexus Tech",
   description:
-    "Explore human-led customer support, call handling, e-commerce support and back-office outsourcing with SPS Nexus Tech. Project scope, staffing and launch feasibility are confirmed before commitment.",
+    "India-based, human-led customer support and back-office outsourcing for growing US and UK businesses. Discuss inbound, outbound, e-commerce and service operations with SPS Nexus Tech.",
   alternates: { canonical: "/customer-support-outsourcing" },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: "https://www.iabhishekshukla.com/customer-support-outsourcing",
-    title: "Human-led Customer Support Outsourcing | SPS Nexus Tech",
+    title: "Human-led BPO & Customer Support Outsourcing | SPS Nexus Tech",
     description:
       "A people-led approach to customer support and back-office operations. Discuss a project or 10–20 seat pilot with SPS Nexus Tech.",
     siteName: "SPS Nexus Tech",
@@ -218,36 +219,8 @@ export default function CustomerSupportOutsourcingPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
-      <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-xl">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-5 px-4 py-2.5 sm:px-6 lg:px-8">
-          <a href="/" aria-label="SPS Nexus Tech home" className="flex shrink-0 items-center">
-            <img
-              src="/sps-nexus-tech-private-limited-logo.webp"
-              alt="SPS Nexus Tech Private Limited"
-              width={500}
-              height={300}
-              className="h-[64px] w-[112px] object-contain sm:h-[72px] sm:w-[124px] lg:h-[78px] lg:w-[130px]"
-            />
-          </a>
+      <SpsBpoNavigation />
 
-          <nav aria-label="Main navigation" className="hidden items-center gap-6 lg:flex">
-            <a href="#services" className="text-sm font-semibold text-slate-600 transition hover:text-[#087f91]">Services</a>
-            <a href="#industries" className="text-sm font-semibold text-slate-600 transition hover:text-[#087f91]">Industries</a>
-            <a href="#delivery" className="text-sm font-semibold text-slate-600 transition hover:text-[#087f91]">How we work</a>
-            <a href="#leadership" className="text-sm font-semibold text-slate-600 transition hover:text-[#087f91]">Leadership</a>
-            <a href="#company" className="text-sm font-semibold text-slate-600 transition hover:text-[#087f91]">Company</a>
-          </nav>
-
-          <a
-            href="#project-enquiry"
-            className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-full bg-[#09213e] px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#12395f] sm:px-5"
-          >
-            <span className="hidden sm:inline">Discuss a project</span>
-            <span className="sm:hidden">Enquire</span>
-            <ArrowUpRight size={16} aria-hidden="true" />
-          </a>
-        </div>
-      </header>
 
       <section className="relative isolate overflow-hidden bg-[#071a33] text-white">
         <div className="pointer-events-none absolute -right-40 -top-44 h-[34rem] w-[34rem] rounded-full bg-[#0cb7c6]/15 blur-3xl" />
@@ -259,18 +232,18 @@ export default function CustomerSupportOutsourcingPage() {
               SPS Nexus Tech · Human-led BPO
             </div>
             <h1 className="mt-7 max-w-3xl text-[2.6rem] font-semibold leading-[1.08] tracking-[-0.04em] sm:text-5xl lg:text-[3.65rem]">
-              Customer support that feels human.{" "}
-              <span className="text-[#8de0e4]">Operations built around your business.</span>
+              Customer support and back-office outsourcing{" "}
+              <span className="text-[#8de0e4]">built around your business.</span>
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
-              Human-led customer support and back-office outsourcing for growing businesses. We shape each project around your customers, channels, operating hours and service requirements.
+              SPS Nexus Tech is an India-based, human-led BPO company. We invite growing businesses in the US and UK to discuss clearly scoped inbound, outbound, email, e-commerce and back-office support projects.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
                 href="#project-enquiry"
                 className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#a9d847] px-6 py-3.5 font-bold text-[#09213e] shadow-[0_12px_34px_rgba(169,216,71,0.18)] transition hover:bg-[#b9e85b]"
               >
-                Discuss a 10–20 seat pilot <ArrowRight size={17} aria-hidden="true" />
+                Plan a 10–20 seat pilot <ArrowRight size={17} aria-hidden="true" />
               </a>
               <a
                 href="#services"
