@@ -9,8 +9,15 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
           <div className="col-span-1 md:col-span-2">
-            <p className="text-sm text-slate-400 max-w-md mb-6">
-              CX & AI Leader | Consultant | Project Leader | Author
+            <Link href="/" aria-label="SPS Nexus Tech Private Limited home" className="mb-6 inline-flex items-center rounded-xl bg-white px-3 py-2.5 shadow-sm">
+              <img
+                src="/sps-nexus-tech-private-limited-logo.webp"
+                alt="SPS Nexus Tech Private Limited"
+                className="block h-auto w-[156px] object-contain"
+              />
+            </Link>
+            <p className="mb-6 max-w-md text-sm leading-6 text-slate-400">
+              SPS Nexus Tech Private Limited brings together customer support outsourcing, contact centre operations, and practical business consulting.
             </p>
             <div className="flex items-center flex-wrap gap-4">
               <a href={siteConfig.social.linkedin} target="_blank" rel="noreferrer" className="text-slate-400 hover:text-white transition">LinkedIn</a>
