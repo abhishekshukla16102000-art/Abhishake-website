@@ -25,13 +25,13 @@ const recognitions = [
     href: "https://www.thinkers360.com/tl/badge/33328/9210",
   },
   {
-    name: "Top Voice",
+    name: "Top 100 Thought Leader",
     field: "Agile",
     image: "/certificates/thinkers360-agile.png",
     href: "https://www.thinkers360.com/tl/badge/33328/9211",
   },
   {
-    name: "Top Voice",
+    name: "Certified Expert",
     field: "Leadership",
     image: "/certificates/thinkers360-leadership.png",
     href: "https://www.thinkers360.com/tl/AbhishekShuklaCXandAILeader",
