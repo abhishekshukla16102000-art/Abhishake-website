@@ -150,9 +150,9 @@ const faqs = [
       "We welcome project enquiries from businesses in the US and UK. Required time-zone coverage, language needs, systems access, data-protection obligations and commercial feasibility are reviewed before confirming delivery.",
   },
   {
-    question: "Can we start with a 10–20 seat pilot?",
+    question: "Can we start with a 10 to 20 seat pilot?",
     answer:
-      "A 10–20 seat pilot can be discussed. The practical team size, recruitment plan, operating hours and launch timeline depend on the workload, role profile and feasibility review. A pilot is not confirmed until the delivery plan is agreed in writing.",
+      "A 10 to 20 seat pilot can be discussed. The practical team size, recruitment plan, operating hours and launch timeline depend on the workload, role profile and feasibility review. A pilot is not confirmed until the delivery plan is agreed in writing.",
   },
   {
     question: "How is project pricing decided?",
@@ -198,7 +198,7 @@ export default function CustomerSupportOutsourcingPage() {
               <span className="text-[#087f91]">part of your team.</span>
             </h1>
             <p className="mt-6 max-w-xl text-base leading-8 text-[#536477] sm:text-lg">
-              India-based, human-led support for US and UK businesses. We shape customer conversations and back-office workflows around your service hours, customer journey and operating requirements—not a one-size-fits-all package.
+              India-based, human-led support for US and UK businesses. We shape customer conversations and back-office workflows around your service hours, customer journey and operating requirements, rather than a one-size-fits-all package.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-4">
               <a
@@ -220,7 +220,7 @@ export default function CustomerSupportOutsourcingPage() {
               <span className="inline-flex items-center gap-2"><Check size={16} className="text-[#7fa92a]" /> Quality expectations agreed upfront</span>
             </div>
             <p className="mt-4 text-xs leading-5 text-[#718092]">
-              Begin with a scoped 10–20 seat pilot discussion. Team size, start date and coverage are confirmed only after feasibility and readiness checks.
+              Begin with a scoped 10 to 20 seat pilot discussion. Team size, start date and coverage are confirmed only after feasibility and readiness checks.
             </p>
           </div>
 
@@ -279,7 +279,7 @@ export default function CustomerSupportOutsourcingPage() {
               </h2>
             </div>
             <p className="max-w-2xl text-base leading-8 text-[#5e6e80] lg:justify-self-end">
-              From customer conversations to the operational work behind them, we start with your workflow—not a pre-packed service bundle. Together, we define what should be handled, how it should be handled and when to escalate.
+              From customer conversations to the operational work behind them, we start with your workflow, rather than a pre-packed service bundle. Together, we define what should be handled, how it should be handled and when to escalate.
             </p>
           </div>
 
@@ -345,11 +345,11 @@ export default function CustomerSupportOutsourcingPage() {
             <div className="absolute -bottom-20 -right-12 h-64 w-64 rounded-full border-[42px] border-white/20" />
             <p className="relative text-xs font-bold uppercase tracking-[0.18em] text-[#294312]">A focused way to get started</p>
             <div className="relative mt-6 flex items-end gap-3">
-              <span className="text-[5.8rem] font-semibold leading-[0.85] tracking-[-0.09em] text-[#10243b] sm:text-[7.5rem]">10–20</span>
+              <span className="text-[5.8rem] font-semibold leading-[0.85] tracking-[-0.09em] text-[#10243b] sm:text-[7.5rem]">10 to 20</span>
               <span className="pb-2 text-lg font-semibold leading-tight text-[#294312]">seat<br />pilot</span>
             </div>
             <p className="relative mt-7 max-w-sm text-base leading-7 text-[#314a1d]">
-              A 10–20 seat pilot is a starting point for discussion—not a capacity promise. We assess the workload, team profile and coverage first, then confirm whether the model is workable.
+              A 10 to 20 seat pilot is a starting point for discussion, not a capacity promise. We assess the workload, team profile and coverage first, then confirm whether the model is workable.
             </p>
             <p className="relative mt-5 text-xs leading-5 text-[#405d25]">
               Any proposed start date remains subject to recruitment, training, commercial agreement and operational readiness.
