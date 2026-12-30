@@ -121,7 +121,6 @@ const certificationGroups = [
   {
     heading: "Industry training and project recognition",
     items: [
-      "Certificate in Travel and Tourism, Skylark Institute of Travel",
       "Destination Training: Jordan and Orlando, Think Strawberries",
       "Orlando Destination Training, Think Strawberries",
       "Certificate of Achievement: Project Disha, 2019",
