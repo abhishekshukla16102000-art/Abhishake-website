@@ -169,6 +169,22 @@ export const websiteKnowledge: WebsitePassage[] = [
     tags: ["sps", "sps nexus tech", "bpo", "outsourcing", "call centre", "call center", "customer support", "human led", "project"],
   },
   {
+    id: "sps-buyer-evaluation",
+    audience: "sps",
+    title: "SPS Nexus Tech - How to evaluate an outsourcing partner",
+    href: "/customer-support-outsourcing#buyer-journey",
+    content: "A careful outsourcing decision can move through five stages. First, identify the trigger, such as growing contact volumes, longer service hours, seasonal demand, new channels or a gap with an existing provider. Second, build a shortlist by comparing relevant service fit, clarity of scope and communication. Third, complete due diligence on team capability, training, quality checks, escalation, access controls and data handling. Fourth, agree a contained pilot with measures and reporting in advance. Fifth, scale seats, hours or processes only when results and operational readiness support the next step. SPS Nexus Tech encourages clients to define their workload and requirements before staffing or start-date commitments are made.",
+    tags: ["buyer guide", "choose provider", "choose outsourcing", "evaluate provider", "shortlist", "due diligence", "pilot", "scale", "outsourcing partner", "vendor evaluation", "how to choose"],
+  },
+  {
+    id: "sps-security-due-diligence",
+    audience: "sps",
+    title: "SPS Nexus Tech - Security and due diligence questions",
+    href: "/customer-support-outsourcing#buyer-journey",
+    content: "Before a project is agreed, clients should explain their data protection obligations, system access rules, customer information handling expectations, audit requirements and escalation controls. SPS Nexus Tech reviews project-specific requirements before confirming scope. The website does not claim a specific security certification or regulatory approval, so clients should request confirmation of any required evidence during due diligence rather than assume it is held.",
+    tags: ["security", "data protection", "certification", "compliance", "audit", "privacy", "due diligence", "access control", "customer data"],
+  },
+  {
     id: "sps-inbound",
     audience: "sps",
     title: "SPS NEXUS TECH — Inbound call handling",
