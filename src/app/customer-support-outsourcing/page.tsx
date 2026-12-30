@@ -3,6 +3,7 @@ import SpsBpoEnquiryForm from "@/components/SpsBpoEnquiryForm";
 import SpsFaqAccordion from "@/components/SpsFaqAccordion";
 import SpsBpoNavigation from "@/components/SpsBpoNavigation";
 import SiteAssistant from "@/components/SiteAssistant";
+import SpsFounderCredibility from "@/components/SpsFounderCredibility";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -297,6 +298,8 @@ export default function CustomerSupportOutsourcingPage() {
           </div>
         </div>
       </section>
+
+      <SpsFounderCredibility />
 
       <section id="services" className="scroll-mt-28 px-5 py-20 sm:px-8 sm:py-28">
         <div className="mx-auto max-w-7xl">
