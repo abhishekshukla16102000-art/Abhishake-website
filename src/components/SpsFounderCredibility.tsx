@@ -54,11 +54,49 @@ const careerHistory = [
   { period: "Aug 2019 to Apr 2020", role: "Associate, Operations", organisation: "Air India, domestic and international" },
 ];
 
+const featuredCertificates = [
+  {
+    title: "Lean Six Sigma White Belt",
+    issuer: "Council for Six Sigma Certification (CSSC)",
+    date: "7 March 2026",
+    image: "/certificates/lean-six-sigma.jpg",
+  },
+  {
+    title: "Customer Experience Leadership",
+    issuer: "LinkedIn Learning",
+    date: "27 May 2026",
+    image: "/certificates/linkedin-cx.png",
+  },
+  {
+    title: "Effective Leadership",
+    issuer: "HP LIFE, HP Foundation",
+    date: "19 April 2026",
+    image: "/certificates/hp-life.jpg",
+  },
+  {
+    title: "The AI-Driven Project Manager",
+    issuer: "LinkedIn Learning",
+    date: "3 June 2026",
+    image: "/certificates/linkedin-learning.jpg",
+  },
+  {
+    title: "Knowledge Management Systems and Customer Analytics",
+    issuer: "IBM SkillsBuild",
+    date: "20 April 2026",
+    image: "/certificates/ibm-skillsbuild.jpg",
+  },
+  {
+    title: "YUVA AI For ALL",
+    issuer: "TCS iON and IndiaAI",
+    date: "17 July 2026",
+    image: "/certificates/tcs-ion.jpg",
+  },
+];
+
 const certificationGroups = [
   {
     heading: "Project management and process excellence",
     items: [
-      "Lean Six Sigma White Belt, Council for Six Sigma Certification (CSSC), 2026",
       "Fundamentals of Agile Project Management, Project Management Institute (PMI)",
       "Fundamentals of Predictive Project Management, Project Management Institute (PMI)",
     ],
@@ -75,7 +113,6 @@ const certificationGroups = [
   {
     heading: "Leadership, CX and professional development",
     items: [
-      "Effective Leadership, HP LIFE",
       "Certified Expert in Leadership",
       "Customer Experience Leadership and Strategic Service Excellence",
       "Agile Project Management and Adaptive Leadership Practices",
@@ -126,7 +163,7 @@ export default function SpsFounderCredibility() {
                 Business improvement shaped by customer experience, operations and practical AI.
               </h2>
               <p className="mt-5 max-w-3xl text-base leading-8 text-[#5e6e80]">
-                Abhishek brings 7+ years of professional experience across customer experience and operations, including travel, aviation and digital marketplace environments. Alongside his role leading SPS Nexus Tech, he offers founder-led consulting and advisory conversations for organisations seeking clearer customer journeys, stronger service operations, better performance visibility and practical AI readiness.
+                Abhishek brings more than seven years of experience across customer experience and operations, including travel, aviation and digital marketplace environments. His background includes leading voice and non-voice teams, strengthening service quality and compliance, improving customer workflows, and building performance reporting. Alongside his role at SPS Nexus Tech, he also offers independent consulting for organisations seeking clearer customer journeys, stronger service operations, better performance visibility and practical AI readiness.
               </p>
               <p className="mt-3 max-w-3xl text-sm leading-7 text-[#718092]">
                 Consulting is Abhishek’s individual professional advisory offering. It is distinct from SPS Nexus Tech’s contracted customer support and back-office delivery. His career experience and recognitions are not presented as SPS company awards, client endorsements or company delivery results.
@@ -225,7 +262,34 @@ export default function SpsFounderCredibility() {
           <div className="max-w-3xl">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#087f91]">Credentials and professional development</p>
             <h2 className="mt-3 text-3xl font-semibold tracking-[-0.04em] text-[#10243b] sm:text-4xl">The learning behind the work.</h2>
-            <p className="mt-4 text-sm leading-7 text-[#667789]">The following qualifications and learning credentials are listed in Abhishek’s professional CV. Issuers are shown where provided in the record. Thinkers360 recognitions link to the available profile or badge pages.</p>
+            <p className="mt-4 text-sm leading-7 text-[#667789]">Selected certificates are displayed below and can be opened at full size. Additional learning, professional development and trainer registration are listed separately. These are Abhishek’s individual credentials, not company certifications held by SPS Nexus Tech.</p>
+          </div>
+
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+            {featuredCertificates.map((certificate) => (
+              <a
+                key={certificate.title}
+                href={certificate.image}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group overflow-hidden rounded-2xl border border-[#dfe8e3] bg-white transition hover:-translate-y-1 hover:shadow-[0_14px_32px_rgba(20,40,63,0.08)]"
+              >
+                <div className="flex h-44 items-center justify-center bg-white p-3">
+                  <img
+                    src={certificate.image}
+                    alt={`${certificate.title} certificate`}
+                    loading="lazy"
+                    className="max-h-full max-w-full object-contain"
+                  />
+                </div>
+                <div className="border-t border-[#edf1ee] p-5">
+                  <h3 className="text-sm font-semibold leading-5 text-[#14283f]">{certificate.title}</h3>
+                  <p className="mt-2 text-xs leading-5 text-[#667789]">{certificate.issuer}</p>
+                  <p className="mt-1 text-xs text-[#819092]">{certificate.date}</p>
+                  <p className="mt-3 text-xs font-semibold text-[#087f91]">Open certificate <ArrowUpRight size={12} className="ml-1 inline" /></p>
+                </div>
+              </a>
+            ))}
           </div>
 
           <div className="mt-10 grid gap-5 lg:grid-cols-2">
