@@ -178,7 +178,7 @@ export default function SpsBpoEnquiryForm() {
 
       <div className="mt-6 flex items-start gap-3 rounded-xl bg-[#f1f6f3] p-4">
         <ShieldCheck size={18} className="mt-0.5 shrink-0 text-[#087f91]" />
-        <p className="text-xs leading-5 text-[#667789]">Your enquiry is sent securely to the SPS Nexus Tech business inbox over an encrypted connection. We use it to respond to your request and manage the related business conversation. Please do not submit sensitive customer records or system credentials.</p>
+        <p className="text-xs leading-5 text-[#667789]">Your enquiry is sent to the designated SPS Nexus Tech business inbox through the configured email service. The website does not currently maintain a separate CRM database. We use your details to respond to your request and manage the related business conversation. Please do not submit sensitive customer records or system credentials.</p>
       </div>
       <p className="mt-5 text-sm text-[#7a8996]">Prefer to write directly? <a href="mailto:abhishek@iabhishekshukla.com" className="font-semibold text-[#087f91] hover:underline">abhishek@iabhishekshukla.com</a></p>
     </div>
