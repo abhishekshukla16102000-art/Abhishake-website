@@ -155,7 +155,7 @@ export const websiteKnowledge: WebsitePassage[] = [
   {
     id: "sps-contact",
     audience: "sps",
-    title: "SPS NEXUS TECH — Contact for project enquiries",
+    title: "SPS NEXUS TECH: Contact for project enquiries",
     href: "/business",
     content: "For a BPO or customer-support project discussion, visitors can use the project enquiry form on the SPS NEXUS TECH page or contact Abhishek Shukla directly. The business page lists email abhishek@iabhishekshukla.com and phone +91 8860220070. The project enquiry form asks for company and contact details, service required, expected calls or cases, required hours and languages, project details and target start date.",
     tags: ["contact", "email", "reach", "speak", "meeting", "enquiry", "form", "project enquiry", "phone"],
@@ -163,7 +163,7 @@ export const websiteKnowledge: WebsitePassage[] = [
   {
     id: "sps-overview",
     audience: "sps",
-    title: "SPS NEXUS TECH — Human-led BPO and customer support",
+    title: "SPS NEXUS TECH: Human-led BPO and customer support",
     href: "/customer-support-outsourcing",
     content: "SPS NEXUS TECH discusses human-led, project-based call centre and BPO support shaped around a client's workload, customer needs, operating hours and quality expectations. Every engagement is scoped before commitment. Staffing, coverage, pricing and launch dates are confirmed against signed project requirements.",
     tags: ["sps", "sps nexus tech", "bpo", "outsourcing", "call centre", "call center", "customer support", "human led", "project"],
@@ -187,7 +187,7 @@ export const websiteKnowledge: WebsitePassage[] = [
   {
     id: "sps-inbound",
     audience: "sps",
-    title: "SPS NEXUS TECH — Inbound call handling",
+    title: "SPS NEXUS TECH: Inbound call handling",
     href: "/customer-support-outsourcing",
     content: "Inbound call handling can cover customer enquiries, product or service questions, appointment requests, and agreed call-routing or escalation workflows. Call volumes, service hours, escalation rules and quality expectations are discussed and agreed for each project.",
     tags: ["inbound", "incoming call", "inbound calls", "call handling", "phone support", "telephone", "appointment", "call routing"],
@@ -195,7 +195,7 @@ export const websiteKnowledge: WebsitePassage[] = [
   {
     id: "sps-outbound",
     audience: "sps",
-    title: "SPS NEXUS TECH — Outbound calling",
+    title: "SPS NEXUS TECH: Outbound calling",
     href: "/customer-support-outsourcing",
     content: "Outbound calling can cover customer follow-ups, lead qualification, appointment confirmation, feedback calls and other clearly scoped calling campaigns. Campaign requirements, call volumes, working hours, scripts and quality checks are agreed before launch.",
     tags: ["outbound", "outgoing calls", "telecalling", "telemarketing", "follow up", "lead qualification", "appointment", "feedback calls", "campaign"],
@@ -203,7 +203,7 @@ export const websiteKnowledge: WebsitePassage[] = [
   {
     id: "sps-query-support",
     audience: "sps",
-    title: "SPS NEXUS TECH — Customer query and email support",
+    title: "SPS NEXUS TECH: Customer query and email support",
     href: "/customer-support-outsourcing",
     content: "Customer query support can include email and other agreed customer communication queues, with response guidelines, escalation rules and quality checks defined in advance. The client and SPS NEXUS TECH agree which channels and case types are in scope.",
     tags: ["email support", "customer query", "customer queries", "email", "non voice", "ticket", "case", "communication", "customer service"],
@@ -211,7 +211,7 @@ export const websiteKnowledge: WebsitePassage[] = [
   {
     id: "sps-ecommerce",
     audience: "sps",
-    title: "SPS NEXUS TECH — E-commerce and order support",
+    title: "SPS NEXUS TECH: E-commerce and order support",
     href: "/customer-support-outsourcing",
     content: "E-commerce and order support can cover order-status questions, delivery updates, returns and exchange enquiries, and customer follow-ups based on the client's policies. The client supplies or approves the policies and processes used by the support team.",
     tags: ["ecommerce", "e commerce", "online store", "order support", "order status", "delivery", "returns", "exchange", "shopping"],
@@ -219,7 +219,7 @@ export const websiteKnowledge: WebsitePassage[] = [
   {
     id: "sps-backoffice",
     audience: "sps",
-    title: "SPS NEXUS TECH — Back-office operations",
+    title: "SPS NEXUS TECH: Back-office operations",
     href: "/customer-support-outsourcing",
     content: "Back-office operations can include project-defined administrative tasks, data entry, documentation, verification and routine process support. The exact process, system access, data controls and quality expectations are agreed before the project starts.",
     tags: ["back office", "backoffice", "admin", "administration", "data entry", "documentation", "verification", "processing", "non voice"],
@@ -227,7 +227,7 @@ export const websiteKnowledge: WebsitePassage[] = [
   {
     id: "sps-staffing",
     audience: "sps",
-    title: "SPS NEXUS TECH — Staffing, recruitment and training",
+    title: "SPS NEXUS TECH: Staffing, recruitment and training",
     href: "/customer-support-outsourcing",
     content: "Staffing is planned around each signed project. After scope and commercial terms are agreed in a contract, project-specific recruitment and role-specific training can be arranged. Supervision planning and delivery preparation are based on the agreed workload. Team size and start dates are confirmed before launch; the website does not promise a large ready-to-deploy team.",
     tags: ["staff", "staffing", "team", "headcount", "agents", "employees", "recruitment", "hiring", "training", "capacity", "ready team"],
@@ -235,7 +235,7 @@ export const websiteKnowledge: WebsitePassage[] = [
   {
     id: "sps-international",
     audience: "sps",
-    title: "SPS NEXUS TECH — International projects",
+    title: "SPS NEXUS TECH: International projects",
     href: "/customer-support-outsourcing",
     content: "SPS NEXUS TECH is open to discussing international projects. Country, time-zone coverage, language needs, data-protection obligations, systems access and commercial feasibility must be reviewed before confirming delivery. International coverage is discussed per project rather than assumed.",
     tags: ["international", "overseas", "global", "usa", "united states", "uk", "united kingdom", "uae", "dubai", "australia", "canada", "europe", "country", "timezone"],
@@ -243,7 +243,7 @@ export const websiteKnowledge: WebsitePassage[] = [
   {
     id: "sps-pricing",
     audience: "sps",
-    title: "SPS NEXUS TECH — Pricing and quotations",
+    title: "SPS NEXUS TECH: Pricing and quotations",
     href: "/customer-support-outsourcing",
     content: "The SPS NEXUS TECH page does not publish a fixed price list. Pricing depends on work type, expected volume, staffing profile, operating hours, training, systems, quality requirements and contract duration. A proposal is prepared after the requirement is understood.",
     tags: ["price", "pricing", "cost", "rate", "quotation", "quote", "budget", "charges", "fees", "commercial"],
@@ -251,7 +251,7 @@ export const websiteKnowledge: WebsitePassage[] = [
   {
     id: "sps-project-process",
     audience: "sps",
-    title: "SPS NEXUS TECH — Enquiry and project launch process",
+    title: "SPS NEXUS TECH: Enquiry and project launch process",
     href: "/customer-support-outsourcing",
     content: "To begin, share the service required, customer types, channels, estimated calls, emails, cases or records per day or month, operating hours, time zone, languages, coverage days, scripts and SOPs, CRM or telephony systems, quality measures, reporting needs, data controls and target start date. The process is to share the requirement, confirm scope and feasibility, agree the contract and delivery plan in writing, then prepare the project team after contract signing.",
     tags: ["start", "get started", "proposal", "enquiry", "form", "project", "launch", "process", "requirements", "volume", "crm", "telephony", "sop"],
@@ -259,7 +259,7 @@ export const websiteKnowledge: WebsitePassage[] = [
   {
     id: "sps-hours-language",
     audience: "sps",
-    title: "SPS NEXUS TECH — Operating hours and languages",
+    title: "SPS NEXUS TECH: Operating hours and languages",
     href: "/customer-support-outsourcing",
     content: "The SPS NEXUS TECH project brief asks clients to specify operating hours, time zone, languages and coverage days. The website does not make a blanket promise of 24/7 coverage or list confirmed supported languages; these details need to be reviewed and confirmed for each project.",
     tags: ["24/7", "247", "hours", "operating hours", "shift", "language", "languages", "coverage", "weekend", "time zone"],
@@ -267,7 +267,7 @@ export const websiteKnowledge: WebsitePassage[] = [
   {
     id: "sps-ai-product-guardrail",
     audience: "sps",
-    title: "SPS NEXUS TECH — Current service scope",
+    title: "SPS NEXUS TECH: Current service scope",
     href: "/customer-support-outsourcing",
     content: "The SPS NEXUS TECH customer-support page focuses on traditional, human-led BPO and customer-support services. It does not claim that a finished AI call-centre product is already launched. AI-plus-human partnership ideas on the wider business site are described as a proposed direction to validate with partners, not an existing launched product.",
     tags: ["ai", "chatbot", "automation", "ai human", "ai plus human", "current", "available", "product", "launched", "human led"],
@@ -275,7 +275,7 @@ export const websiteKnowledge: WebsitePassage[] = [
   {
     id: "contact-centre-pilot",
     audience: "general",
-    title: "Contact centre — AI readiness and controlled pilots",
+    title: "Contact centre: AI readiness and controlled pilots",
     href: "/contact-centre-bpo-consulting",
     content: "The contact-centre consulting page recommends choosing a narrow and observable problem, agreeing baseline measures and ownership, protecting customer information, keeping human review and escalation available where judgement is needed, and evaluating quality and customer impact before wider automation. An AI call-centre roadmap is a proposed direction to validate with partners, not an already launched product.",
     tags: ["ai pilot", "automation", "human review", "privacy", "risk", "safeguard", "human oversight", "pilot"],
