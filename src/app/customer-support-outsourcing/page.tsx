@@ -348,9 +348,9 @@ export default function CustomerSupportOutsourcingPage() {
           <div className="mt-6 flex flex-col justify-between gap-4 text-sm text-slate-500 sm:flex-row sm:items-center">
             <div className="flex flex-col gap-2">
               <img
-                src="/sps-nexus-tech-approved-logo.webp"
+                src="/sps-nexus-tech-private-limited-logo.webp"
                 alt="SPS Nexus Tech Private Limited"
-                className="block h-auto w-[76px] object-contain"
+                className="block h-auto w-[96px] object-contain"
               />
               <p>© {new Date().getFullYear()} SPS Nexus Tech Pvt. Ltd.</p>
             </div>
