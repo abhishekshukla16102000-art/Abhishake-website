@@ -722,6 +722,7 @@ export default function CustomerSupportOutsourcingPage() {
               <a href="#industries" className="hover:text-white">Industries</a>
               <a href="#buyer-journey" className="hover:text-white">Buyer guide</a>
               <a href="#delivery" className="hover:text-white">How we work</a>
+              <a href="#delivery-governance" className="hover:text-white">Delivery standards</a>
               <a href="#leadership" className="hover:text-white">Leadership</a>
               <a href="#founder-credibility" className="hover:text-white">Founder consulting</a>
               <a href="#credentials" className="hover:text-white">Credentials</a>
