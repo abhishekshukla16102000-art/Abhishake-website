@@ -130,9 +130,9 @@ export default function CustomerSupportOutsourcingPage() {
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-5 sm:px-8">
           <Link href="/" className="inline-flex items-center" aria-label="SPS Nexus Tech home">
             <img
-              src="/sps-nexus-tech-private-limited-logo.webp"
-              alt="SPS Nexus Tech Private Limited"
-              className="block h-auto w-[96px] max-w-[calc(100vw-190px)] object-contain sm:w-[108px]"
+              src="/sps-nexus-tech-pvt-ltd-logo.svg"
+              alt="SPS Nexus Tech Pvt Ltd"
+              className="block h-auto w-[190px] max-w-[calc(100vw-190px)] object-contain sm:w-[220px]"
             />
           </Link>
           <a
