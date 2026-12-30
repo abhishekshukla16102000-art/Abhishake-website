@@ -34,7 +34,7 @@ export function Hero() {
         <div className="relative z-10">
           <p className="mb-6 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.19em] text-sky-300 sm:text-sm">
             <span className="h-2 w-2 rounded-full bg-sky-300 shadow-[0_0_12px_rgba(125,211,252,0.9)]" />
-            Customer experience · Operations · AI adoption
+            SPS NEXUS TECH PRIVATE LIMITED
           </p>
 
           <h1 className="max-w-3xl text-[2.55rem] font-semibold leading-[1.08] tracking-[-0.045em] sm:text-5xl lg:text-6xl xl:text-[4.1rem]">
@@ -103,13 +103,13 @@ export function Hero() {
             </div>
             <div className="border-t border-white/10 bg-gradient-to-br from-slate-900 via-slate-900 to-slate-800 p-6 sm:p-7">
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-sky-300">
-                Founder · MD & CEO
+                Founder · Director & CEO
               </p>
               <h2 className="mt-2 text-2xl font-semibold tracking-tight text-white sm:text-3xl">
                 Abhishek Shukla
               </h2>
               <p className="mt-2 text-sm leading-6 text-slate-300">
-                Founder, MD & CEO of SPS Nexus Tech Private Limited.
+                Founder, Director & CEO of SPS Nexus Tech Private Limited.
               </p>
             </div>
           </div>
