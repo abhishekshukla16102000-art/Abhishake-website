@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { siteConfig } from "@/config";
 import SpsBpoEnquiryForm from "@/components/SpsBpoEnquiryForm";
 import SpsFaqAccordion from "@/components/SpsFaqAccordion";
 import SiteAssistant from "@/components/SiteAssistant";
@@ -429,22 +430,34 @@ export default function CustomerSupportOutsourcingPage() {
         </div>
       </section>
 
-      <footer className="border-t border-slate-200 px-5 py-7 sm:px-8">
+      <footer className="border-t border-slate-200 px-5 py-8 sm:px-8">
         <div className="mx-auto max-w-6xl">
-          <div className="mt-6 flex flex-col justify-between gap-4 text-sm text-slate-500 sm:flex-row sm:items-center">
+          <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-center">
             <div className="flex flex-col gap-2">
               <img
                 src="/sps-nexus-tech-pvt-ltd-logo.svg"
                 alt="SPS Nexus Tech Pvt Ltd"
                 className="block h-auto w-[210px] max-w-full object-contain"
               />
-              <p>© {new Date().getFullYear()} SPS Nexus Tech Pvt. Ltd.</p>
+              <p className="text-sm text-slate-500">© {new Date().getFullYear()} SPS Nexus Tech Pvt. Ltd.</p>
             </div>
-            <div className="flex gap-5">
-              <Link href="/privacy" className="hover:text-slate-900">Privacy</Link>
-              <Link href="/business" className="hover:text-slate-900">Business services</Link>
-              <a href="mailto:abhishek@iabhishekshukla.com" className="hover:text-slate-900">Contact</a>
-            </div>
+            <nav aria-label="Company links" className="flex flex-wrap gap-x-5 gap-y-3 text-sm text-slate-600">
+              <Link href="/privacy" className="hover:text-slate-950">Privacy</Link>
+              <Link href="/business" className="hover:text-slate-950">Business consulting</Link>
+              <a href="mailto:abhishek@iabhishekshukla.com" className="hover:text-slate-950">Contact</a>
+            </nav>
+          </div>
+          <div className="mt-6 border-t border-slate-200 pt-5">
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-slate-500">Connect with Abhishek</p>
+            <nav aria-label="Founder social and professional profiles" className="mt-3 flex flex-wrap gap-x-5 gap-y-3 text-sm font-medium text-slate-700">
+              <a href={siteConfig.social.linkedin} target="_blank" rel="noreferrer" className="hover:text-sky-700">LinkedIn</a>
+              <a href={siteConfig.social.twitter} target="_blank" rel="noreferrer" className="hover:text-sky-700">X</a>
+              <a href={siteConfig.social.instagram} target="_blank" rel="noreferrer" className="hover:text-sky-700">Instagram</a>
+              <a href={siteConfig.social.thinkers360} target="_blank" rel="noreferrer" className="hover:text-sky-700">Thinkers360</a>
+              <a href={siteConfig.social.youtube} target="_blank" rel="noreferrer" className="hover:text-sky-700">YouTube</a>
+              <a href={siteConfig.social.topmate} target="_blank" rel="noreferrer" className="hover:text-sky-700">Topmate</a>
+              <a href={siteConfig.book.link} target="_blank" rel="noreferrer" className="hover:text-sky-700">The Bridge You Become · Book</a>
+            </nav>
           </div>
         </div>
       </footer>
