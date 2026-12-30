@@ -516,6 +516,59 @@ export default function CustomerSupportOutsourcingPage() {
       </section>
 
 
+      <section id="delivery-governance" className="scroll-mt-28 bg-white px-5 py-20 sm:px-8 sm:py-24">
+        <div className="mx-auto max-w-7xl">
+          <div className="grid gap-8 lg:grid-cols-[0.78fr_1.22fr] lg:items-end">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#087f91]">Delivery governance</p>
+              <h2 className="mt-3 max-w-xl text-3xl font-semibold leading-[1.12] tracking-[-0.04em] text-[#10243b] sm:text-4xl">The paperwork and operating rhythm behind a dependable service.</h2>
+            </div>
+            <p className="max-w-2xl text-sm leading-7 text-[#667789]">Before mobilisation, each engagement is shaped around an agreed service scope, client responsibilities, quality measures and escalation path. The exact documents and controls are tailored to the work, markets and applicable legal requirements.</p>
+          </div>
+
+          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              ["Confidentiality & NDA", "Define confidential information, permitted use, authorised access, disclosures and return or deletion."],
+              ["Statement of Work", "Record service scope, staffing assumptions, coverage, exclusions, dependencies, pricing and change control."],
+              ["Data Processing Terms", "Where applicable, document data roles, instructions, security measures, subprocessors, cross-border transfers and deletion."],
+              ["Service Level Schedule", "Agree metric definitions, measurement sources, targets, reporting windows, exclusions and review rules."],
+              ["Quality Assurance Plan", "Set the scorecard, critical errors, sample approach, calibration, coaching and corrective actions."],
+              ["Escalation & Continuity", "Name severity levels, contacts, decision owners, incident steps, service continuity and exit responsibilities."],
+            ].map(([heading, detail], index) => (
+              <article key={heading} className="group rounded-2xl border border-[#e0e8e3] bg-[#fbfcfa] p-6 transition hover:-translate-y-1 hover:border-[#b8d5cc] hover:bg-white hover:shadow-[0_16px_36px_rgba(20,40,63,0.07)]">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#edf7f5] text-sm font-bold text-[#087f91]">0{index + 1}</div>
+                <h3 className="mt-5 text-base font-semibold text-[#14283f]">{heading}</h3>
+                <p className="mt-2 text-sm leading-6 text-[#667789]">{detail}</p>
+              </article>
+            ))}
+          </div>
+
+          <div className="mt-10 grid gap-8 rounded-[1.6rem] bg-[#09213e] p-6 text-white sm:p-8 lg:grid-cols-[0.7fr_1.3fr]">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.17em] text-[#b7e66a]">Illustrative quality scorecard</p>
+              <h3 className="mt-3 text-2xl font-semibold tracking-[-0.03em] sm:text-3xl">Measure what matters. Agree the targets first.</h3>
+              <p className="mt-4 text-sm leading-7 text-slate-300">The measures below are examples for project design, not current performance claims or guaranteed service levels. Definitions, sample sizes and targets are agreed with each client before launch.</p>
+            </div>
+            <div className="grid gap-3 sm:grid-cols-2">
+              {[
+                ["Process accuracy", "Correct completion of required steps and policy checks."],
+                ["Customer communication", "Clarity, empathy, ownership and professional tone."],
+                ["Resolution quality", "Correct outcomes and appropriate escalation."],
+                ["Response and service level", "Contacts handled within an agreed time threshold."],
+                ["First contact resolution", "Repeat-contact definition agreed by channel."],
+                ["Backlog and ageing", "Open work grouped by agreed age bands."],
+              ].map(([metric, definition]) => (
+                <div key={metric} className="border-l-2 border-[#a8d544] pl-4">
+                  <h4 className="text-sm font-semibold text-white">{metric}</h4>
+                  <p className="mt-1 text-xs leading-5 text-slate-300">{definition}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+          <p className="mt-5 text-xs leading-5 text-[#819092]">NDA, DPA, SOW and SLA documents are engagement-specific working drafts and must be reviewed by the relevant legal and data-protection advisers before signature. No legal certification or fixed service target is implied by this overview.</p>
+        </div>
+      </section>
+
       <section id="data-handling" className="scroll-mt-28 border-y border-[#e2eae5] bg-[#f7f9f7] px-5 py-16 sm:px-8 sm:py-20">
         <div className="mx-auto max-w-7xl">
           <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
