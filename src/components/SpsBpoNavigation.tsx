@@ -34,7 +34,7 @@ export default function SpsBpoNavigation() {
           />
         </a>
 
-        <nav aria-label="Main navigation" className="hidden items-center gap-4 xl:flex 2xl:gap-6">
+        <nav aria-label="Main navigation" className="hidden items-center gap-4 2xl:flex 2xl:gap-6">
           {links.map((link) => (
             <a key={link.href} href={link.href} className="whitespace-nowrap text-[13px] font-semibold text-[#506174] transition hover:text-[#087f91]">
               {link.label}
@@ -52,7 +52,7 @@ export default function SpsBpoNavigation() {
             <ArrowUpRight size={15} aria-hidden="true" />
           </a>
 
-          <div className="relative xl:hidden">
+          <div className="relative 2xl:hidden">
             <button
               type="button"
               aria-label={open ? "Close navigation menu" : "Open navigation menu"}
@@ -67,7 +67,7 @@ export default function SpsBpoNavigation() {
               <nav
                 id="sps-mobile-navigation"
                 aria-label="Mobile navigation"
-                className="absolute right-0 top-[calc(100%+0.75rem)] z-50 w-[min(20rem,calc(100vw-2rem))] rounded-2xl border border-[#dce5df] bg-white p-2 shadow-[0_20px_55px_rgba(15,35,63,0.18)]"
+                className="absolute right-0 top-[calc(100%+0.75rem)] z-50 max-h-[70vh] w-[min(20rem,calc(100vw-2rem))] overflow-y-auto rounded-2xl border border-[#dce5df] bg-white p-2 shadow-[0_20px_55px_rgba(15,35,63,0.18)]"
               >
                 {links.map((link) => (
                   <a
