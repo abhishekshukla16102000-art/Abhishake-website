@@ -1,13 +1,13 @@
-import { Award, ArrowUpRight, BookOpen, Instagram, Youtube } from "lucide-react";
+import { Award, ArrowUpRight, BookOpen } from "lucide-react";
 
 const profileLinks = [
   { label: "LinkedIn", href: "https://linkedin.com/in/abhishek-shukla-cx" },
   { label: "X", href: "https://x.com/Abhishek1610200" },
-  { label: "Instagram", href: "https://www.instagram.com/cxai.leader?igsh=ZzUzMDNod3l3cTRq", icon: Instagram },
+  { label: "Instagram", href: "https://www.instagram.com/cxai.leader?igsh=ZzUzMDNod3l3cTRq" },
   { label: "Thinkers360", href: "https://www.thinkers360.com/tl/AbhishekShuklaCXandAILeader" },
-  { label: "YouTube", href: "https://www.youtube.com/@CXAILeader", icon: Youtube },
+  { label: "YouTube", href: "https://www.youtube.com/@CXAILeader" },
   { label: "Topmate", href: "https://topmate.io/abhishek_shukla1610" },
-  { label: "Book", href: "https://www.amazon.com/dp/B0HBVQQCXD", icon: BookOpen },
+  { label: "Book", href: "https://www.amazon.com/dp/B0HBVQQCXD" },
   { label: "E-book", href: "https://topmate.io/abhishek_shukla1610/new/I8kTKarXVh" },
 ];
 
@@ -120,7 +120,6 @@ export default function SpsFounderCredibility() {
               <div className="mt-3 flex flex-wrap gap-x-5 gap-y-3">
                 {profileLinks.map((link) => (
                   <a key={link.label} href={link.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#536779] transition hover:text-[#087f91]">
-                    {link.icon ? <link.icon size={15} aria-hidden="true" /> : null}
                     {link.label} <ArrowUpRight size={12} aria-hidden="true" />
                   </a>
                 ))}
