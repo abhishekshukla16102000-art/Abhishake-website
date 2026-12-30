@@ -7,6 +7,7 @@ const links = [
   { label: "Services", href: "#services" },
   { label: "Industries", href: "#industries" },
   { label: "Buyer guide", href: "#buyer-journey" },
+  { label: "Consulting", href: "#consulting-profile" },
   { label: "Pilot", href: "#pilot" },
   { label: "How we work", href: "#delivery" },
   { label: "FAQs", href: "#faq" },
