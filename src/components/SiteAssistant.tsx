@@ -2,18 +2,18 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { FormEvent } from "react";
-import { searchWebsite } from "@/components/websiteKnowledge";
+import { LoaderCircle } from "lucide-react";
 
 type Variant = "general" | "sps";
+type Source = { title: string; href: string };
 type ChatMessage = {
   id: number;
   role: "assistant" | "visitor";
   text: string;
-  sources?: { title: string; href: string }[];
+  sources?: Source[];
 };
 
 const avatar = "/profile_navy_chin.png";
-const email = "mailto:abhishek@iabhishekshukla.com?subject=Website%20enquiry";
 
 const suggestions: Record<Variant, string[]> = {
   general: [
@@ -23,86 +23,22 @@ const suggestions: Record<Variant, string[]> = {
   ],
   sps: [
     "What BPO services does SPS offer?",
-    "How is the project team arranged?",
-    "How do I request a quotation?",
+    "How do you assess a new project?",
+    "How can I request a quotation?",
   ],
 };
-
-function makeAnswer(question: string, variant: Variant): ChatMessage {
-  const q = question.trim().toLowerCase();
-
-  if (/^(hi|hello|hey|good morning|good afternoon|good evening|namaste)[!. ]*$/.test(q)) {
-    return {
-      id: 0,
-      role: "assistant",
-      text: variant === "sps"
-        ? "Hello! Welcome to SPS NEXUS TECH. What would you like to know about our call-centre, customer-support or BPO services?"
-        : "Hello! Welcome. I'm here to help you find information about Abhishek's work, services and SPS NEXUS TECH.",
-    };
-  }
-
-  if (/(who are you|are you abhishek|are you a real person|is this abhishek)/.test(q)) {
-    return {
-      id: 0,
-      role: "assistant",
-      text: "I'm Abhishek's website assistant. I use information published on this website to answer common questions and help visitors find the right page. For a direct conversation, you can email Abhishek.",
-      sources: [{ title: "Email Abhishek", href: email }],
-    };
-  }
-
-  const results = searchWebsite(question, variant);
-  const best = results[0];
-
-  if (!best || best.score < 8 || best.coverage < 0.24) {
-    return {
-      id: 0,
-      role: "assistant",
-      text: "I couldn't find a clear answer to that in the information published on this website. I don't want to guess. Please contact Abhishek and he can help with your specific question.",
-      sources: [
-        { title: "Email Abhishek", href: email },
-        ...(variant === "sps"
-          ? [{ title: "SPS NEXUS TECH project enquiry", href: "/customer-support-outsourcing#project-enquiry" }]
-          : [{ title: "Explore business services", href: "/business" }]),
-      ],
-    };
-  }
-
-  const selected = results
-    .filter((item, index) => index === 0 || (
-      index === 1 &&
-      item.score >= best.score * 0.68 &&
-      item.passage.id !== best.passage.id
-    ))
-    .slice(0, 2);
-
-  const sources: { title: string; href: string }[] = [];
-  for (const { passage } of selected) {
-    if (!sources.some((source) => source.href === passage.href)) {
-      sources.push({
-        title: passage.href === "/" ? "Read on the homepage" : "Read more: " + passage.title,
-        href: passage.href,
-      });
-    }
-  }
-
-  return {
-    id: 0,
-    role: "assistant",
-    text: selected.map(({ passage }) => passage.content).join("\n\n"),
-    sources,
-  };
-}
 
 export default function SiteAssistant({ variant = "general" }: { variant?: Variant }) {
   const [isOpen, setIsOpen] = useState(false);
   const [input, setInput] = useState("");
+  const [isBusy, setIsBusy] = useState(false);
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
       id: 1,
       role: "assistant",
       text: variant === "sps"
-        ? "Hello, I'm Abhishek's assistant for SPS NEXUS TECH. Ask me about our human-led BPO, call-centre and customer-support services, or how to discuss a project."
-        : "Hello, I'm Abhishek's website assistant. Ask me about his services, experience, insights, professional support or SPS NEXUS TECH.",
+        ? "Hello! I'm the SPS Nexus Tech website assistant. Ask me about our human-led customer support, contact centre, back-office services, project assessment or how to get started."
+        : "Hello! I'm the website assistant. Ask me about Abhishek's work, services, experience or SPS Nexus Tech.",
     },
   ]);
   const [nextId, setNextId] = useState(2);
@@ -111,29 +47,83 @@ export default function SiteAssistant({ variant = "general" }: { variant?: Varia
 
   useEffect(() => {
     endRef.current?.scrollIntoView({ behavior: "smooth", block: "end" });
-  }, [messages, isOpen]);
+  }, [messages, isOpen, isBusy]);
 
   useEffect(() => {
     if (isOpen) inputRef.current?.focus();
   }, [isOpen]);
 
-  function sendMessage(value: string) {
+  async function sendMessage(value: string) {
     const question = value.trim();
-    if (!question) return;
+    if (!question || isBusy) return;
 
-    const reply = makeAnswer(question, variant);
-    setMessages((current) => [
-      ...current,
-      { id: nextId, role: "visitor", text: question },
-      { ...reply, id: nextId + 1 },
-    ]);
+    const visitorId = nextId;
+    const assistantId = nextId + 1;
     setNextId((current) => current + 2);
     setInput("");
+    setIsBusy(true);
+    setMessages((current) => [
+      ...current,
+      { id: visitorId, role: "visitor", text: question },
+    ]);
+
+    try {
+      const response = await fetch("/api/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ question, variant }),
+      });
+
+      const payload = await response.json().catch(() => null) as
+        | { answer?: unknown; sources?: unknown; error?: unknown }
+        | null;
+
+      if (!response.ok) {
+        const message = typeof payload?.error === "string"
+          ? payload.error
+          : "The assistant could not answer just now. Please try again.";
+        throw new Error(message);
+      }
+
+      const answer = typeof payload?.answer === "string" ? payload.answer.trim() : "";
+      if (!answer) {
+        throw new Error("The assistant returned an empty answer. Please try again.");
+      }
+
+      const sources = Array.isArray(payload?.sources)
+        ? payload.sources.filter((item): item is Source =>
+            Boolean(item) &&
+            typeof item === "object" &&
+            typeof (item as Source).title === "string" &&
+            typeof (item as Source).href === "string"
+          ).slice(0, 3)
+        : [];
+
+      setMessages((current) => [
+        ...current,
+        { id: assistantId, role: "assistant", text: answer, sources },
+      ]);
+    } catch {
+      setMessages((current) => [
+        ...current,
+        {
+          id: assistantId,
+          role: "assistant",
+          text: "I couldn't reach the website information service just now. Please try again, or contact our team directly using the links below.",
+          sources: [
+            { title: "SPS Nexus Tech project enquiry", href: "/customer-support-outsourcing#project-enquiry" },
+            { title: "Email our team", href: "mailto:abhishek@iabhishekshukla.com" },
+          ],
+        },
+      ]);
+    } finally {
+      setIsBusy(false);
+    }
   }
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    sendMessage(input);
+    void sendMessage(input);
   }
 
   const title = variant === "sps" ? "SPS NEXUS TECH" : "Abhishek Shukla";
@@ -153,7 +143,9 @@ export default function SiteAssistant({ variant = "general" }: { variant?: Varia
             />
             <div className="min-w-0 flex-1">
               <p className="truncate text-sm font-semibold">{title}</p>
-              <p className="mt-1 text-xs text-slate-300">Website assistant</p>
+              <p className="mt-1 text-xs text-slate-300">
+                {variant === "sps" ? "Outsourcing and project information" : "Website assistant"}
+              </p>
             </div>
             <button
               type="button"
@@ -201,14 +193,22 @@ export default function SiteAssistant({ variant = "general" }: { variant?: Varia
               </div>
             ))}
 
-            {messages.length === 1 && (
+            {isBusy && (
+              <div className="ml-10 flex items-center gap-2 text-xs font-medium text-slate-500" role="status">
+                <LoaderCircle size={15} className="animate-spin" />
+                Checking SPS Nexus Tech information...
+              </div>
+            )}
+
+            {messages.length === 1 && !isBusy && (
               <div className="ml-10 flex flex-wrap gap-2 pt-1">
                 {suggestions[variant].map((suggestion) => (
                   <button
                     key={suggestion}
                     type="button"
-                    onClick={() => sendMessage(suggestion)}
-                    className="rounded-full border border-slate-200 bg-white px-3 py-2 text-left text-xs font-medium text-slate-700 transition hover:border-sky-300 hover:bg-sky-50"
+                    onClick={() => void sendMessage(suggestion)}
+                    disabled={isBusy}
+                    className="rounded-full border border-slate-200 bg-white px-3 py-2 text-left text-xs font-medium text-slate-700 transition hover:border-sky-300 hover:bg-sky-50 disabled:opacity-50"
                   >
                     {suggestion}
                   </button>
@@ -224,18 +224,19 @@ export default function SiteAssistant({ variant = "general" }: { variant?: Varia
                 ref={inputRef}
                 value={input}
                 onChange={(event) => setInput(event.target.value)}
-                placeholder="Ask me a question..."
+                placeholder="Ask about services or a project..."
                 aria-label="Ask a question"
                 autoComplete="off"
                 className="min-w-0 flex-1 bg-transparent px-2 py-2 text-sm text-slate-900 outline-none placeholder:text-slate-400"
                 maxLength={500}
+                disabled={isBusy}
               />
               <button
                 type="submit"
-                disabled={!input.trim()}
+                disabled={!input.trim() || isBusy}
                 className="rounded-xl bg-slate-950 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-slate-700 disabled:cursor-not-allowed disabled:opacity-40"
               >
-                Send
+                {isBusy ? "Sending..." : "Send"}
               </button>
             </div>
           </form>
@@ -256,7 +257,7 @@ export default function SiteAssistant({ variant = "general" }: { variant?: Varia
             aria-hidden="true"
             className="h-9 w-9 rounded-full border-2 border-sky-300 object-cover object-top"
           />
-          {isOpen ? "Close chat" : "Ask me"}
+          {isOpen ? "Close chat" : "Ask SPS"}
         </button>
       </div>
     </div>
