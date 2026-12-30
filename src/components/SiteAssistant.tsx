@@ -23,8 +23,8 @@ const suggestions: Record<Variant, string[]> = {
   ],
   sps: [
     "What BPO services does SPS offer?",
-    "How do you assess a new project?",
-    "How can I request a quotation?",
+    "What consulting does Abhishek provide?",
+    "Where can I view his qualifications?",
   ],
 };
 
