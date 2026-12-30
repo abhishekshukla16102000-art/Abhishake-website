@@ -74,10 +74,10 @@ export default function SpsBpoEnquiryForm() {
           <label htmlFor="sps-country" className={labelClass}>Primary coverage time zone</label>
           <select id="sps-country" name="country" defaultValue="" className={fieldClass}>
             <option value="">Choose a time zone…</option>
-            <option>United States — Eastern</option>
-            <option>United States — Central</option>
-            <option>United States — Mountain</option>
-            <option>United States — Pacific</option>
+            <option>United States, Eastern</option>
+            <option>United States, Central</option>
+            <option>United States, Mountain</option>
+            <option>United States, Pacific</option>
             <option>United Kingdom</option>
             <option>Multiple / flexible</option>
             <option>To be discussed</option>
@@ -87,9 +87,9 @@ export default function SpsBpoEnquiryForm() {
           <label htmlFor="sps-team-size" className={labelClass}>Approximate team size</label>
           <select id="sps-team-size" name="teamSize" defaultValue="" className={fieldClass}>
             <option value="">Not decided yet</option>
-            <option>1–5 people</option>
-            <option>6–10 people</option>
-            <option>10–20 people</option>
+            <option>1 to 5 people</option>
+            <option>6 to 10 people</option>
+            <option>10 to 20 people</option>
             <option>More than 20 people</option>
           </select>
         </div>
@@ -98,7 +98,7 @@ export default function SpsBpoEnquiryForm() {
           <select id="sps-start-window" name="startWindow" defaultValue="" className={fieldClass}>
             <option value="">Still exploring</option>
             <option>Within 30 days</option>
-            <option>1–3 months</option>
+            <option>1 to 3 months</option>
             <option>More than 3 months</option>
             <option>To be discussed</option>
           </select>
