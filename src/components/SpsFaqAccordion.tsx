@@ -16,8 +16,8 @@ const faqs = [
   },
   {
     number: "03",
-    question: "Can you work with businesses in the US and UK?",
-    answer: "We welcome project enquiries from businesses in the US and UK. Required time-zone coverage, language needs, systems access, data-protection obligations and commercial feasibility are reviewed before confirming delivery.",
+    question: "Can you work with businesses in the USA, Canada and UK?",
+    answer: "We welcome project enquiries from businesses in the United States, Canada and United Kingdom. Required time-zone overlap, language needs, systems access, privacy obligations and commercial feasibility are reviewed before any delivery model is confirmed.",
   },
   {
     number: "04",
