@@ -261,7 +261,7 @@ export default function SpsFounderCredibility() {
           <div className="max-w-3xl">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#087f91]">Credentials and professional development</p>
             <h2 className="mt-3 text-3xl font-semibold tracking-[-0.04em] text-[#10243b] sm:text-4xl">The learning behind the work.</h2>
-            <p className="mt-4 text-sm leading-7 text-[#667789]">Selected certificates are displayed below and can be opened at full size. Additional learning, professional development and trainer registration are listed separately. These are Abhishek’s individual credentials, not company certifications held by SPS Nexus Tech.</p>
+            <p className="mt-4 text-sm leading-7 text-[#667789]">Selected certificates are displayed below and can be opened at full size. Additional courses and professional development are listed separately. These are Abhishek’s individual credentials, not company certifications held by SPS Nexus Tech.</p>
           </div>
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
