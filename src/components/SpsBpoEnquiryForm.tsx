@@ -19,14 +19,14 @@ export default function SpsBpoEnquiryForm() {
       "Business email: " + field("email"),
       "Company: " + field("company"),
       "Company website: " + field("website"),
-      "Country / time zone: " + field("country"),
+      "Country / market: " + field("market"),
+      "Primary coverage time zone: " + field("country"),
       "",
       "Project outline",
       "Service required: " + field("service"),
       "",
       "Approximate team size: " + field("teamSize"),
       "Preferred start window: " + field("startWindow"),
-      "Primary coverage time zone: " + field("country"),
       "",
       "Project details:",
       field("details"),
@@ -71,6 +71,16 @@ export default function SpsBpoEnquiryForm() {
           <input id="sps-website" name="website" type="url" className={fieldClass} placeholder="https://company.com" />
         </div>
         <div>
+          <label htmlFor="sps-market" className={labelClass}>Your country / market</label>
+          <select id="sps-market" name="market" defaultValue="" className={fieldClass}>
+            <option value="">Choose a market…</option>
+            <option>United States</option>
+            <option>Canada</option>
+            <option>United Kingdom</option>
+            <option>Other / multiple markets</option>
+          </select>
+        </div>
+        <div>
           <label htmlFor="sps-country" className={labelClass}>Primary coverage time zone</label>
           <select id="sps-country" name="country" defaultValue="" className={fieldClass}>
             <option value="">Choose a time zone…</option>
@@ -78,6 +88,11 @@ export default function SpsBpoEnquiryForm() {
             <option>United States, Central</option>
             <option>United States, Mountain</option>
             <option>United States, Pacific</option>
+            <option>Canada, Atlantic</option>
+            <option>Canada, Eastern</option>
+            <option>Canada, Central</option>
+            <option>Canada, Mountain</option>
+            <option>Canada, Pacific</option>
             <option>United Kingdom</option>
             <option>Multiple / flexible</option>
             <option>To be discussed</option>
