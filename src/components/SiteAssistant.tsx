@@ -23,8 +23,8 @@ const suggestions: Record<Variant, string[]> = {
   ],
   sps: [
     "What BPO services does SPS offer?",
-    "How do you assess a new project?",
-    "How can I request a quotation?",
+    "Can you support USA, Canada and UK projects?",
+    "Can I discuss consulting with Abhishek?",
   ],
 };
 
@@ -37,7 +37,7 @@ export default function SiteAssistant({ variant = "general" }: { variant?: Varia
       id: 1,
       role: "assistant",
       text: variant === "sps"
-        ? "Hello! I'm the SPS Nexus Tech website assistant. Ask me about our human-led customer support, contact centre, back-office services, project assessment or how to get started."
+        ? "Hello! I'm the SPS Nexus Tech website assistant. Ask me about human-led support, project assessment, USA, Canada and UK enquiries, or founder-led CX and operations consulting."
         : "Hello! I'm the website assistant. Ask me about Abhishek's work, services, experience or SPS Nexus Tech.",
     },
   ]);
