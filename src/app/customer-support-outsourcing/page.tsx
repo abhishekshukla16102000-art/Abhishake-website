@@ -643,6 +643,20 @@ export default function CustomerSupportOutsourcingPage() {
                 <a href="/ai-readiness-consulting" className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-[#087f91] hover:text-[#075b67]">Explore AI readiness <ArrowUpRight size={15} /></a>
               </article>
             </div>
+            <div className="mt-8 border-y border-[#dce7e1] py-6">
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#087f91]">Selected project experience</p>
+              <p className="mt-2 text-xs leading-5 text-[#819092]">Examples from Abhishek’s professional background. Client names and unsupported performance figures are not published.</p>
+              <div className="mt-5 grid gap-5 md:grid-cols-2">
+                <article>
+                  <h3 className="text-sm font-semibold text-[#14283f]">CX and operational transformation</h3>
+                  <p className="mt-2 text-sm leading-7 text-[#667789]">Redesigned customer-support workflows and call flows around service-level, handling-time, first-contact-resolution, productivity and customer-experience priorities.</p>
+                </article>
+                <article>
+                  <h3 className="text-sm font-semibold text-[#14283f]">AI and automation enablement</h3>
+                  <p className="mt-2 text-sm leading-7 text-[#667789]">Mapped repetitive service activities and explored AI-assisted workflows and automation opportunities intended to reduce manual effort and improve operational consistency. This is advisory and project experience, not a claim that SPS Nexus Tech sells a launched AI call-centre product.</p>
+                </article>
+              </div>
+            </div>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href="mailto:abhishek@iabhishekshukla.com?subject=Consulting%20enquiry%20for%20Abhishek%20Shukla" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#09213e] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#12395f]">Discuss a consulting engagement <ArrowUpRight size={16} /></a>
               <a href="/Abhishek_Shukla_Service_Catalog_Updated.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#d0ddd6] px-6 py-3 text-sm font-bold text-[#17324a] transition hover:bg-[#f2f7f4]">View consulting service catalogue</a>
@@ -666,6 +680,9 @@ export default function CustomerSupportOutsourcingPage() {
               <div className="mt-5 flex flex-wrap gap-x-5 gap-y-3 text-sm font-bold">
                 <a href="https://www.linkedin.com/in/abhishek-shukla-cx" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-[#087f91] hover:text-[#075b67]"><span aria-hidden="true" className="inline-flex h-5 w-5 items-center justify-center rounded-[3px] bg-[#0A66C2] text-[11px] font-extrabold leading-none text-white">in</span> LinkedIn profile</a>
                 <a href="https://www.thinkers360.com/tl/AbhishekShuklaCXandAILeader" target="_blank" rel="noopener noreferrer" className="text-[#087f91] hover:text-[#075b67]">Thinkers360 profile <ArrowUpRight size={14} className="inline" /></a>
+                <a href="https://x.com/Abhishek1610200" target="_blank" rel="noopener noreferrer" className="text-[#087f91] hover:text-[#075b67]">X profile <ArrowUpRight size={14} className="inline" /></a>
+                <a href="https://www.instagram.com/cxai.leader?igsh=ZzUzMDNod3l3cTRq" target="_blank" rel="noopener noreferrer" className="text-[#087f91] hover:text-[#075b67]">Instagram <ArrowUpRight size={14} className="inline" /></a>
+                <a href="https://www.youtube.com/@CXAILeader" target="_blank" rel="noopener noreferrer" className="text-[#087f91] hover:text-[#075b67]">YouTube <ArrowUpRight size={14} className="inline" /></a>
                 <a href="/Abhishek_Shukla_Resume.pdf" target="_blank" rel="noopener noreferrer" className="text-[#087f91] hover:text-[#075b67]">View CV <ArrowUpRight size={14} className="inline" /></a>
               </div>
               <p className="mt-5 border-t border-[#e7ede9] pt-4 text-xs leading-5 text-[#819092]">Abhishek’s professional experience and credentials are personal to the founder. They are not presented as the operating track record or certifications of SPS Nexus Tech Private Limited.</p>
