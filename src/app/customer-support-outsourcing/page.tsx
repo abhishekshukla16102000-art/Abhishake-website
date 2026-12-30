@@ -713,9 +713,13 @@ export default function CustomerSupportOutsourcingPage() {
       <footer className="bg-[#041225] px-5 py-8 text-slate-400 sm:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="grid gap-8 border-b border-white/10 pb-8 md:grid-cols-[1fr_auto] md:items-center">
-            <div className="inline-flex w-fit rounded-xl bg-white px-3 py-2">
-              <img src="/sps-nexus-tech-private-limited-logo.webp" alt="SPS Nexus Tech Private Limited" width={270} height={72} className="h-[48px] w-auto max-w-[220px] object-contain" />
-            </div>
+            <a href="/" aria-label="SPS Nexus Tech Private Limited home" className="inline-flex w-fit items-center gap-3">
+              <img src="/sps-nexus-symbol.svg" alt="" aria-hidden="true" width={52} height={46} className="h-[42px] w-[48px] shrink-0 object-contain" />
+              <span className="flex flex-col leading-none text-white">
+                <span className="text-[12px] font-extrabold tracking-[0.08em] sm:text-[13px]">SPS NEXUS TECH</span>
+                <span className="mt-1 text-[9px] font-bold tracking-[0.22em] text-slate-300 sm:text-[10px]">PVT LTD</span>
+              </span>
+            </a>
             <div className="flex flex-wrap gap-x-6 gap-y-3 text-sm">
               <a href="#services" className="hover:text-white">Services</a>
               <a href="#industries" className="hover:text-white">Industries</a>
