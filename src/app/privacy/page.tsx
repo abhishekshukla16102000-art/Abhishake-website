@@ -12,9 +12,9 @@ export default function Page() {
             
       <p className="text-slate-500 mb-8">Last updated: September 2026</p>
       <h2 className="text-xl font-bold mt-8 mb-4 text-slate-800">1. Information We Collect</h2>
-      <p className="mb-4 text-slate-600 leading-relaxed">We collect information you provide directly to us, such as when you fill out a contact form, request a consultation, or communicate with us via email. This may include your name, email address, company name, and any other details you choose to provide.</p>
+      <p className="mb-4 text-slate-600 leading-relaxed">If you use the project enquiry form on the customer support outsourcing page, it prepares an email draft in your email application. The website does not submit or store that enquiry. We receive the information only if you choose to send the email to us. We may also receive information you provide when you request a consultation or contact us directly by email. This may include your name, business email address, company name and the details you choose to share.</p>
       <h2 className="text-xl font-bold mt-8 mb-4 text-slate-800">2. How We Use Your Information</h2>
-      <p className="mb-4 text-slate-600 leading-relaxed">We use the information we collect to provide, maintain, and improve our consulting services, to process transactions, to send you related information, and to respond to your comments, questions, and requests.</p>
+      <p className="mb-4 text-slate-600 leading-relaxed">We use information we receive to respond to enquiries, assess potential customer support outsourcing or consulting requirements, communicate about a proposed project, and provide services where a separate agreement is in place. We do not use the website enquiry form to create a stored lead record.</p>
       <h2 className="text-xl font-bold mt-8 mb-4 text-slate-800">3. Information Sharing</h2>
       <p className="mb-4 text-slate-600 leading-relaxed">We do not share your personal information with third parties except as necessary to provide our services, comply with the law, or protect our rights.</p>
       <h2 className="text-xl font-bold mt-8 mb-4 text-slate-800">4. Data Security</h2>
