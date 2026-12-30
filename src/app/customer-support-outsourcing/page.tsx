@@ -206,11 +206,50 @@ export default function CustomerSupportOutsourcingPage() {
     })),
   };
 
+  const organizationSchema = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://www.iabhishekshukla.com/customer-support-outsourcing#organization",
+    name: "SPS Nexus Tech Private Limited",
+    url: "https://www.iabhishekshukla.com/customer-support-outsourcing",
+    description: "India-based provider of human-led customer support, contact centre and back-office outsourcing services for businesses in the USA, Canada and UK.",
+    foundingDate: "2026-12-21",
+    email: "abhishek@iabhishekshukla.com",
+    identifier: {
+      "@type": "PropertyValue",
+      propertyID: "Corporate Identity Number",
+      value: "U82200DL2026PTC473526"
+    },
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "New Delhi",
+      addressRegion: "Delhi",
+      addressCountry: "IN"
+    },
+    areaServed: [
+      { "@type": "Country", name: "United States" },
+      { "@type": "Country", name: "Canada" },
+      { "@type": "Country", name: "United Kingdom" }
+    ],
+    founder: {
+      "@type": "Person",
+      name: "Abhishek Shukla",
+      jobTitle: "Founder, Director & CEO"
+    },
+    sameAs: [
+      "https://companies.dubleu.co/company/sps-nexus-tech-private-limited-U82200DL2026PTC473526"
+    ]
+  };
+
   return (
     <main className="min-h-screen bg-[#fbfcfa] text-[#14283f]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
       />
       <SpsBpoNavigation />
 
@@ -784,6 +823,8 @@ export default function CustomerSupportOutsourcingPage() {
               <a href="#industries" className="hover:text-white">Industries</a>
               <a href="#buyer-journey" className="hover:text-white">Buyer guide</a>
               <a href="#delivery" className="hover:text-white">How we work</a>
+              <a href="#consulting-profile" className="hover:text-white">Consulting</a>
+              <a href="#credentials" className="hover:text-white">Credentials</a>
               <a href="#leadership" className="hover:text-white">Leadership</a>
               <a href="#company" className="hover:text-white">Company</a>
             </div>
