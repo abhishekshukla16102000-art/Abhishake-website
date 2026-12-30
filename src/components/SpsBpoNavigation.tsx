@@ -11,6 +11,7 @@ const links = [
   { label: "Buyer guide", href: "#buyer-journey" },
   { label: "Pilot", href: "#pilot" },
   { label: "How we work", href: "#delivery" },
+  { label: "Delivery standards", href: "#delivery-governance" },
   { label: "Data handling", href: "#data-handling" },
   { label: "FAQs", href: "#faq" },
   { label: "Leadership", href: "#leadership" },
