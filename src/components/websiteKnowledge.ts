@@ -29,7 +29,7 @@ export const websiteKnowledge: WebsitePassage[] = [
     audience: "general",
     title: "Experience and recognition",
     href: "/",
-    content: "The website states 7+ years of experience and lists Thinkers360 recognition including Top 50 Global Thought Leader in AI Ethics and Top 50 Thought Leader in Customer Loyalty, alongside CX and AI transformation leadership. The credentials displayed on the site also include leadership, agile, customer experience, generative AI and Lean Six Sigma learning credentials.",
+    content: "The website states 7+ years of Abhishek's personal professional experience. Visible Thinkers360 recognition badges include Certified Expert in Leadership, Top 50 Thought Leader in AI Ethics, Top 100 Thought Leader in Agile and Top 50 Thought Leader in Lean Startup. The certificates displayed include Lean Six Sigma White Belt, Customer Experience Leadership, Effective Leadership, an AI-driven project management course, IBM SkillsBuild Knowledge Management Systems and Customer Analytics, and TCS iON / IndiaAI YUVA AI For ALL. These are the founder's personal credentials, not company certifications.",
     tags: ["experience", "years", "recognition", "awards", "thinkers360", "top 50", "ai ethics", "customer loyalty", "certifications", "credentials"],
   },
   {
@@ -156,8 +156,8 @@ export const websiteKnowledge: WebsitePassage[] = [
     id: "sps-contact",
     audience: "sps",
     title: "SPS NEXUS TECH: Contact for project enquiries",
-    href: "/business",
-    content: "For a BPO or customer-support project discussion, visitors can use the project enquiry form on the SPS NEXUS TECH page or contact Abhishek Shukla directly. The business page lists email abhishek@iabhishekshukla.com and phone +91 8860220070. The project enquiry form asks for company and contact details, service required, expected calls or cases, required hours and languages, project details and target start date.",
+    href: "/customer-support-outsourcing#project-enquiry",
+    content: "For a BPO or customer-support project discussion, visitors can use the SPS Nexus Tech project enquiry form or email abhishek@iabhishekshukla.com. The form asks for company and contact details, country or market, primary coverage time zone, service required, approximate team size, preferred start window and project outline. The form prepares an email draft and does not store or submit enquiries on the website.",
     tags: ["contact", "email", "reach", "speak", "meeting", "enquiry", "form", "project enquiry", "phone"],
   },
   {
@@ -165,8 +165,16 @@ export const websiteKnowledge: WebsitePassage[] = [
     audience: "sps",
     title: "SPS NEXUS TECH: Human-led BPO and customer support",
     href: "/customer-support-outsourcing",
-    content: "SPS NEXUS TECH discusses human-led, project-based call centre and BPO support shaped around a client's workload, customer needs, operating hours and quality expectations. Every engagement is scoped before commitment. Staffing, coverage, pricing and launch dates are confirmed against signed project requirements.",
+    content: "SPS Nexus Tech is an India-based company discussing human-led, project-based customer support, contact centre and back-office services for end-client businesses in the United States, Canada and United Kingdom. Work is shaped around the client's workload, customer needs, operating hours and quality expectations. Each engagement is scoped before commitment. Staffing, coverage, pricing and launch dates are confirmed against signed project requirements. The company does not claim local offices or existing client operations in those markets.",
     tags: ["sps", "sps nexus tech", "bpo", "outsourcing", "call centre", "call center", "customer support", "human led", "project"],
+  },
+  {
+    id: "sps-founder-consulting-credentials",
+    audience: "sps",
+    title: "SPS Nexus Tech: Founder-led consulting and professional credentials",
+    href: "/customer-support-outsourcing#consulting-profile",
+    content: "In addition to SPS Nexus Tech's human-led outsourcing services, founder Abhishek Shukla offers separate advisory work covering customer experience, customer journeys, contact centre performance, service quality, process improvement, operating workflows and practical AI readiness. Consulting is scoped as a separate advisory engagement and should not be confused with the company's BPO delivery. The website displays Abhishek's personal Thinkers360 badges for Certified Expert in Leadership, Top 50 Thought Leader in AI Ethics, Top 100 Thought Leader in Agile and Top 50 Thought Leader in Lean Startup. Certificate images include Lean Six Sigma White Belt from CSSC, Customer Experience Leadership from LinkedIn Learning, Effective Leadership from HP LIFE, The AI-Driven Project Manager from LinkedIn Learning, Knowledge Management Systems and Customer Analytics from IBM SkillsBuild, and YUVA AI For ALL from TCS iON and IndiaAI. Additional learning and credentials listed include PMI project-management courses, Microsoft and LinkedIn AI courses, Skill India Digital Hub Registered Trainer (TR688902), and a Diploma in Travel and Tourism Management from Skylark Institute of Travel. The certificates and recognitions belong to Abhishek personally, not to SPS Nexus Tech Private Limited.",
+    tags: ["consulting", "advisory", "abhishek", "founder", "credentials", "certificates", "certifications", "thinkers360", "leadership", "lean six sigma", "customer experience", "cx", "operations", "ai readiness", "pmi", "canada", "usa", "uk"]
   },
   {
     id: "sps-buyer-evaluation",
@@ -237,7 +245,7 @@ export const websiteKnowledge: WebsitePassage[] = [
     audience: "sps",
     title: "SPS NEXUS TECH: International projects",
     href: "/customer-support-outsourcing",
-    content: "SPS NEXUS TECH is open to discussing international projects. Country, time-zone coverage, language needs, data-protection obligations, systems access and commercial feasibility must be reviewed before confirming delivery. International coverage is discussed per project rather than assumed.",
+    content: "SPS Nexus Tech welcomes enquiries from end-client businesses in the United States, Canada and United Kingdom. The company is based in India and does not claim local offices or existing client operations in those countries. Country, time-zone overlap, language needs, data-protection obligations, systems access and commercial feasibility must be reviewed before confirming delivery. International coverage is discussed per project rather than assumed.",
     tags: ["international", "overseas", "global", "usa", "united states", "uk", "united kingdom", "uae", "dubai", "australia", "canada", "europe", "country", "timezone"],
   },
   {
