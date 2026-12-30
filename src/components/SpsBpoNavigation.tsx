@@ -19,14 +19,17 @@ export default function SpsBpoNavigation() {
   return (
     <header className="sticky top-0 z-50 border-b border-[#e4ebe6] bg-white/95 backdrop-blur-xl">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
-        <a href="/" aria-label="SPS Nexus Tech home" className="flex shrink-0 items-center py-1">
+        <a href="/" aria-label="SPS Nexus Tech home" className="flex shrink-0 items-center gap-2.5 py-1">
           <img
-            src="/sps-nexus-tech-private-limited-logo.webp"
-            alt="SPS Nexus Tech Private Limited"
-            width={500}
-            height={300}
-            className="h-[68px] w-[114px] object-contain sm:h-[78px] sm:w-[132px] lg:h-[82px] lg:w-[140px]"
+            src="/sps-nexus-symbol.svg"
+            alt="SPS Nexus Tech logo"
+            width={52}
+            height={46}
+            className="h-[42px] w-[48px] shrink-0 object-contain sm:h-[48px] sm:w-[56px]"
           />
+          <span className="whitespace-nowrap text-[10px] font-extrabold tracking-[0.07em] text-[#10243b] sm:text-[11px] md:text-[12px]">
+            SPS NEXUS TECH PVT LTD
+          </span>
         </a>
 
         <nav aria-label="Main navigation" className="hidden items-center gap-4 xl:flex 2xl:gap-6">
