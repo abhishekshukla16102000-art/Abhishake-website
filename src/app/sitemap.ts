@@ -1,8 +1,8 @@
 import type { MetadataRoute } from "next";
 
 const siteUrl = "https://www.iabhishekshukla.com";
-const seoMetadataLastModified = new Date("2026-10-31T00:00:00.000Z");
-const contentLastModified = new Date("2026-10-18T00:00:00.000Z");
+const seoMetadataLastModified = new Date("2026-12-30T00:00:00.000Z");
+const contentLastModified = new Date("2026-12-30T00:00:00.000Z");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
