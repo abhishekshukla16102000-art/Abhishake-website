@@ -1,6 +1,3 @@
-"use client";
-
-import { useState } from "react";
 import { Award, ArrowUpRight, BookOpen, BriefcaseBusiness, GraduationCap, Sparkles } from "lucide-react";
 
 const profileLinks = [
@@ -96,8 +93,6 @@ const certificationGroups = [
 ];
 
 export default function SpsFounderCredibility() {
-  const [showAllExperience, setShowAllExperience] = useState(false);
-
   return (
     <>
       <section id="founder-credibility" className="scroll-mt-28 border-y border-[#e2eae5] bg-white px-5 py-16 sm:px-8 sm:py-20">
@@ -261,7 +256,7 @@ export default function SpsFounderCredibility() {
               <div className="flex items-center gap-2 text-[#087f91]"><BriefcaseBusiness size={19} /><h3 className="text-lg font-semibold text-[#14283f]">Selected professional experience</h3></div>
               <p className="mt-3 text-sm leading-6 text-[#667789]">Roles and dates below describe Abhishek’s career history, not the operating history of SPS Nexus Tech.</p>
               <div className="mt-5 space-y-3">
-                {(showAllExperience ? careerHistory : careerHistory.slice(0, 3)).map((item) => (
+                {careerHistory.map((item) => (
                   <div key={item.period} className="border-l-2 border-[#a8d544] pl-4">
                     <p className="text-[11px] font-bold uppercase tracking-[0.08em] text-[#087f91]">{item.period}</p>
                     <p className="mt-1 text-sm font-semibold text-[#34495b]">{item.role}</p>
@@ -269,9 +264,6 @@ export default function SpsFounderCredibility() {
                   </div>
                 ))}
               </div>
-              <button type="button" onClick={() => setShowAllExperience((value) => !value)} className="mt-5 text-xs font-bold text-[#087f91] hover:text-[#075b67]">
-                {showAllExperience ? "Show less experience" : "Show full experience"}
-              </button>
             </article>
           </div>
 
