@@ -54,7 +54,7 @@ export default function Navigation() {
   return (
     <nav className="fixed inset-x-0 top-0 z-50 border-b border-slate-200 bg-white/95 py-1.5 shadow-sm backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 sm:gap-4 sm:px-6">
-        {/* Larger responsive brand mark keeps the full company name legible. */}
+        {{/* Full approved company logo, using the same lockup as the outsourcing page. */}}
         <a
           href="#home"
           onClick={(e) => handleLinkClick(e, "#home")}
@@ -63,12 +63,12 @@ export default function Navigation() {
           <img
             src="/sps-nexus-tech-private-limited-logo.webp"
             alt="SPS Nexus Tech Private Limited"
-            className="block h-auto w-[84px] max-w-[calc(100vw-84px)] object-contain sm:w-[92px] lg:w-[100px] xl:w-[108px]"
+            className="block h-[48px] w-auto max-w-[190px] object-contain sm:h-[54px] sm:max-w-[220px]"
           />
         </a>
 
         {/* Desktop Links */}
-        <div className="hidden items-center gap-5 lg:flex xl:gap-6">
+        <div className="hidden items-center gap-5 xl:flex 2xl:gap-6">
           {navGroups.map((group, idx) => {
             if (group.items) {
               return (
@@ -123,7 +123,7 @@ export default function Navigation() {
 
         {/* Mobile Toggle */}
         <button
-          className="relative z-50 p-2 text-slate-900 lg:hidden"
+          className="relative z-50 p-2 text-slate-900 xl:hidden"
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           aria-label="Toggle Menu"
           aria-expanded={isMobileMenuOpen}
@@ -140,7 +140,7 @@ export default function Navigation() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.2 }}
-            className="fixed inset-0 top-0 z-40 overflow-y-auto bg-white px-6 pb-10 pt-24 lg:hidden"
+            className="fixed inset-0 top-0 z-40 overflow-y-auto bg-white px-6 pb-10 pt-24 xl:hidden"
           >
             <div className="flex flex-col gap-6">
               {navGroups.map((group, idx) => (
