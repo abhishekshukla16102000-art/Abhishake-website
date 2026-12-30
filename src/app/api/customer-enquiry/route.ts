@@ -135,7 +135,7 @@ export async function POST(request: Request) {
     details: clean(payload.details, 3000),
   };
 
-  if (!enquiry.name || !enquiry.company || !enquiry.details || !enquiry.service || !validEmail(enquiry.email)) {
+  if (!enquiry.name || !enquiry.company || !enquiry.details || !enquiry.service || !enquiry.market || payload.consent !== true || !validEmail(enquiry.email)) {
     return json({ error: "Please complete the required fields with a valid business email." }, 400);
   }
   if (enquiry.market && !allowedMarkets.has(enquiry.market)) {
@@ -203,6 +203,7 @@ export async function POST(request: Request) {
       text: textBody,
       html: `<div style="font-family:Arial,sans-serif;color:#0f172a;max-width:680px;margin:auto"><div style="background:#09213e;padding:22px 26px;border-radius:14px 14px 0 0;color:white"><p style="margin:0 0 7px;color:#b7e66a;font-size:11px;letter-spacing:2px;text-transform:uppercase">SPS Nexus Tech</p><h1 style="margin:0;font-size:22px">New project enquiry</h1></div><div style="padding:22px 26px;border:1px solid #e2e8f0;border-top:0;border-radius:0 0 14px 14px"><table style="width:100%;border-collapse:collapse">${htmlRows}</table><h2 style="font-size:16px;margin:24px 0 8px">Project details</h2><p style="white-space:pre-wrap;line-height:1.65;font-size:14px;color:#334155">${escapeHtml(enquiry.details)}</p><p style="margin-top:24px;font-size:12px;color:#64748b">This message was submitted through the SPS Nexus Tech website enquiry form.</p></div></div>`,
     });
+    transport.close();
     return json({ ok: true, message: "Thank you. Your enquiry has been sent to the SPS Nexus Tech team." });
   } catch {
     return json({ error: "We couldn't send your enquiry just now. Please email abhishek@iabhishekshukla.com directly and we'll be happy to help." }, 502);
