@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import SpsBpoEnquiryForm from "@/components/SpsBpoEnquiryForm";
 import SpsFaqAccordion from "@/components/SpsFaqAccordion";
 import SpsBpoNavigation from "@/components/SpsBpoNavigation";
+import SiteAssistant from "@/components/SiteAssistant";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -92,6 +93,34 @@ const industries = [
     title: "Education & training",
     description: "Learner enquiries, course information and enrolment follow-ups.",
     icon: MessageSquareText,
+  },
+];
+
+const buyerJourney = [
+  {
+    number: "01",
+    title: "Recognise the need",
+    text: "Growing contact volumes, longer service hours, seasonal demand, new channels or a service gap can signal that it is time to review support.",
+  },
+  {
+    number: "02",
+    title: "Build a shortlist",
+    text: "Compare providers on relevant service fit, clarity of scope, communication, operating approach and the questions they can answer directly.",
+  },
+  {
+    number: "03",
+    title: "Complete due diligence",
+    text: "Review team capability, training, quality checks, escalation, access controls and data handling. Ask for evidence that matches your own requirements.",
+  },
+  {
+    number: "04",
+    title: "Run a measured pilot",
+    text: "Start with a contained process, agree success measures and reporting in advance, then review quality, volumes and exceptions together.",
+  },
+  {
+    number: "05",
+    title: "Scale with evidence",
+    text: "Expand seats, hours or processes only when pilot results, workload, capacity and operational readiness support the next step.",
   },
 ];
 
@@ -339,6 +368,39 @@ export default function CustomerSupportOutsourcingPage() {
         </div>
       </section>
 
+      <section id="buyer-journey" className="scroll-mt-28 bg-white px-5 py-20 sm:px-8 sm:py-24">
+        <div className="mx-auto max-w-7xl">
+          <div className="grid gap-7 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.19em] text-[#087f91]">A buyer's guide</p>
+              <h2 className="mt-4 max-w-lg text-3xl font-semibold leading-[1.12] tracking-[-0.04em] text-[#10243b] sm:text-4xl">
+                How to evaluate an outsourcing partner.
+              </h2>
+            </div>
+            <p className="max-w-2xl text-base leading-8 text-[#667789] lg:justify-self-end">
+              Choosing a support partner is a business decision, not just a rate comparison. Use these steps to define the requirement, check delivery readiness and decide what should happen before a project scales.
+            </p>
+          </div>
+          <div className="mt-12 grid gap-7 sm:grid-cols-2 lg:grid-cols-5 lg:gap-5">
+            {buyerJourney.map((step) => (
+              <article key={step.number} className="border-t-2 border-[#a8d544] pt-5">
+                <p className="text-xs font-extrabold tracking-[0.18em] text-[#087f91]">{step.number}</p>
+                <h3 className="mt-4 text-lg font-semibold leading-snug text-[#14283f]">{step.title}</h3>
+                <p className="mt-3 text-sm leading-7 text-[#667789]">{step.text}</p>
+              </article>
+            ))}
+          </div>
+          <div className="mt-10 flex flex-col gap-4 rounded-2xl border border-[#dce8e1] bg-[#f4f8f5] p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
+            <p className="max-w-3xl text-sm leading-7 text-[#526477]">
+              A responsible provider should be clear about what is confirmed, what still needs validation and what evidence can be shared. Ask the same questions of every provider you evaluate.
+            </p>
+            <a href="#project-enquiry" className="inline-flex shrink-0 items-center gap-2 text-sm font-bold text-[#087f91] transition hover:text-[#075b67]">
+              Discuss your requirements <ArrowUpRight size={16} />
+            </a>
+          </div>
+        </div>
+      </section>
+
       <section id="pilot" className="scroll-mt-28 px-5 py-20 sm:px-8 sm:py-28">
         <div className="mx-auto grid max-w-7xl overflow-hidden rounded-[2rem] bg-[#e9f2eb] lg:grid-cols-[0.82fr_1.18fr]">
           <div className="relative overflow-hidden bg-[#a8d544] px-7 py-10 sm:px-10 sm:py-12">
@@ -565,6 +627,7 @@ export default function CustomerSupportOutsourcingPage() {
             <div className="flex flex-wrap gap-x-6 gap-y-3 text-sm">
               <a href="#services" className="hover:text-white">Services</a>
               <a href="#industries" className="hover:text-white">Industries</a>
+              <a href="#buyer-journey" className="hover:text-white">Buyer guide</a>
               <a href="#delivery" className="hover:text-white">How we work</a>
               <a href="#leadership" className="hover:text-white">Leadership</a>
               <a href="#company" className="hover:text-white">Company</a>
@@ -582,6 +645,7 @@ export default function CustomerSupportOutsourcingPage() {
           </div>
         </div>
       </footer>
+      <SiteAssistant variant="sps" />
     </main>
   );
 }
