@@ -11,9 +11,9 @@ export default function Footer() {
           <div className="col-span-1 md:col-span-2">
             <Link href="/" aria-label="SPS Nexus Tech Private Limited home" className="mb-6 inline-flex items-center rounded-xl bg-white px-3 py-2.5 shadow-sm">
               <img
-                src="/sps-nexus-tech-private-limited-logo.webp"
-                alt="SPS Nexus Tech Private Limited"
-                className="block h-auto w-[156px] object-contain"
+                src="/sps-nexus-tech-pvt-ltd-logo.svg"
+                alt="SPS Nexus Tech Pvt Ltd"
+                className="block h-auto w-[280px] max-w-full object-contain"
               />
             </Link>
             <p className="mb-6 max-w-md text-sm leading-6 text-slate-400">
