@@ -21,8 +21,8 @@ const faqs = [
   },
   {
     number: "04",
-    question: "Can we start with a 10–20 seat pilot?",
-    answer: "A 10–20 seat pilot can be discussed. The practical team size, recruitment plan, operating hours and launch timeline depend on the workload, role profile and feasibility review. A pilot is not confirmed until the delivery plan is agreed in writing.",
+    question: "Can we start with a 10 to 20 seat pilot?",
+    answer: "A 10 to 20 seat pilot can be discussed. The practical team size, recruitment plan, operating hours and launch timeline depend on the workload, role profile and feasibility review. A pilot is not confirmed until the delivery plan is agreed in writing.",
   },
   {
     number: "05",
