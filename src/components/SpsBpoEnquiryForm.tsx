@@ -24,6 +24,10 @@ export default function SpsBpoEnquiryForm() {
       "Project outline",
       "Service required: " + field("service"),
       "",
+      "Approximate team size: " + field("teamSize"),
+      "Preferred start window: " + field("startWindow"),
+      "Primary coverage time zone: " + field("country"),
+      "",
       "Project details:",
       field("details"),
       "",
@@ -43,8 +47,8 @@ export default function SpsBpoEnquiryForm() {
       <div className="flex items-start justify-between gap-4 border-b border-[#edf1ee] pb-6">
         <div>
           <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#087f91]">Project enquiry</p>
-          <h3 className="mt-2 text-2xl font-semibold tracking-[-0.035em] text-[#10243b] sm:text-3xl">Tell us a little about the work.</h3>
-          <p className="mt-2 max-w-xl text-sm leading-6 text-[#667789]">A few details will help us understand the kind of support you are exploring.</p>
+          <h3 className="mt-2 text-2xl font-semibold tracking-[-0.035em] text-[#10243b] sm:text-3xl">Let’s scope the right support model.</h3>
+          <p className="mt-2 max-w-xl text-sm leading-6 text-[#667789]">Share the essentials. We’ll use them to understand service fit, likely team profile and coverage before discussing a proposal.</p>
         </div>
         <div className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#edf7f5] text-[#087f91] sm:flex"><Mail size={20} /></div>
       </div>
@@ -67,8 +71,37 @@ export default function SpsBpoEnquiryForm() {
           <input id="sps-website" name="website" type="url" className={fieldClass} placeholder="https://company.com" />
         </div>
         <div>
-          <label htmlFor="sps-country" className={labelClass}>Country / time zone</label>
-          <input id="sps-country" name="country" className={fieldClass} placeholder="United States / ET" />
+          <label htmlFor="sps-country" className={labelClass}>Primary coverage time zone</label>
+          <select id="sps-country" name="country" defaultValue="" className={fieldClass}>
+            <option value="">Choose a time zone…</option>
+            <option>United States — Eastern</option>
+            <option>United States — Central</option>
+            <option>United States — Mountain</option>
+            <option>United States — Pacific</option>
+            <option>United Kingdom</option>
+            <option>Multiple / flexible</option>
+            <option>To be discussed</option>
+          </select>
+        </div>
+        <div>
+          <label htmlFor="sps-team-size" className={labelClass}>Approximate team size</label>
+          <select id="sps-team-size" name="teamSize" defaultValue="" className={fieldClass}>
+            <option value="">Not decided yet</option>
+            <option>1–5 people</option>
+            <option>6–10 people</option>
+            <option>10–20 people</option>
+            <option>More than 20 people</option>
+          </select>
+        </div>
+        <div>
+          <label htmlFor="sps-start-window" className={labelClass}>Preferred start window</label>
+          <select id="sps-start-window" name="startWindow" defaultValue="" className={fieldClass}>
+            <option value="">Still exploring</option>
+            <option>Within 30 days</option>
+            <option>1–3 months</option>
+            <option>More than 3 months</option>
+            <option>To be discussed</option>
+          </select>
         </div>
         <div>
           <label htmlFor="sps-service" className={labelClass}>Service you are exploring *</label>
@@ -89,14 +122,14 @@ export default function SpsBpoEnquiryForm() {
         </div>
         <div className="sm:col-span-2">
           <button type="submit" className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-[#09213e] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-[#12395f] sm:w-auto">
-            Prepare enquiry email <ArrowUpRight size={16} />
+            Open pre-filled email draft <ArrowUpRight size={16} />
           </button>
         </div>
       </form>
 
       <div className="mt-6 flex items-start gap-3 rounded-xl bg-[#f1f6f3] p-4">
         <ShieldCheck size={18} className="mt-0.5 shrink-0 text-[#087f91]" />
-        <p className="text-xs leading-5 text-[#667789]">This opens a draft in your email application. Nothing is sent or stored by this form; review the draft and press Send from your email app.</p>
+        <p className="text-xs leading-5 text-[#667789]">This website does not submit or store your enquiry. It prepares an email draft in your email application; review it and press Send to reach our team. If no email application opens, write directly to <a href="mailto:abhishek@iabhishekshukla.com" className="font-semibold text-[#087f91] underline">abhishek@iabhishekshukla.com</a>.</p>
       </div>
       <p className="mt-5 text-sm text-[#7a8996]">Prefer to write directly? <a href="mailto:abhishek@iabhishekshukla.com" className="font-semibold text-[#087f91] hover:underline">abhishek@iabhishekshukla.com</a></p>
     </div>
