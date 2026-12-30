@@ -14,7 +14,7 @@ function answerQuestion(question: string, audience: Audience) {
   if (/^(hi|hello|hey|good morning|good afternoon|good evening|namaste)[!. ]*$/.test(query)) {
     return {
       answer: audience === "sps"
-        ? "Hello! Welcome to SPS NEXUS TECH. What would you like to know about our human-led BPO and customer-support services?"
+        ? "Hello! Welcome to SPS Nexus Tech. Ask me about our human-led support services, international project enquiries, or Abhishek's separate consulting and professional credentials."
         : "Hello! Welcome. I'm Abhishek's website assistant. Ask me about his profile, services, resources or SPS NEXUS TECH.",
       sources: [] as Source[],
     };
