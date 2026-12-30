@@ -24,14 +24,19 @@ export default function SpsBpoNavigation() {
   return (
     <header className="sticky top-0 z-50 border-b border-[#e4ebe6] bg-white/95 backdrop-blur-xl">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
-        <a href="/" aria-label="SPS Nexus Tech Private Limited home" className="flex shrink-0 items-center py-1">
+        <a href="/" aria-label="SPS Nexus Tech Private Limited home" className="flex min-w-0 shrink-0 items-center gap-2.5 py-2">
           <img
-            src="/sps-nexus-tech-private-limited-logo.webp"
-            alt="SPS Nexus Tech Private Limited"
-            width={270}
-            height={72}
-            className="h-[48px] w-auto max-w-[190px] object-contain sm:h-[54px] sm:max-w-[220px]"
+            src="/sps-nexus-symbol.svg"
+            alt=""
+            aria-hidden="true"
+            width={52}
+            height={46}
+            className="h-[38px] w-[44px] shrink-0 object-contain sm:h-[46px] sm:w-[52px]"
           />
+          <span className="flex min-w-0 flex-col leading-none text-[#10243b]">
+            <span className="whitespace-nowrap text-[10px] font-extrabold tracking-[0.075em] sm:text-[12px] md:text-[13px]">SPS NEXUS TECH</span>
+            <span className="mt-1 text-[9px] font-bold tracking-[0.22em] text-[#536779] sm:text-[10px]">PVT LTD</span>
+          </span>
         </a>
 
         <nav aria-label="Main navigation" className="hidden items-center gap-4 2xl:flex 2xl:gap-6">
