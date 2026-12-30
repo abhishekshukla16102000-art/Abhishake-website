@@ -4,22 +4,22 @@ import SiteAssistant from "@/components/SiteAssistant";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Abhishek Shukla | Business, CX, AI & Career Consulting",
+  title: "SPS Nexus Tech Private Limited | Customer Support Outsourcing & Consulting",
   description:
-    "Business consulting in CX, AI, operations and analytics; career, job-search, interview and LinkedIn support; hiring guidance and SPS Nexus Tech outsourcing.",
+    "SPS Nexus Tech Private Limited provides customer support outsourcing and contact centre services, alongside customer experience, AI adoption and operations consulting.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: "https://www.iabhishekshukla.com/",
-    title: "Abhishek Shukla | Business, CX, AI & Career Consulting",
+    title: "SPS Nexus Tech Private Limited | Customer Support Outsourcing & Consulting",
     description:
       "Business consulting in CX, AI, operations and analytics; career, job-search, interview and LinkedIn support; hiring guidance and SPS Nexus Tech outsourcing.",
-    siteName: "iAbhishekShukla.com",
+    siteName: "SPS Nexus Tech Private Limited",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Abhishek Shukla | Business, CX, AI & Career Consulting",
+    title: "SPS Nexus Tech Private Limited | Customer Support Outsourcing & Consulting",
     description:
       "Business consulting in CX, AI, operations and analytics; career, job-search, interview and LinkedIn support; hiring guidance and SPS Nexus Tech outsourcing.",
     creator: "@Abhishek1610200",
