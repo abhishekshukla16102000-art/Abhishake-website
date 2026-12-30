@@ -3,6 +3,7 @@ import Link from "next/link";
 import SpsBpoEnquiryForm from "@/components/SpsBpoEnquiryForm";
 import SpsFaqAccordion from "@/components/SpsFaqAccordion";
 import SiteAssistant from "@/components/SiteAssistant";
+import { Credentials } from "@/components/sections/Credentials";
 import { ArrowRight, CheckCircle2, Headset, PhoneCall, Users, ClipboardCheck, Mail, ShoppingBag } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -147,13 +148,13 @@ export default function CustomerSupportOutsourcingPage() {
       <section className="bg-slate-950 px-5 py-16 text-white sm:px-8 sm:py-24">
         <div className="mx-auto max-w-6xl">
           <p className="text-sm font-bold uppercase tracking-[0.18em] text-sky-300">
-            SPS Nexus Tech · BPO & customer operations
+            SPS NEXUS TECH PRIVATE LIMITED · INDIA DELIVERY FOR USA, CANADA & UK
           </p>
           <h1 className="mt-4 max-w-4xl text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
             Human-led call centre and customer support outsourcing
           </h1>
           <p className="mt-6 max-w-3xl text-base leading-7 text-slate-300 sm:text-lg sm:leading-8">
-            Looking for support with customer calls, follow-ups, service enquiries, or day-to-day operations? SPS Nexus Tech discusses project-based BPO support shaped around your workload, customer needs, operating hours, and quality expectations.
+            Looking for support with customer calls, follow-ups, service enquiries, or day-to-day operations? SPS Nexus Tech provides human-led customer support outsourcing discussions for businesses in the United States, Canada and the United Kingdom. We shape delivery around your workload, customer journey, service hours and quality expectations.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a
@@ -170,7 +171,7 @@ export default function CustomerSupportOutsourcingPage() {
             </a>
           </div>
           <p className="mt-5 max-w-3xl text-sm leading-6 text-slate-400">
-            Every engagement is scoped before commitment. Staffing, coverage, pricing, and launch dates are confirmed against the signed project requirements.
+            Start with a scoped 10–20 seat pilot discussion. Team size, coverage, pricing and launch dates are confirmed only after feasibility, recruitment, training and operational-readiness checks.
           </p>
         </div>
       </section>
@@ -263,12 +264,97 @@ export default function CustomerSupportOutsourcingPage() {
         </div>
       </section>
 
+
+      <section className="bg-slate-50 px-5 py-16 sm:px-8 sm:py-20">
+        <div className="mx-auto max-w-6xl">
+          <p className="text-sm font-bold uppercase tracking-[0.16em] text-sky-700">Markets we are building to serve</p>
+          <h2 className="mt-3 max-w-3xl text-3xl font-semibold tracking-tight sm:text-4xl">Customer support for businesses in the USA, Canada and UK.</h2>
+          <p className="mt-4 max-w-3xl leading-7 text-slate-600">Our India-based delivery model is designed for conversations and operational workflows serving customers in North America and the United Kingdom. Coverage windows, language needs, data-protection obligations and systems access are assessed for each project before any service commitment.</p>
+          <div className="mt-8 grid gap-4 sm:grid-cols-3">
+            {[
+              ["United States", "Customer support aligned to agreed US time zones and customer expectations."],
+              ["Canada", "Service coverage and language requirements confirmed for each Canadian project."],
+              ["United Kingdom", "Customer conversations and back-office workflows planned around agreed UK coverage."],
+            ].map(([name, detail]) => (
+              <article key={name} className="rounded-2xl border border-slate-200 bg-white p-6">
+                <h3 className="text-lg font-semibold text-slate-950">{name}</h3>
+                <p className="mt-2 text-sm leading-6 text-slate-600">{detail}</p>
+              </article>
+            ))}
+          </div>
+          <p className="mt-6 text-xs leading-5 text-slate-500">International delivery is subject to project-specific feasibility, applicable legal and data requirements, staffing and signed commercial terms.</p>
+        </div>
+      </section>
+
+      <section className="px-5 py-16 sm:px-8 sm:py-20">
+        <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[1fr_1fr]">
+          <div>
+            <p className="text-sm font-bold uppercase tracking-[0.16em] text-sky-700">A focused starting point</p>
+            <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Explore a 10–20 seat pilot.</h2>
+            <p className="mt-4 leading-7 text-slate-600">A pilot is a starting point for discovery, not a promise of ready capacity. We review expected volumes, channels, service hours, language, training, systems and quality expectations before confirming a workable team and launch plan.</p>
+          </div>
+          <article className="rounded-3xl border border-slate-200 bg-slate-50 p-6 sm:p-8">
+            <h3 className="text-lg font-semibold">What the pilot discussion covers</h3>
+            <ul className="mt-4 space-y-3 text-sm leading-6 text-slate-700">
+              <li>• Proposed 10–20 seat scope and role profile</li>
+              <li>• Customer channels, volumes and coverage hours</li>
+              <li>• Recruitment, training and process familiarisation</li>
+              <li>• Quality scorecards, escalation and reporting</li>
+              <li>• Commercial terms, data handling and launch readiness</li>
+            </ul>
+            <a href="#project-enquiry" className="mt-6 inline-flex items-center gap-2 rounded-full bg-slate-950 px-5 py-3 text-sm font-semibold text-white">Discuss a pilot <ArrowRight size={15} aria-hidden="true" /></a>
+          </article>
+        </div>
+      </section>
+
+      <section className="bg-slate-50 px-5 py-16 sm:px-8 sm:py-20">
+        <div className="mx-auto max-w-6xl">
+          <p className="text-sm font-bold uppercase tracking-[0.16em] text-sky-700">Industries and workflows</p>
+          <h2 className="mt-3 max-w-3xl text-3xl font-semibold tracking-tight sm:text-4xl">Support shaped around your customers and operations.</h2>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              ["E-commerce & DTC", "Order status, delivery updates, returns and post-purchase care."],
+              ["Logistics & delivery", "Shipment enquiries, delivery coordination and status updates."],
+              ["Travel & hospitality", "Booking enquiries, reservation support and itinerary questions."],
+              ["Home & field services", "Appointment coordination, service enquiries and scheduling."],
+              ["Education & training", "Learner enquiries, course information and enrolment follow-ups."],
+              ["Online services", "Customer queries, account guidance and routine back-office workflows."],
+            ].map(([name, detail]) => (
+              <article key={name} className="rounded-2xl border border-slate-200 bg-white p-5">
+                <h3 className="font-semibold text-slate-950">{name}</h3>
+                <p className="mt-2 text-sm leading-6 text-slate-600">{detail}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="px-5 py-16 sm:px-8 sm:py-20">
+        <div className="mx-auto grid max-w-6xl gap-8 rounded-3xl border border-slate-200 bg-white p-7 sm:p-10 lg:grid-cols-[1fr_auto] lg:items-center">
+          <div>
+            <p className="text-sm font-bold uppercase tracking-[0.16em] text-sky-700">Business consulting</p>
+            <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Practical CX, operations and AI consulting alongside outsourcing.</h2>
+            <p className="mt-4 max-w-3xl leading-7 text-slate-600">For organisations that need guidance before, alongside or independently of an outsourcing engagement, Abhishek offers focused consulting in customer experience improvement, contact-centre operations, workflow and process improvement, workforce management, MIS and performance reporting, and practical AI adoption. Recommendations begin with the business problem and remain people-centred.</p>
+          </div>
+          <a href="/business" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-slate-300 px-5 py-3 text-sm font-semibold text-slate-900 transition hover:border-sky-500 hover:text-sky-700">Explore consulting <ArrowRight size={15} aria-hidden="true" /></a>
+        </div>
+      </section>
+
       <SpsFaqAccordion />
 
       <section className="bg-slate-950 px-5 py-16 text-white sm:px-8 sm:py-20">
         <div className="mx-auto max-w-6xl">
           <SpsBpoEnquiryForm />
         </div>
+      </section>
+
+      <section id="founder-credentials" aria-label="Founder professional credentials" className="bg-slate-50">
+        <div className="mx-auto max-w-7xl px-5 pt-12 sm:px-8">
+          <p className="text-sm font-bold uppercase tracking-[0.16em] text-sky-700">Founder profile</p>
+          <h2 className="mt-3 max-w-3xl text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl">Professional credentials and industry recognition</h2>
+          <p className="mt-4 max-w-3xl leading-7 text-slate-600">Selected certifications and professional recognitions belonging to Abhishek Shukla, Founder, Director & CEO. These are personal credentials, not company certifications.</p>
+        </div>
+        <Credentials />
       </section>
 
       <section id="sps-company-profile" aria-labelledby="sps-company-heading" className="bg-slate-950 px-5 py-16 text-white sm:px-8 sm:py-20">
