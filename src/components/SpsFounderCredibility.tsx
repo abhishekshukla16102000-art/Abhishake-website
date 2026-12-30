@@ -1,7 +1,7 @@
-import { Award, ArrowUpRight, BookOpen, Instagram, Linkedin, Youtube } from "lucide-react";
+import { Award, ArrowUpRight, BookOpen, Instagram, Youtube } from "lucide-react";
 
 const profileLinks = [
-  { label: "LinkedIn", href: "https://linkedin.com/in/abhishek-shukla-cx", icon: Linkedin },
+  { label: "LinkedIn", href: "https://linkedin.com/in/abhishek-shukla-cx" },
   { label: "X", href: "https://x.com/Abhishek1610200" },
   { label: "Instagram", href: "https://www.instagram.com/cxai.leader?igsh=ZzUzMDNod3l3cTRq", icon: Instagram },
   { label: "Thinkers360", href: "https://www.thinkers360.com/tl/AbhishekShuklaCXandAILeader" },
