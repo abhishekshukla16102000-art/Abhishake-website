@@ -5,7 +5,8 @@ import { ArrowUpRight, Menu, X } from "lucide-react";
 
 const links = [
   { label: "Services", href: "#services" },
-  { label: "Founder", href: "#founder-credibility" },
+  { label: "Founder & consulting", href: "#founder-credibility" },
+  { label: "Credentials", href: "#credentials" },
   { label: "Industries", href: "#industries" },
   { label: "Buyer guide", href: "#buyer-journey" },
   { label: "Pilot", href: "#pilot" },
