@@ -9,9 +9,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Abhishek Shukla | Business, CX, AI & Career Consulting",
+  title: "SPS Nexus Tech Private Limited | Customer Support Outsourcing & Consulting",
   description:
-    "Explore business consulting, customer experience, AI adoption, operations, career support, hiring guidance and SPS Nexus Tech outsourcing with Abhishek Shukla.",
+    "SPS Nexus Tech Private Limited provides customer support outsourcing, contact centre operations, customer experience, AI adoption and operations consulting.",
   keywords: [
     "Abhishek Shukla",
     "customer experience consultant",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: "Abhishek Shukla | Business, CX, AI & Career Consulting",
     description:
       "Business and professional services spanning customer experience, AI adoption, operations, career support, hiring and SPS Nexus Tech outsourcing.",
-    siteName: "iAbhishekShukla.com",
+    siteName: "SPS Nexus Tech Private Limited",
   },
   twitter: {
     card: "summary_large_image",
