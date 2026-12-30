@@ -127,12 +127,12 @@ export default function CustomerSupportOutsourcingPage() {
       />
 
       <header className="border-b border-slate-200 bg-white">
-        <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-5 sm:px-8">
+        <div className="mx-auto flex max-w-6xl flex-col items-start gap-3 px-5 py-4 sm:flex-row sm:items-center sm:justify-between sm:gap-4 sm:px-8 sm:py-5">
           <Link href="/" className="inline-flex items-center" aria-label="SPS Nexus Tech home">
             <img
               src="/sps-nexus-tech-pvt-ltd-logo.svg"
               alt="SPS Nexus Tech Pvt Ltd"
-              className="block h-auto w-[190px] max-w-[calc(100vw-190px)] object-contain sm:w-[220px]"
+              className="block h-auto w-[min(68vw,240px)] max-w-full object-contain sm:w-[220px]"
             />
           </Link>
           <a
