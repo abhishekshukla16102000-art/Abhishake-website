@@ -104,27 +104,18 @@ const pilotChecks = [
   "Quality measures and reporting cadence",
 ];
 
+const pilotOutputs = [
+  { title: "Written service scope", text: "Channels, tasks, service boundaries and escalation exclusions." },
+  { title: "Proposed coverage model", text: "Seat range, operating hours, time zones and ramp-up assumptions." },
+  { title: "Quality & reporting plan", text: "Scorecard, review cadence, exception handling and ownership." },
+  { title: "Commercial & readiness summary", text: "Pricing assumptions, dependencies and launch-readiness checks." },
+];
+
 const deliverySteps = [
-  {
-    number: "01",
-    title: "Understand",
-    text: "We learn about your customers, workflows, channels, volumes and desired outcomes.",
-  },
-  {
-    number: "02",
-    title: "Assess",
-    text: "We check role requirements, coverage, training, systems, quality and delivery feasibility.",
-  },
-  {
-    number: "03",
-    title: "Agree",
-    text: "Scope, responsibilities, commercials, measures and milestones are documented together.",
-  },
-  {
-    number: "04",
-    title: "Mobilise",
-    text: "Recruitment and training are planned against the approved scope. Start dates follow readiness checks.",
-  },
+  { number: "01", title: "Discover", text: "Map customer intents, channels, workload, service hours and the outcomes that matter.", deliverable: "Output: a written discovery brief" },
+  { number: "02", title: "Design", text: "Agree service boundaries, proposed staffing, coverage, quality measures and escalation.", deliverable: "Output: a scoped operating model and proposal" },
+  { number: "03", title: "Prepare", text: "Plan recruitment, training, SOPs, systems access and the checks needed before go-live.", deliverable: "Output: a launch-readiness plan with owners" },
+  { number: "04", title: "Launch & review", text: "Start only after both sides sign off, then review early quality, volumes and exceptions.", deliverable: "Output: an agreed review and reporting rhythm" },
 ];
 
 const operatingPrinciples = [
@@ -200,36 +191,36 @@ export default function CustomerSupportOutsourcingPage() {
           <div className="relative z-10">
             <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.19em] text-[#087f91]">
               <span className="h-2 w-2 rounded-full bg-[#a8d544]" />
-              Customer support outsourcing · India
+              People-led CX delivery · India for US & UK businesses
             </p>
             <h1 className="mt-6 max-w-3xl text-[2.65rem] font-semibold leading-[1.08] tracking-[-0.055em] text-[#10243b] sm:text-5xl lg:text-[3.9rem]">
-              Make every customer conversation feel{" "}
-              <span className="text-[#087f91]">well cared for.</span>
+              Customer support that feels like{" "}
+              <span className="text-[#087f91]">part of your team.</span>
             </h1>
             <p className="mt-6 max-w-xl text-base leading-8 text-[#536477] sm:text-lg">
-              Human-led customer support and back-office operations for businesses that want dependable day-to-day execution, clear ownership and a service experience that reflects their brand.
+              India-based, human-led support for US and UK businesses. We shape customer conversations and back-office workflows around your service hours, customer journey and operating requirements—not a one-size-fits-all package.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-4">
               <a
                 href="#project-enquiry"
                 className="inline-flex min-h-13 items-center justify-center gap-3 rounded-full bg-[#09213e] px-7 py-4 text-sm font-bold text-white shadow-[0_12px_28px_rgba(9,33,62,0.16)] transition hover:-translate-y-0.5 hover:bg-[#12395f]"
               >
-                Discuss your support needs <ArrowRight size={17} aria-hidden="true" />
+                Plan a support pilot <ArrowRight size={17} aria-hidden="true" />
               </a>
               <a
                 href="#services"
                 className="inline-flex items-center gap-2 text-sm font-bold text-[#087f91] transition hover:text-[#075b67]"
               >
-                Explore our services <ArrowUpRight size={16} aria-hidden="true" />
+                Explore our capabilities <ArrowUpRight size={16} aria-hidden="true" />
               </a>
             </div>
             <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-[#d9e4df] pt-6 text-sm font-medium text-[#536477]">
-              <span className="inline-flex items-center gap-2"><Check size={16} className="text-[#7fa92a]" /> People-led support</span>
-              <span className="inline-flex items-center gap-2"><Check size={16} className="text-[#7fa92a]" /> Project-specific delivery</span>
-              <span className="inline-flex items-center gap-2"><Check size={16} className="text-[#7fa92a]" /> US & UK enquiries</span>
+              <span className="inline-flex items-center gap-2"><Check size={16} className="text-[#7fa92a]" /> Founder-led discovery</span>
+              <span className="inline-flex items-center gap-2"><Check size={16} className="text-[#7fa92a]" /> Written scope before mobilisation</span>
+              <span className="inline-flex items-center gap-2"><Check size={16} className="text-[#7fa92a]" /> Quality expectations agreed upfront</span>
             </div>
             <p className="mt-4 text-xs leading-5 text-[#718092]">
-              A 10–20 seat pilot can be explored subject to scope, recruitment and operational feasibility.
+              Begin with a scoped 10–20 seat pilot discussion. Team size, start date and coverage are confirmed only after feasibility and readiness checks.
             </p>
           </div>
 
@@ -265,15 +256,15 @@ export default function CustomerSupportOutsourcingPage() {
         <div className="mx-auto grid max-w-7xl gap-0 px-5 sm:px-8 md:grid-cols-3">
           <div className="flex items-center gap-4 border-b border-[#e7ede9] py-6 md:border-b-0 md:border-r md:py-7 md:pr-8">
             <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#edf7f5] text-[#087f91]"><Users size={20} /></span>
-            <div><p className="font-semibold text-[#14283f]">People-led service</p><p className="mt-1 text-sm text-[#718092]">Human conversations, handled with care.</p></div>
+            <div><p className="font-semibold text-[#14283f]">Founder-led discovery</p><p className="mt-1 text-sm text-[#718092]">Direct discussion about your customers, workflows and outcomes.</p></div>
           </div>
           <div className="flex items-center gap-4 border-b border-[#e7ede9] py-6 md:border-b-0 md:border-r md:px-8 md:py-7">
             <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#f2f7e8] text-[#668b1d]"><ClipboardCheck size={20} /></span>
-            <div><p className="font-semibold text-[#14283f]">Agreed operating model</p><p className="mt-1 text-sm text-[#718092]">Scope and expectations set before launch.</p></div>
+            <div><p className="font-semibold text-[#14283f]">Written scope before launch</p><p className="mt-1 text-sm text-[#718092]">Roles, hours, service boundaries and responsibilities set out clearly.</p></div>
           </div>
           <div className="flex items-center gap-4 py-6 md:pl-8 md:py-7">
             <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#eff2f8] text-[#385477]"><ShieldCheck size={20} /></span>
-            <div><p className="font-semibold text-[#14283f]">Clear accountability</p><p className="mt-1 text-sm text-[#718092]">Quality, escalation and reporting defined.</p></div>
+            <div><p className="font-semibold text-[#14283f]">Quality and visibility</p><p className="mt-1 text-sm text-[#718092]">Scorecards, escalation paths and reporting cadence agreed together.</p></div>
           </div>
         </div>
       </section>
@@ -348,26 +339,26 @@ export default function CustomerSupportOutsourcingPage() {
         </div>
       </section>
 
-      <section className="px-5 py-20 sm:px-8 sm:py-28">
+      <section id="pilot" className="scroll-mt-28 px-5 py-20 sm:px-8 sm:py-28">
         <div className="mx-auto grid max-w-7xl overflow-hidden rounded-[2rem] bg-[#e9f2eb] lg:grid-cols-[0.82fr_1.18fr]">
           <div className="relative overflow-hidden bg-[#a8d544] px-7 py-10 sm:px-10 sm:py-12">
             <div className="absolute -bottom-20 -right-12 h-64 w-64 rounded-full border-[42px] border-white/20" />
-            <p className="relative text-xs font-bold uppercase tracking-[0.18em] text-[#294312]">A practical place to begin</p>
+            <p className="relative text-xs font-bold uppercase tracking-[0.18em] text-[#294312]">A focused way to get started</p>
             <div className="relative mt-6 flex items-end gap-3">
               <span className="text-[5.8rem] font-semibold leading-[0.85] tracking-[-0.09em] text-[#10243b] sm:text-[7.5rem]">10–20</span>
               <span className="pb-2 text-lg font-semibold leading-tight text-[#294312]">seat<br />pilot</span>
             </div>
             <p className="relative mt-7 max-w-sm text-base leading-7 text-[#314a1d]">
-              Exploring a focused pilot? We can assess the right team size, scope and mobilisation plan around your actual workload.
+              A 10–20 seat pilot is a starting point for discussion—not a capacity promise. We assess the workload, team profile and coverage first, then confirm whether the model is workable.
             </p>
             <p className="relative mt-5 text-xs leading-5 text-[#405d25]">
-              A pilot is subject to recruitment, training, commercial agreement and operational readiness.
+              Any proposed start date remains subject to recruitment, training, commercial agreement and operational readiness.
             </p>
           </div>
           <div className="px-7 py-10 sm:px-10 sm:py-12 lg:px-12">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#087f91]">What we assess together</p>
             <h2 className="mt-4 max-w-xl text-2xl font-semibold leading-tight tracking-[-0.035em] text-[#10243b] sm:text-3xl">
-              A sound launch starts with the right questions.
+              Start with clarity. Commit only when the model makes sense.
             </h2>
             <p className="mt-4 max-w-xl text-sm leading-7 text-[#667789]">
               Before confirming capacity or timing, we review the operational details that make a project workable.
@@ -380,8 +371,19 @@ export default function CustomerSupportOutsourcingPage() {
                 </div>
               ))}
             </div>
-            <a href="#project-enquiry" className="mt-9 inline-flex items-center gap-2 text-sm font-bold text-[#087f91] transition hover:text-[#075b67]">
-              Talk through a pilot <ArrowUpRight size={16} />
+            <div className="mt-8 rounded-2xl border border-[#d7e3da] bg-white/80 p-5 sm:p-6">
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#087f91]">What you should have before you decide</p>
+              <div className="mt-4 grid gap-4 sm:grid-cols-2">
+                {pilotOutputs.map((item) => (
+                  <div key={item.title}>
+                    <h3 className="text-sm font-semibold text-[#14283f]">{item.title}</h3>
+                    <p className="mt-1.5 text-xs leading-6 text-[#667789]">{item.text}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <a href="#project-enquiry" className="mt-7 inline-flex items-center gap-2 text-sm font-bold text-[#087f91] transition hover:text-[#075b67]">
+              Discuss a pilot brief <ArrowUpRight size={16} />
             </a>
           </div>
         </div>
@@ -407,6 +409,7 @@ export default function CustomerSupportOutsourcingPage() {
                 <p className="text-sm font-bold tracking-[0.16em] text-[#087f91]">{step.number}</p>
                 <h3 className="mt-4 text-xl font-semibold tracking-[-0.025em] text-[#14283f]">{step.title}</h3>
                 <p className="mt-3 text-sm leading-7 text-[#667789]">{step.text}</p>
+                <p className="mt-4 text-xs font-semibold leading-5 text-[#087f91]">{step.deliverable}</p>
                 {index < deliverySteps.length - 1 ? <ArrowRight size={17} className="mt-6 hidden text-[#9bacb8] md:block" aria-hidden="true" /> : null}
               </article>
             ))}
@@ -419,7 +422,7 @@ export default function CustomerSupportOutsourcingPage() {
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.19em] text-[#087f91]">The way we operate</p>
             <h2 className="mt-4 max-w-md text-3xl font-semibold leading-[1.12] tracking-[-0.04em] text-[#10243b] sm:text-4xl">
-              Good service needs good operating habits.
+              The operating basics should never be a mystery.
             </h2>
             <p className="mt-5 max-w-md text-base leading-7 text-[#667789]">
               Customer experience is shaped by the work behind every interaction. We expect the operating basics to be visible, agreed and reviewed.
