@@ -9,11 +9,15 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Abhishek Shukla | Business, CX, AI & Career Consulting",
+  title: "SPS Nexus Tech | Customer Support Outsourcing for USA, Canada & UK",
   description:
-    "Explore business consulting, customer experience, AI adoption, operations, career support, hiring guidance and SPS Nexus Tech outsourcing with Abhishek Shukla.",
+    "India-based, human-led customer support outsourcing for businesses in the USA, Canada and UK, alongside founder-led customer experience, operations and AI readiness consulting.",
   keywords: [
     "Abhishek Shukla",
+    "customer support outsourcing USA",
+    "customer support outsourcing Canada",
+    "customer support outsourcing UK",
+    "contact centre outsourcing",
     "customer experience consultant",
     "CX transformation",
     "AI adoption consulting",
@@ -30,16 +34,16 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: "https://www.iabhishekshukla.com",
-    title: "Abhishek Shukla | Business, CX, AI & Career Consulting",
+    title: "SPS Nexus Tech | Customer Support Outsourcing for USA, Canada & UK",
     description:
-      "Business and professional services spanning customer experience, AI adoption, operations, career support, hiring and SPS Nexus Tech outsourcing.",
+      "Human-led customer support and back-office outsourcing from India for US, Canadian and UK businesses, with founder-led CX and operations consulting.",
     siteName: "iAbhishekShukla.com",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Abhishek Shukla | CX, AI Adoption & Operations Consultant",
+    title: "SPS Nexus Tech | Human-led Customer Support and CX Consulting",
     description:
-      "Business consulting, CX, AI adoption, operations, career support, hiring and SPS Nexus Tech outsourcing.",
+      "Human-led support operations for US, Canadian and UK businesses, plus practical consulting in customer experience, operations and AI readiness.",
     creator: "@Abhishek1610200",
   },
   robots: {
@@ -65,15 +69,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               "@type": "Person",
               "@id": "https://www.iabhishekshukla.com/#person",
               name: "Abhishek Shukla",
-              jobTitle: "Founder of SPS Nexus Tech; Customer Experience and AI Consultant",
+              jobTitle: "Founder, Director & CEO of SPS Nexus Tech; Customer Experience and Operations Consultant",
               url: "https://www.iabhishekshukla.com",
               image: "https://www.iabhishekshukla.com/about_profile.jpg",
               email: "abhishek@iabhishekshukla.com",
               worksFor: {
                 "@type": "Organization",
-                "@id": "https://www.iabhishekshukla.com/business#organization",
+                "@id": "https://www.iabhishekshukla.com/customer-support-outsourcing#company",
                 name: "SPS Nexus Tech",
-                url: "https://www.iabhishekshukla.com/business",
+                url: "https://www.iabhishekshukla.com/customer-support-outsourcing",
               },
               knowsAbout: [
                 "Customer experience management",
