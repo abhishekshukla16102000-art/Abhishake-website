@@ -10,7 +10,7 @@ export default function Page() {
           <h1 className="text-3xl md:text-4xl font-bold mb-8 text-[#0f172a]">Terms of Service</h1>
           <div className="max-w-none">
             
-      <p className="text-slate-500 mb-8">Last updated: September 2026</p>
+      <p className="text-slate-500 mb-8">Last updated: December 2026</p>
       <h2 className="text-xl font-bold mt-8 mb-4 text-slate-800">1. Agreement to Terms</h2>
       <p className="mb-4 text-slate-600 leading-relaxed">By accessing our website and using our consulting services, you agree to be bound by these Terms of Service. If you disagree with any part of the terms, you may not access the service.</p>
       <h2 className="text-xl font-bold mt-8 mb-4 text-slate-800">2. Consulting Services</h2>
