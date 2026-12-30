@@ -26,7 +26,7 @@ export default function SpsBpoEnquiryForm() {
       "",
       "Approximate team size: " + field("teamSize"),
       "Preferred start window: " + field("startWindow"),
-      "Primary coverage time zone: " + field("country"),
+      "Primary market / coverage time zone: " + field("country"),
       "",
       "Project details:",
       field("details"),
@@ -78,6 +78,11 @@ export default function SpsBpoEnquiryForm() {
             <option>United States, Central</option>
             <option>United States, Mountain</option>
             <option>United States, Pacific</option>
+            <option>Canada, Atlantic</option>
+            <option>Canada, Eastern</option>
+            <option>Canada, Central</option>
+            <option>Canada, Mountain</option>
+            <option>Canada, Pacific</option>
             <option>United Kingdom</option>
             <option>Multiple / flexible</option>
             <option>To be discussed</option>
