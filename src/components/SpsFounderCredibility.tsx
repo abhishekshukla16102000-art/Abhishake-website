@@ -308,30 +308,7 @@ export default function SpsFounderCredibility() {
             ))}
           </div>
 
-          <div className="mt-5 grid gap-5 lg:grid-cols-[1fr_1fr]">
-            <article className="rounded-2xl border border-[#dfe8e3] bg-white p-6 sm:p-7">
-              <div className="flex items-center gap-2 text-[#087f91]"><GraduationCap size={19} /><h3 className="text-lg font-semibold text-[#14283f]">Education and trainer registration</h3></div>
-              <ul className="mt-5 space-y-3 text-sm leading-6 text-[#526477]">
-                <li><strong className="text-[#34495b]">Diploma in Travel &amp; Tourism Management</strong><br />Skylark Institute of Travel</li>
-                <li><strong className="text-[#34495b]">Registered Trainer</strong><br />Skill India Digital Hub (SIDH), registration TR688902</li>
-              </ul>
-            </article>
-            <article className="rounded-2xl border border-[#dfe8e3] bg-white p-6 sm:p-7">
-              <div className="flex items-center gap-2 text-[#087f91]"><BriefcaseBusiness size={19} /><h3 className="text-lg font-semibold text-[#14283f]">Selected professional experience</h3></div>
-              <p className="mt-3 text-sm leading-6 text-[#667789]">Roles and dates below describe Abhishek’s career history, not the operating history of SPS Nexus Tech.</p>
-              <div className="mt-5 space-y-3">
-                {careerHistory.map((item) => (
-                  <div key={item.period} className="border-l-2 border-[#a8d544] pl-4">
-                    <p className="text-[11px] font-bold uppercase tracking-[0.08em] text-[#087f91]">{item.period}</p>
-                    <p className="mt-1 text-sm font-semibold text-[#34495b]">{item.role}</p>
-                    <p className="text-xs leading-5 text-[#718092]">{item.organisation}</p>
-                  </div>
-                ))}
-              </div>
-            </article>
-          </div>
-
-          <div className="mt-5 rounded-2xl border border-[#dfe8e3] bg-white p-6 sm:p-7">
+          <div className="mt-8 rounded-2xl border border-[#dfe8e3] bg-white p-6 sm:p-7">
             <div className="flex items-center gap-2 text-[#087f91]"><Sparkles size={19} /><h3 className="text-lg font-semibold text-[#14283f]">Selected individual work outcomes</h3></div>
             <p className="mt-2 text-xs leading-5 text-[#718092]">Examples taken from Abhishek’s own CV and employment history. They are not SPS Nexus Tech client case studies or company performance guarantees.</p>
             <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
