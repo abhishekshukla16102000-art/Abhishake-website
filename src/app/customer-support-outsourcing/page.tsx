@@ -22,24 +22,24 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Customer Support Outsourcing for US & UK Businesses | SPS Nexus Tech",
+  title: "Customer Support Outsourcing for USA, Canada & UK | SPS Nexus Tech",
   description:
-    "Human-led customer support and back-office outsourcing from India. SPS Nexus Tech works with US and UK businesses on clearly scoped voice, email, e-commerce and operations projects.",
+    "India-based, human-led customer support outsourcing for businesses in the USA, Canada and UK. Explore inbound calls, email support, e-commerce customer care and project-defined back-office operations.",
   alternates: { canonical: "/customer-support-outsourcing" },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: "https://www.iabhishekshukla.com/customer-support-outsourcing",
-    title: "Human-led Customer Support Outsourcing | SPS Nexus Tech",
+    title: "Customer Support Outsourcing for USA, Canada & UK | SPS Nexus Tech",
     description:
-      "People-led customer support, contact centre and back-office services, planned around your business and customer journey.",
+      "Human-led customer support, contact centre and back-office services from India for businesses in the United States, Canada and United Kingdom.",
     siteName: "SPS Nexus Tech",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Customer Support Outsourcing | SPS Nexus Tech",
+    title: "Customer Support Outsourcing for USA, Canada & UK | SPS Nexus Tech",
     description:
-      "Human-led customer support and back-office services for clearly scoped business requirements.",
+      "People-led support operations for US, Canadian and UK businesses, with service scope, time-zone coverage and launch readiness agreed before delivery.",
   },
 };
 
@@ -174,9 +174,9 @@ const faqs = [
       "Team mobilisation is project-specific. We do not represent that a large ready-to-deploy team is already in place. After scope, commercial terms and requirements are agreed, recruitment and training can be planned. Team size and start dates are confirmed only after feasibility and readiness checks.",
   },
   {
-    question: "Can you work with businesses in the US and UK?",
+    question: "Can you work with businesses in the USA, Canada and UK?",
     answer:
-      "We welcome project enquiries from businesses in the US and UK. Required time-zone coverage, language needs, systems access, data-protection obligations and commercial feasibility are reviewed before confirming delivery.",
+      "We welcome project enquiries from businesses in the United States, Canada and United Kingdom. Required time-zone overlap, language needs, systems access, privacy obligations and commercial feasibility are reviewed before any delivery model is confirmed.",
   },
   {
     question: "Can we start with a 10 to 20 seat pilot?",
@@ -220,14 +220,14 @@ export default function CustomerSupportOutsourcingPage() {
           <div className="relative z-10">
             <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.19em] text-[#087f91]">
               <span className="h-2 w-2 rounded-full bg-[#a8d544]" />
-              People-led CX delivery · India for US & UK businesses
+              People-led CX delivery · India for US, Canada & UK businesses
             </p>
             <h1 className="mt-6 max-w-3xl text-[2.65rem] font-semibold leading-[1.08] tracking-[-0.055em] text-[#10243b] sm:text-5xl lg:text-[3.9rem]">
               Customer support that feels like{" "}
               <span className="text-[#087f91]">part of your team.</span>
             </h1>
             <p className="mt-6 max-w-xl text-base leading-8 text-[#536477] sm:text-lg">
-              India-based, human-led support for US and UK businesses. We shape customer conversations and back-office workflows around your service hours, customer journey and operating requirements, rather than a one-size-fits-all package.
+              India-based, human-led support for businesses in the United States, Canada and United Kingdom. We shape customer conversations and back-office workflows around your service hours, customer journey and operating requirements, rather than a one-size-fits-all package.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-4">
               <a
@@ -267,7 +267,7 @@ export default function CustomerSupportOutsourcingPage() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#081d35]/75 via-transparent to-transparent" />
               <div className="absolute left-5 top-5 rounded-full border border-white/50 bg-white/90 px-4 py-2 text-[11px] font-bold uppercase tracking-[0.15em] text-[#17324a] shadow-lg backdrop-blur">
-                India-based · US & UK projects
+                India-based · US, Canada & UK projects
               </div>
               <div className="absolute bottom-6 left-6 right-6 text-white sm:bottom-8 sm:left-8 sm:right-8">
                 <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#c9ee8c]">The human difference</p>
@@ -564,6 +564,161 @@ export default function CustomerSupportOutsourcingPage() {
             </article>
           </div>
           <p className="mt-5 text-xs leading-5 text-[#819092]">The experience stated above refers to the founder’s professional background, not the operating history of SPS Nexus Tech Private Limited.</p>
+        </div>
+      </section>
+
+
+      <section id="consulting-profile" className="scroll-mt-28 border-y border-[#dce7e1] bg-white px-5 py-20 sm:px-8 sm:py-24">
+        <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[1.12fr_0.88fr] lg:items-start lg:gap-16">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-[0.19em] text-[#087f91]">Founder-led consulting and advisory</p>
+            <h2 className="mt-4 max-w-3xl text-3xl font-semibold leading-[1.1] tracking-[-0.045em] text-[#10243b] sm:text-4xl lg:text-[3.2rem]">
+              Practical advice for better customer experience and stronger operations.
+            </h2>
+            <p className="mt-6 max-w-3xl text-base leading-8 text-[#5b6d7e] sm:text-lg">
+              Alongside building SPS Nexus Tech, I provide founder-led consulting for teams looking to improve customer experience, contact centre performance, service processes and practical AI readiness. The consulting work is a separate advisory engagement, shaped around your business problem and evidence.
+            </p>
+            <div className="mt-9 grid gap-4 sm:grid-cols-2">
+              <article className="rounded-2xl border border-[#dfe8e3] bg-[#fbfcfa] p-5 sm:p-6">
+                <p className="text-xs font-bold uppercase tracking-[0.15em] text-[#087f91]">01 / Customer experience</p>
+                <h3 className="mt-3 text-lg font-semibold text-[#14283f]">Customer journeys and service quality</h3>
+                <p className="mt-2 text-sm leading-7 text-[#667789]">Review customer friction, repeat contacts, feedback, service recovery, quality practices and the moments that shape loyalty.</p>
+                <a href="/customer-experience-consulting" className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-[#087f91] hover:text-[#075b67]">Explore CX consulting <ArrowUpRight size={15} /></a>
+              </article>
+              <article className="rounded-2xl border border-[#dfe8e3] bg-[#fbfcfa] p-5 sm:p-6">
+                <p className="text-xs font-bold uppercase tracking-[0.15em] text-[#087f91]">02 / Contact centre operations</p>
+                <h3 className="mt-3 text-lg font-semibold text-[#14283f]">Performance, quality and process</h3>
+                <p className="mt-2 text-sm leading-7 text-[#667789]">Examine SLA and KPI governance, QA, FCR, AHT, escalations, SOPs, knowledge management and team effectiveness.</p>
+                <a href="/contact-centre-bpo-consulting" className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-[#087f91] hover:text-[#075b67]">Explore operations consulting <ArrowUpRight size={15} /></a>
+              </article>
+              <article className="rounded-2xl border border-[#dfe8e3] bg-[#fbfcfa] p-5 sm:p-6">
+                <p className="text-xs font-bold uppercase tracking-[0.15em] text-[#087f91]">03 / Process improvement</p>
+                <h3 className="mt-3 text-lg font-semibold text-[#14283f]">Workflows, SOPs and operating rhythm</h3>
+                <p className="mt-2 text-sm leading-7 text-[#667789]">Clarify ownership, simplify handoffs, strengthen knowledge resources and establish practical review routines.</p>
+                <a href="/contact-centre-bpo-consulting" className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-[#087f91] hover:text-[#075b67]">Review service operations <ArrowUpRight size={15} /></a>
+              </article>
+              <article className="rounded-2xl border border-[#dfe8e3] bg-[#fbfcfa] p-5 sm:p-6">
+                <p className="text-xs font-bold uppercase tracking-[0.15em] text-[#087f91]">04 / AI and analytics readiness</p>
+                <h3 className="mt-3 text-lg font-semibold text-[#14283f]">Technology with purpose and oversight</h3>
+                <p className="mt-2 text-sm leading-7 text-[#667789]">Prioritise use cases, assess workflow and data readiness, define human oversight and select meaningful measures.</p>
+                <a href="/ai-readiness-consulting" className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-[#087f91] hover:text-[#075b67]">Explore AI readiness <ArrowUpRight size={15} /></a>
+              </article>
+            </div>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <a href="mailto:abhishek@iabhishekshukla.com?subject=Consulting%20enquiry%20for%20Abhishek%20Shukla" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#09213e] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#12395f]">Discuss a consulting engagement <ArrowUpRight size={16} /></a>
+              <a href="/Abhishek_Shukla_Service_Catalog_Updated.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#d0ddd6] px-6 py-3 text-sm font-bold text-[#17324a] transition hover:bg-[#f2f7f4]">View consulting service catalogue</a>
+            </div>
+          </div>
+
+          <aside className="overflow-hidden rounded-[1.8rem] border border-[#dce7e1] bg-[#f1f6f3] shadow-[0_20px_55px_rgba(20,40,63,0.08)]">
+            <div className="grid grid-cols-[0.72fr_1.28fr] items-center gap-4 p-5 sm:p-7">
+              <div className="overflow-hidden rounded-2xl bg-white">
+                <img src="/about_profile.jpg" alt="Abhishek Shukla, Founder, Director and CEO of SPS Nexus Tech" width={480} height={560} loading="lazy" className="h-36 w-full object-cover object-top sm:h-48" />
+              </div>
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.15em] text-[#087f91]">Your consulting contact</p>
+                <h3 className="mt-2 text-xl font-semibold tracking-[-0.03em] text-[#10243b] sm:text-2xl">Abhishek Shukla</h3>
+                <p className="mt-1 text-sm font-semibold text-[#526477]">Founder, Director &amp; CEO</p>
+                <p className="mt-3 text-sm leading-6 text-[#667789]">7+ years of personal experience across customer experience and service operations.</p>
+              </div>
+            </div>
+            <div className="border-t border-[#dce7e1] bg-white p-5 sm:p-7">
+              <p className="text-sm leading-7 text-[#5b6d7e]">My approach is practical: understand the problem, review the available evidence, identify workable improvements and agree how progress should be measured. Recommendations are tailored to the engagement and are not a guarantee of business results.</p>
+              <div className="mt-5 flex flex-wrap gap-x-5 gap-y-3 text-sm font-bold">
+                <a href="https://www.linkedin.com/in/abhishek-shukla-cx" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-[#087f91] hover:text-[#075b67]"><span aria-hidden="true" className="inline-flex h-5 w-5 items-center justify-center rounded-[3px] bg-[#0A66C2] text-[11px] font-extrabold leading-none text-white">in</span> LinkedIn profile</a>
+                <a href="https://www.thinkers360.com/tl/AbhishekShuklaCXandAILeader" target="_blank" rel="noopener noreferrer" className="text-[#087f91] hover:text-[#075b67]">Thinkers360 profile <ArrowUpRight size={14} className="inline" /></a>
+                <a href="/Abhishek_Shukla_Resume.pdf" target="_blank" rel="noopener noreferrer" className="text-[#087f91] hover:text-[#075b67]">View CV <ArrowUpRight size={14} className="inline" /></a>
+              </div>
+              <p className="mt-5 border-t border-[#e7ede9] pt-4 text-xs leading-5 text-[#819092]">Abhishek’s professional experience and credentials are personal to the founder. They are not presented as the operating track record or certifications of SPS Nexus Tech Private Limited.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="credentials" className="scroll-mt-28 bg-[#f1f6f3] px-5 py-20 sm:px-8 sm:py-24">
+        <div className="mx-auto max-w-7xl">
+          <div className="grid gap-8 lg:grid-cols-[0.75fr_1.25fr] lg:items-end">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.19em] text-[#087f91]">Credentials and recognition</p>
+              <h2 className="mt-4 max-w-xl text-3xl font-semibold leading-[1.1] tracking-[-0.045em] text-[#10243b] sm:text-4xl">The learning and recognition behind the work.</h2>
+            </div>
+            <p className="max-w-3xl text-base leading-8 text-[#667789] lg:justify-self-end">A selection of Abhishek’s professional learning certificates and Thinkers360 recognition badges. Select a certificate image to view it at full size. The credentials belong to the founder personally, not to the company.</p>
+          </div>
+
+          <div className="mt-10">
+            <div className="flex flex-col gap-3 border-b border-[#d5e1da] pb-5 sm:flex-row sm:items-end sm:justify-between">
+              <div><p className="text-xs font-bold uppercase tracking-[0.16em] text-[#087f91]">Thought leadership</p><h3 className="mt-2 text-xl font-semibold text-[#10243b]">Thinkers360 recognition</h3></div>
+              <a href="https://www.thinkers360.com/tl/AbhishekShuklaCXandAILeader" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-bold text-[#087f91] hover:text-[#075b67]">View Thinkers360 profile <ArrowUpRight size={15} /></a>
+            </div>
+            <div className="mt-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+              <article className="flex items-center gap-4 rounded-2xl border border-[#dfe8e3] bg-white p-4">
+                <img src="/certificates/thinkers360-leadership.png" alt="Thinkers360 Certified Expert in Leadership badge" width={96} height={144} loading="lazy" className="h-28 w-20 shrink-0 object-contain" />
+                <div><h4 className="text-sm font-semibold text-[#14283f]">Certified Expert in Leadership</h4><p className="mt-1 text-xs leading-5 text-[#667789]">Thinkers360 recognition badge</p></div>
+              </article>
+              <article className="flex items-center gap-4 rounded-2xl border border-[#dfe8e3] bg-white p-4">
+                <img src="/certificates/thinkers360-ai-ethics.png" alt="Thinkers360 Top 50 Thought Leader in AI Ethics badge" width={96} height={144} loading="lazy" className="h-28 w-20 shrink-0 object-contain" />
+                <div><h4 className="text-sm font-semibold text-[#14283f]">Top 50 Thought Leader: AI Ethics</h4><p className="mt-1 text-xs leading-5 text-[#667789]">Thinkers360 badge</p></div>
+              </article>
+              <article className="flex items-center gap-4 rounded-2xl border border-[#dfe8e3] bg-white p-4">
+                <img src="/certificates/thinkers360-agile.png" alt="Thinkers360 Top 100 Thought Leader in Agile badge" width={96} height={144} loading="lazy" className="h-28 w-20 shrink-0 object-contain" />
+                <div><h4 className="text-sm font-semibold text-[#14283f]">Top 100 Thought Leader: Agile</h4><p className="mt-1 text-xs leading-5 text-[#667789]">Thinkers360 badge</p></div>
+              </article>
+              <article className="flex items-center gap-4 rounded-2xl border border-[#dfe8e3] bg-white p-4">
+                <img src="/certificates/thinkers360-lean-startup.png" alt="Thinkers360 Top 50 Thought Leader in Lean Startup badge" width={96} height={144} loading="lazy" className="h-28 w-20 shrink-0 object-contain" />
+                <div><h4 className="text-sm font-semibold text-[#14283f]">Top 50 Thought Leader: Lean Startup</h4><p className="mt-1 text-xs leading-5 text-[#667789]">Thinkers360 badge</p></div>
+              </article>
+            </div>
+          </div>
+
+          <div className="mt-12">
+            <div className="border-b border-[#d5e1da] pb-5"><p className="text-xs font-bold uppercase tracking-[0.16em] text-[#087f91]">Certificates and courses</p><h3 className="mt-2 text-xl font-semibold text-[#10243b]">Professional development</h3></div>
+            <div className="mt-6 grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+              <a href="/certificates/lean-six-sigma.jpg" target="_blank" rel="noopener noreferrer" className="group overflow-hidden rounded-2xl border border-[#dfe8e3] bg-white transition hover:-translate-y-1 hover:shadow-lg">
+                <div className="flex h-44 items-center justify-center bg-white p-3"><img src="/certificates/lean-six-sigma.jpg" alt="Lean Six Sigma White Belt certificate from CSSC" loading="lazy" className="max-h-full max-w-full object-contain" /></div>
+                <div className="border-t border-[#edf1ee] p-5"><h4 className="font-semibold text-[#14283f]">Lean Six Sigma White Belt</h4><p className="mt-1 text-sm text-[#667789]">Council for Six Sigma Certification · 7 March 2026</p><p className="mt-2 text-xs text-[#819092]">Certificate number: 4BTh0kv2Hq</p></div>
+              </a>
+              <a href="/certificates/linkedin-cx.png" target="_blank" rel="noopener noreferrer" className="group overflow-hidden rounded-2xl border border-[#dfe8e3] bg-white transition hover:-translate-y-1 hover:shadow-lg">
+                <div className="flex h-44 items-center justify-center bg-white p-3"><img src="/certificates/linkedin-cx.png" alt="LinkedIn Learning Customer Experience Leadership certificate" loading="lazy" className="max-h-full max-w-full object-contain" /></div>
+                <div className="border-t border-[#edf1ee] p-5"><h4 className="font-semibold text-[#14283f]">Customer Experience Leadership</h4><p className="mt-1 text-sm text-[#667789]">LinkedIn Learning · 27 May 2026</p></div>
+              </a>
+              <a href="/certificates/hp-life.jpg" target="_blank" rel="noopener noreferrer" className="group overflow-hidden rounded-2xl border border-[#dfe8e3] bg-white transition hover:-translate-y-1 hover:shadow-lg">
+                <div className="flex h-44 items-center justify-center bg-white p-3"><img src="/certificates/hp-life.jpg" alt="HP LIFE Effective Leadership certificate" loading="lazy" className="max-h-full max-w-full object-contain" /></div>
+                <div className="border-t border-[#edf1ee] p-5"><h4 className="font-semibold text-[#14283f]">Effective Leadership</h4><p className="mt-1 text-sm text-[#667789]">HP LIFE, HP Foundation · 19 April 2026</p></div>
+              </a>
+              <a href="/certificates/linkedin-learning.jpg" target="_blank" rel="noopener noreferrer" className="group overflow-hidden rounded-2xl border border-[#dfe8e3] bg-white transition hover:-translate-y-1 hover:shadow-lg">
+                <div className="flex h-44 items-center justify-center bg-white p-3"><img src="/certificates/linkedin-learning.jpg" alt="LinkedIn Learning AI-Driven Project Manager certificate" loading="lazy" className="max-h-full max-w-full object-contain" /></div>
+                <div className="border-t border-[#edf1ee] p-5"><h4 className="font-semibold text-[#14283f]">The AI-Driven Project Manager: 10X Your Productivity with Generative AI</h4><p className="mt-1 text-sm text-[#667789]">LinkedIn Learning · 3 June 2026</p></div>
+              </a>
+              <a href="/certificates/ibm-skillsbuild.jpg" target="_blank" rel="noopener noreferrer" className="group overflow-hidden rounded-2xl border border-[#dfe8e3] bg-white transition hover:-translate-y-1 hover:shadow-lg">
+                <div className="flex h-44 items-center justify-center bg-white p-3"><img src="/certificates/ibm-skillsbuild.jpg" alt="IBM SkillsBuild Knowledge Management Systems and Customer Analytics certificate" loading="lazy" className="max-h-full max-w-full object-contain" /></div>
+                <div className="border-t border-[#edf1ee] p-5"><h4 className="font-semibold text-[#14283f]">Knowledge Management Systems and Customer Analytics</h4><p className="mt-1 text-sm text-[#667789]">IBM SkillsBuild · 20 April 2026 · 2.5 learning hours</p></div>
+              </a>
+              <a href="/certificates/tcs-ion.jpg" target="_blank" rel="noopener noreferrer" className="group overflow-hidden rounded-2xl border border-[#dfe8e3] bg-white transition hover:-translate-y-1 hover:shadow-lg">
+                <div className="flex h-44 items-center justify-center bg-white p-3"><img src="/certificates/tcs-ion.jpg" alt="TCS iON and IndiaAI YUVA AI For ALL certificate" loading="lazy" className="max-h-full max-w-full object-contain" /></div>
+                <div className="border-t border-[#edf1ee] p-5"><h4 className="font-semibold text-[#14283f]">YUVA AI For ALL</h4><p className="mt-1 text-sm text-[#667789]">TCS iON and IndiaAI · 17 July 2026</p></div>
+              </a>
+            </div>
+          </div>
+
+          <div className="mt-12 grid gap-6 rounded-[1.7rem] border border-[#d8e4dc] bg-white p-6 sm:grid-cols-2 sm:p-8">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#087f91]">Additional learning and credentials</p>
+              <ul className="mt-4 space-y-3 text-sm leading-6 text-[#526477]">
+                <li><strong className="text-[#14283f]">PMI:</strong> Fundamentals of Agile Project Management and Fundamentals of Predictive Project Management.</li>
+                <li><strong className="text-[#14283f]">Microsoft and LinkedIn:</strong> Career Essentials in Generative AI, Microsoft 365 Copilot for Work, Ethics in the Age of Generative AI, and AI Literacy for Everyone.</li>
+                <li><strong className="text-[#14283f]">Skill India Digital Hub:</strong> Registered Trainer, registration TR688902.</li>
+                <li><strong className="text-[#14283f]">Skylark Institute of Travel:</strong> Diploma in Travel &amp; Tourism Management.</li>
+              </ul>
+            </div>
+            <div className="flex flex-col justify-center border-t border-[#e7ede9] pt-5 sm:border-l sm:border-t-0 sm:pl-7 sm:pt-0">
+              <h3 className="text-xl font-semibold text-[#10243b]">Review the full professional profile</h3>
+              <p className="mt-3 text-sm leading-7 text-[#667789]">Explore the CV for the broader experience and project background, or view the service catalogue for a concise overview of consulting areas.</p>
+              <div className="mt-5 flex flex-wrap gap-3">
+                <a href="/Abhishek_Shukla_Resume.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-[#09213e] px-5 py-3 text-sm font-bold text-white hover:bg-[#12395f]">Open CV <ArrowUpRight size={15} /></a>
+                <a href="/Abhishek_Shukla_Service_Catalog_Updated.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-[#d0ddd6] px-5 py-3 text-sm font-bold text-[#17324a] hover:bg-[#f2f7f4]">Service catalogue <ArrowUpRight size={15} /></a>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
