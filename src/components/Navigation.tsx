@@ -54,7 +54,7 @@ export default function Navigation() {
   return (
     <nav className="fixed inset-x-0 top-0 z-50 border-b border-slate-200 bg-white/95 py-1.5 shadow-sm backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 sm:gap-4 sm:px-6">
-        {/* Full approved company logo, using the same lockup as the outsourcing page. */}}
+        {/* Full approved company logo, using the same lockup as the outsourcing page. */}
         <a
           href="#home"
           onClick={(e) => handleLinkClick(e, "#home")}
