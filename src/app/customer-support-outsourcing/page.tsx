@@ -299,8 +299,6 @@ export default function CustomerSupportOutsourcingPage() {
         </div>
       </section>
 
-      <SpsFounderCredibility />
-
       <section id="services" className="scroll-mt-28 px-5 py-20 sm:px-8 sm:py-28">
         <div className="mx-auto max-w-7xl">
           <div className="grid gap-7 lg:grid-cols-[0.85fr_1.15fr] lg:items-end">
@@ -570,6 +568,8 @@ export default function CustomerSupportOutsourcingPage() {
         </div>
       </section>
 
+      <SpsFounderCredibility />
+
       <section id="company" className="scroll-mt-28 px-5 py-16 sm:px-8 sm:py-20">
         <div className="mx-auto max-w-7xl">
           <div className="flex flex-col gap-5 border-b border-[#dfe8e3] pb-8 sm:flex-row sm:items-end sm:justify-between">
@@ -632,6 +632,8 @@ export default function CustomerSupportOutsourcingPage() {
               <a href="#buyer-journey" className="hover:text-white">Buyer guide</a>
               <a href="#delivery" className="hover:text-white">How we work</a>
               <a href="#leadership" className="hover:text-white">Leadership</a>
+              <a href="#founder-credibility" className="hover:text-white">Founder consulting</a>
+              <a href="#credentials" className="hover:text-white">Credentials</a>
               <a href="#company" className="hover:text-white">Company</a>
             </div>
           </div>
