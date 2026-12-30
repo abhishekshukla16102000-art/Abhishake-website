@@ -31,14 +31,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: "https://www.iabhishekshukla.com/customer-support-outsourcing",
-    title: "Human-led Customer Support Outsourcing | SPS Nexus Tech",
+    title: "Human-led Customer Support Outsourcing for US, UK & Canada | SPS Nexus Tech",
     description:
       "People-led customer support, contact centre and back-office services, planned around your business and customer journey.",
     siteName: "SPS Nexus Tech",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Customer Support Outsourcing | SPS Nexus Tech",
+    title: "Customer Support Outsourcing for US, UK & Canada | SPS Nexus Tech",
     description:
       "Human-led customer support and back-office services for clearly scoped business requirements.",
   },
