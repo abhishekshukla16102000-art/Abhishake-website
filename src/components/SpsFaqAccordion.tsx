@@ -16,8 +16,8 @@ const faqs = [
   },
   {
     number: "03",
-    question: "Can you work with businesses in the US and UK?",
-    answer: "We welcome project enquiries from businesses in the US and UK. Required time-zone coverage, language needs, systems access, data-protection obligations and commercial feasibility are reviewed before confirming delivery.",
+    question: "Can you work with businesses in the US, UK and Canada?",
+    answer: "We welcome project enquiries from businesses in the United States, United Kingdom and Canada. Required time-zone coverage, language needs, systems access, applicable data-protection obligations and commercial feasibility are reviewed before confirming delivery.",
   },
   {
     number: "04",
@@ -33,6 +33,16 @@ const faqs = [
     number: "06",
     question: "What should I include in my first enquiry?",
     answer: "A short summary of your company, the service you want to outsource, expected calls or cases, required working hours and your preferred start window is enough. Do not send customer personal data, passwords or live system credentials in an initial enquiry.",
+  },
+  {
+    number: "07",
+    question: "How do you approach client data and system access?",
+    answer: "Before any live customer data or production-system access is provided, the project must have written agreement on confidentiality, access permissions, approved systems, data boundaries, incident contacts and exit or deletion responsibilities. Specific privacy and cross-border requirements are reviewed for each engagement.",
+  },
+  {
+    number: "08",
+    question: "Do you hold ISO 27001 or SOC 2 certification?",
+    answer: "SPS Nexus Tech does not currently claim ISO 27001 or SOC 2 certification. If a specific certification or control is mandatory for your procurement process, please raise it during discovery so we can assess fit transparently before making any commitment.",
   },
 ];
 
