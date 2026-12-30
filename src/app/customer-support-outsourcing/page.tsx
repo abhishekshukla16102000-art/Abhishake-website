@@ -623,9 +623,8 @@ export default function CustomerSupportOutsourcingPage() {
       <footer className="bg-[#041225] px-5 py-8 text-slate-400 sm:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="grid gap-8 border-b border-white/10 pb-8 md:grid-cols-[1fr_auto] md:items-center">
-            <div className="flex items-center gap-3">
-              <img src="/sps-nexus-symbol.svg" alt="SPS Nexus Tech logo" width={58} height={51} className="h-[48px] w-[56px] shrink-0 object-contain" />
-              <p className="text-[11px] font-extrabold tracking-[0.09em] text-white sm:text-xs">SPS NEXUS TECH PVT LTD</p>
+            <div className="flex items-center">
+              <img src="/sps-nexus-tech-private-limited-logo.webp" alt="SPS Nexus Tech Private Limited" width={270} height={72} className="h-[52px] w-auto max-w-[220px] object-contain" />
             </div>
             <div className="flex flex-wrap gap-x-6 gap-y-3 text-sm">
               <a href="#services" className="hover:text-white">Services</a>
