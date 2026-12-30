@@ -15,8 +15,20 @@ export default function SpsBpoEnquiryForm() {
 
     const form = event.currentTarget;
     const data = new FormData(form);
-    const payload = Object.fromEntries(data.entries());
-    payload.consent = data.get("consent") === "on";
+    const payload = {
+      name: String(data.get("name") ?? ""),
+      email: String(data.get("email") ?? ""),
+      company: String(data.get("company") ?? ""),
+      website: String(data.get("website") ?? ""),
+      market: String(data.get("market") ?? ""),
+      timeZone: String(data.get("timeZone") ?? ""),
+      teamSize: String(data.get("teamSize") ?? ""),
+      startWindow: String(data.get("startWindow") ?? ""),
+      service: String(data.get("service") ?? ""),
+      details: String(data.get("details") ?? ""),
+      companyFax: String(data.get("companyFax") ?? ""),
+      consent: data.get("consent") === "on",
+    };
 
     try {
       const response = await fetch("/api/customer-enquiry", {
