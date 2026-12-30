@@ -23,9 +23,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Customer Support Outsourcing for US & UK Businesses | SPS Nexus Tech",
+  title: "Customer Support Outsourcing for US, UK & Canada | SPS Nexus Tech",
   description:
-    "Human-led customer support and back-office outsourcing from India. SPS Nexus Tech works with US and UK businesses on clearly scoped voice, email, e-commerce and operations projects.",
+    "Human-led customer support and back-office outsourcing from India for businesses in the United States, United Kingdom and Canada. Project scope, coverage and readiness are agreed before launch.",
   alternates: { canonical: "/customer-support-outsourcing" },
   openGraph: {
     type: "website",
@@ -175,9 +175,9 @@ const faqs = [
       "Team mobilisation is project-specific. We do not represent that a large ready-to-deploy team is already in place. After scope, commercial terms and requirements are agreed, recruitment and training can be planned. Team size and start dates are confirmed only after feasibility and readiness checks.",
   },
   {
-    question: "Can you work with businesses in the US and UK?",
+    question: "Can you work with businesses in the US, UK and Canada?",
     answer:
-      "We welcome project enquiries from businesses in the US and UK. Required time-zone coverage, language needs, systems access, data-protection obligations and commercial feasibility are reviewed before confirming delivery.",
+      "We welcome project enquiries from businesses in the United States, United Kingdom and Canada. Required time-zone coverage, language needs, systems access, applicable data-protection obligations and commercial feasibility are reviewed before confirming delivery.",
   },
   {
     question: "Can we start with a 10 to 20 seat pilot?",
@@ -221,14 +221,14 @@ export default function CustomerSupportOutsourcingPage() {
           <div className="relative z-10">
             <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.19em] text-[#087f91]">
               <span className="h-2 w-2 rounded-full bg-[#a8d544]" />
-              People-led CX delivery · India for US & UK businesses
+              People-led CX delivery · India for US, UK & Canada
             </p>
             <h1 className="mt-6 max-w-3xl text-[2.65rem] font-semibold leading-[1.08] tracking-[-0.055em] text-[#10243b] sm:text-5xl lg:text-[3.9rem]">
               Customer support that feels like{" "}
               <span className="text-[#087f91]">part of your team.</span>
             </h1>
             <p className="mt-6 max-w-xl text-base leading-8 text-[#536477] sm:text-lg">
-              India-based, human-led support for US and UK businesses. We shape customer conversations and back-office workflows around your service hours, customer journey and operating requirements, rather than a one-size-fits-all package.
+              India-based, human-led support for businesses in the United States, United Kingdom and Canada. We shape customer conversations and back-office workflows around your service hours, customer journey and operating requirements, rather than a one-size-fits-all package.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-4">
               <a
@@ -268,7 +268,7 @@ export default function CustomerSupportOutsourcingPage() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#081d35]/75 via-transparent to-transparent" />
               <div className="absolute left-5 top-5 rounded-full border border-white/50 bg-white/90 px-4 py-2 text-[11px] font-bold uppercase tracking-[0.15em] text-[#17324a] shadow-lg backdrop-blur">
-                India-based · US & UK projects
+                India-based · US, UK & Canada projects
               </div>
               <div className="absolute bottom-6 left-6 right-6 text-white sm:bottom-8 sm:left-8 sm:right-8">
                 <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#c9ee8c]">The human difference</p>
@@ -502,6 +502,33 @@ export default function CustomerSupportOutsourcingPage() {
               </article>
             ))}
           </div>
+        </div>
+      </section>
+
+
+      <section id="data-handling" className="scroll-mt-28 border-y border-[#e2eae5] bg-[#f7f9f7] px-5 py-16 sm:px-8 sm:py-20">
+        <div className="mx-auto max-w-7xl">
+          <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#087f91]">Client data and system access</p>
+              <h2 className="mt-3 text-3xl font-semibold tracking-[-0.04em] text-[#10243b] sm:text-4xl">Trust starts before the first customer interaction.</h2>
+              <p className="mt-4 max-w-xl text-sm leading-7 text-[#667789]">Every project is assessed for the information, systems and customer data it involves. Before any live customer data or production-system access is provided, the client and SPS Nexus Tech must agree the applicable safeguards and responsibilities in writing.</p>
+            </div>
+            <div className="grid gap-4 sm:grid-cols-2">
+              {[
+                ["Confidentiality first", "Agree confidentiality terms and, where required, a data-processing agreement before project access."],
+                ["Controlled access", "Define named users, least-privilege permissions, approved devices and secure access methods with the client."],
+                ["Clear data boundaries", "Document what information the team may view, use, record, retain and share, including escalation restrictions."],
+                ["Incident and exit planning", "Agree incident notification contacts, access removal, data return or deletion and project exit responsibilities."],
+              ].map(([heading, detail]) => (
+                <article key={heading} className="rounded-2xl border border-[#dfe8e3] bg-white p-5">
+                  <div className="flex items-center gap-2 text-[#087f91]"><ShieldCheck size={17} /><h3 className="text-sm font-semibold text-[#14283f]">{heading}</h3></div>
+                  <p className="mt-3 text-sm leading-6 text-[#667789]">{detail}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+          <p className="mt-6 text-xs leading-5 text-[#718092]">Specific legal, privacy, security and cross-border data requirements are reviewed for each engagement. SPS Nexus Tech does not claim a security certification or regulatory approval unless it is separately verified and expressly documented.</p>
         </div>
       </section>
 
