@@ -601,9 +601,9 @@ export default function CustomerSupportOutsourcingPage() {
         <div className="mx-auto max-w-7xl">
           <div className="grid gap-8 lg:grid-cols-[0.78fr_1.22fr] lg:items-end">
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.19em] text-[#087f91]">The people behind SPS</p>
+              <p className="text-xs font-bold uppercase tracking-[0.19em] text-[#087f91]">Leadership team</p>
               <h2 className="mt-4 max-w-md text-3xl font-semibold leading-[1.12] tracking-[-0.04em] text-[#10243b] sm:text-4xl">
-                Leadership that stays close to the work.
+                The People Behind SPS Nexus Tech Pvt Ltd
               </h2>
             </div>
             <p className="max-w-2xl text-base leading-7 text-[#667789]">
