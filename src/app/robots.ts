@@ -4,6 +4,11 @@ export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       {
+        userAgent: "OAI-SearchBot",
+        allow: "/",
+        disallow: ["/api/", "/sps-outreach-admin"],
+      },
+      {
         userAgent: "*",
         allow: "/",
         disallow: ["/api/", "/sps-outreach-admin"],
