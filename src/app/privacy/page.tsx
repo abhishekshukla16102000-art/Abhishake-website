@@ -1,5 +1,13 @@
+import type { Metadata } from "next";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+
+export const metadata: Metadata = {
+  title: "Privacy Policy | SPS Nexus Tech",
+  description: "How SPS Nexus Tech handles information submitted through its website and business enquiry channels.",
+  alternates: { canonical: "/privacy" },
+  robots: { index: false, follow: true },
+};
 
 export default function Page() {
   return (
