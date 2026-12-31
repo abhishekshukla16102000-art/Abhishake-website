@@ -168,6 +168,11 @@ const operatingPrinciples = [
 
 const faqs = [
   {
+    question: "What is customer support outsourcing from India?",
+    answer:
+      "Customer support outsourcing from India means a business works with an India-based service provider to handle agreed customer-facing or related operational tasks. Depending on the project, this may include inbound calls, customer email, order and delivery enquiries, appointment follow-ups and defined back-office workflows. The channels, staffing, service hours, training, quality measures and data-access arrangements should be agreed before delivery begins.",
+  },
+  {
     question: "Which services can SPS Nexus Tech discuss?",
     answer:
       "We can assess inbound and outbound calling, customer email and query handling, e-commerce and order support, appointment follow-ups, and project-defined back-office work. The final scope depends on your workflow and requirements.",
@@ -250,7 +255,49 @@ export default function CustomerSupportOutsourcingPage() {
       { "@type": "Country", name: "United Kingdom" },
       { "@type": "Country", name: "Canada" },
     ],
+    audience: {
+      "@type": "BusinessAudience",
+      audienceType: "Businesses in the United States, United Kingdom and Canada evaluating customer support outsourcing",
+    },
+    category: "Human-led customer support outsourcing",
     url: "https://www.iabhishekshukla.com/customer-support-outsourcing",
+  };
+
+  const webPageSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://www.iabhishekshukla.com/customer-support-outsourcing#webpage",
+    url: "https://www.iabhishekshukla.com/customer-support-outsourcing",
+    name: "Customer Support Outsourcing from India | SPS Nexus Tech",
+    description:
+      "Human-led customer support outsourcing from India for businesses in the United States, United Kingdom and Canada, with project-defined call, email, order and back-office support.",
+    inLanguage: "en",
+    isPartOf: { "@id": "https://www.iabhishekshukla.com/#website" },
+    about: { "@id": "https://www.iabhishekshukla.com/#organization" },
+    mainEntity: { "@id": "https://www.iabhishekshukla.com/customer-support-outsourcing#service" },
+    breadcrumb: {
+      "@id": "https://www.iabhishekshukla.com/customer-support-outsourcing#breadcrumb",
+    },
+  };
+
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": "https://www.iabhishekshukla.com/customer-support-outsourcing#breadcrumb",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: "https://www.iabhishekshukla.com/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Customer Support Outsourcing",
+        item: "https://www.iabhishekshukla.com/customer-support-outsourcing",
+      },
+    ],
   };
 
   return (
@@ -258,6 +305,14 @@ export default function CustomerSupportOutsourcingPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <script
         type="application/ld+json"
@@ -358,7 +413,7 @@ export default function CustomerSupportOutsourcingPage() {
               </h2>
             </div>
             <p className="max-w-2xl text-base leading-8 text-[#5e6e80] lg:justify-self-end">
-              From customer conversations to the operational work behind them, we start with your workflow, rather than a pre-packed service bundle. Together, we define what should be handled, how it should be handled and when to escalate.
+              Customer support outsourcing means assigning agreed customer conversations and related operational tasks to a specialist delivery partner. For each project, we define the channels, workflows, people, service hours, quality checks and escalation rules before work begins. We start with your workflow, rather than a pre-packed service bundle.
             </p>
           </div>
 
