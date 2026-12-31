@@ -1,5 +1,13 @@
+import type { Metadata } from "next";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+
+export const metadata: Metadata = {
+  title: "Website Disclaimer | SPS Nexus Tech",
+  description: "Important information about website content, professional guidance and business outcomes.",
+  alternates: { canonical: "/disclaimer" },
+  robots: { index: false, follow: true },
+};
 
 export default function Page() {
   return (
