@@ -160,10 +160,10 @@ export async function POST(request: Request) {
 
   const transport = getTransport();
   if (!transport) {
-    return json({ error: "The enquiry service is being configured. Please email abhishek@iabhishekshukla.com directly for now." }, 503);
+    return json({ error: "The enquiry service is being configured. Please email sales@iabhishekshukla.com directly for now." }, 503);
   }
 
-  const recipient = process.env.LEADS_TO || "abhishek@iabhishekshukla.com";
+  const recipient = process.env.LEADS_TO || "sales@iabhishekshukla.com";
   const sender = process.env.SMTP_FROM || process.env.SMTP_USER;
   const submittedAt = new Date().toISOString();
   const rows: Array<[string, string]> = [
@@ -205,7 +205,7 @@ export async function POST(request: Request) {
     });
     return json({ ok: true, message: "Thank you. Your enquiry has been sent to the SPS Nexus Tech team." });
   } catch {
-    return json({ error: "We couldn't send your enquiry just now. Please email abhishek@iabhishekshukla.com directly and we'll be happy to help." }, 502);
+    return json({ error: "We couldn't send your enquiry just now. Please email sales@iabhishekshukla.com directly and we'll be happy to help." }, 502);
   } finally {
     transport.close();
   }
