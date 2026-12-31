@@ -5,7 +5,7 @@ import { ArrowRight, CheckCircle2, ShieldCheck, Sparkles, Workflow } from "lucid
 export const metadata: Metadata = {
   title: "AI Readiness Consulting for Businesses | Abhishek Shukla",
   description:
-    "Assess business workflows, data, risks, and practical AI use cases before investing. AI readiness consulting focused on clear priorities and human oversight.",
+    "Assess workflow fit, data readiness, risk and human oversight before investing in AI. Practical readiness reviews and pilot planning with Abhishek Shukla.",
   alternates: { canonical: "/ai-readiness-consulting" },
   openGraph: {
     type: "website",
@@ -13,8 +13,17 @@ export const metadata: Metadata = {
     url: "https://www.iabhishekshukla.com/ai-readiness-consulting",
     title: "AI Readiness Consulting for Businesses | Abhishek Shukla",
     description:
-      "Identify appropriate AI use cases, dependencies, risks, human oversight needs, and practical next steps before scaling.",
-    siteName: "iAbhishekShukla.com",
+      "Evaluate business value, data readiness, privacy, risk and human oversight before moving an AI use case into a pilot.",
+    siteName: "Abhishek Shukla",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "AI readiness consulting by Abhishek Shukla" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "AI Readiness Consulting | Abhishek Shukla",
+    description:
+      "Assess business value, data readiness, risk and human oversight before an AI pilot.",
+    creator: "@Abhishek1610200",
+    images: ["/opengraph-image"],
   },
 };
 
