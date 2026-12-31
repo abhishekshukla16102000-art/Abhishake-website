@@ -171,7 +171,7 @@ export default function SpsBpoEnquiryForm() {
         {status && (
           <div role="status" aria-live="polite" className={`sm:col-span-2 rounded-xl border px-4 py-3 text-sm leading-6 ${status.kind === "success" ? "border-[#c9e6d3] bg-[#f0f8f2] text-[#245b38]" : "border-[#f0d2cb] bg-[#fff6f3] text-[#9a3829]"}`}>
             {status.message}
-            {status.kind === "error" && <> <a href="mailto:abhishek@iabhishekshukla.com" className="font-bold underline">Email us directly</a>.</>}
+            {status.kind === "error" && <> <a href="mailto:sales@iabhishekshukla.com" className="font-bold underline">Email us directly</a>.</>}
           </div>
         )}
       </form>
@@ -180,7 +180,7 @@ export default function SpsBpoEnquiryForm() {
         <ShieldCheck size={18} className="mt-0.5 shrink-0 text-[#087f91]" />
         <p className="text-xs leading-5 text-[#667789]">Your enquiry is sent to the designated SPS Nexus Tech business inbox through the configured email service. The website does not currently maintain a separate CRM database. We use your details to respond to your request and manage the related business conversation. Please do not submit sensitive customer records or system credentials.</p>
       </div>
-      <p className="mt-5 text-sm text-[#7a8996]">Prefer to write directly? <a href="mailto:abhishek@iabhishekshukla.com" className="font-semibold text-[#087f91] hover:underline">abhishek@iabhishekshukla.com</a></p>
+      <p className="mt-5 text-sm text-[#7a8996]">Prefer to write directly? <a href="mailto:sales@iabhishekshukla.com" className="font-semibold text-[#087f91] hover:underline">sales@iabhishekshukla.com</a></p>
     </div>
   );
 }
