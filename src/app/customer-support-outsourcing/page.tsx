@@ -23,24 +23,27 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Customer Support Outsourcing for US, UK & Canada | SPS Nexus Tech",
+  title: "Customer Support Outsourcing from India | SPS Nexus Tech",
   description:
-    "Human-led customer support and back-office outsourcing from India for businesses in the United States, United Kingdom and Canada. Project scope, coverage and readiness are agreed before launch.",
+    "Human-led customer support outsourcing from India for US, UK and Canadian businesses. Explore inbound calls, email support, order enquiries and back-office operations.",
   alternates: { canonical: "/customer-support-outsourcing" },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: "https://www.iabhishekshukla.com/customer-support-outsourcing",
-    title: "Human-led Customer Support Outsourcing for US, UK & Canada | SPS Nexus Tech",
+    title: "Human-Led Customer Support Outsourcing for US, UK & Canada | SPS Nexus Tech",
     description:
-      "People-led customer support, contact centre and back-office services, planned around your business and customer journey.",
+      "Plan customer support, contact centre and project-defined back-office services around service hours, customer journeys and delivery readiness.",
     siteName: "SPS Nexus Tech",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "SPS Nexus Tech — human-led customer support outsourcing from India" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Customer Support Outsourcing for US, UK & Canada | SPS Nexus Tech",
+    title: "Human-Led Customer Support Outsourcing | SPS Nexus Tech",
     description:
-      "Human-led customer support and back-office services for clearly scoped business requirements.",
+      "People-led customer support and back-office services for businesses in the USA, UK and Canada.",
+    creator: "@Abhishek1610200",
+    images: ["/opengraph-image"],
   },
 };
 
