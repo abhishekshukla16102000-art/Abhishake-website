@@ -220,8 +220,30 @@ export default function CustomerSupportOutsourcingPage() {
     })),
   };
 
+  const serviceSchema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "https://www.iabhishekshukla.com/customer-support-outsourcing#service",
+    name: "Human-led customer support outsourcing",
+    serviceType:
+      "Customer support outsourcing, contact centre support and project-defined back-office operations",
+    description:
+      "India-based, human-led support services including inbound call handling, outbound follow-ups, customer email and query support, e-commerce order support and project-defined back-office operations.",
+    provider: { "@id": "https://www.iabhishekshukla.com/#organization" },
+    areaServed: [
+      { "@type": "Country", name: "United States" },
+      { "@type": "Country", name: "United Kingdom" },
+      { "@type": "Country", name: "Canada" },
+    ],
+    url: "https://www.iabhishekshukla.com/customer-support-outsourcing",
+  };
+
   return (
     <main className="min-h-screen bg-[#fbfcfa] text-[#14283f]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
