@@ -9,42 +9,43 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "SPS Nexus Tech Private Limited | Customer Support Outsourcing",
+  metadataBase: new URL("https://www.iabhishekshukla.com"),
+  applicationName: "SPS Nexus Tech",
+  title: "Customer Support Outsourcing from India | SPS Nexus Tech",
   description:
-    "Human-led customer support, contact centre and back-office outsourcing from India for businesses in the USA, Canada and UK. Scope, coverage, quality and launch readiness are agreed before delivery.",
-  keywords: [
-    "SPS Nexus Tech Private Limited",
-    "customer support outsourcing India",
-    "call centre outsourcing USA",
-    "customer service outsourcing Canada",
-    "contact centre outsourcing UK",
-    "e-commerce customer support",
-    "inbound call handling",
-    "email and query support",
-    "back-office operations",
-  ],
+    "Human-led customer support outsourcing from India for US, UK and Canadian businesses. Explore inbound calls, email support, order enquiries and back-office operations.",
   authors: [{ name: "SPS Nexus Tech Private Limited" }],
   creator: "SPS Nexus Tech Private Limited",
-  metadataBase: new URL("https://www.iabhishekshukla.com"),
+  publisher: "SPS Nexus Tech Private Limited",
+  referrer: "origin-when-cross-origin",
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: "https://www.iabhishekshukla.com/customer-support-outsourcing",
-    title: "SPS Nexus Tech Private Limited | Customer Support Outsourcing",
+    title: "Customer Support Outsourcing from India | SPS Nexus Tech",
     description:
-      "Human-led customer support and back-office outsourcing from India for businesses in the United States, Canada and United Kingdom.",
-    siteName: "SPS Nexus Tech Private Limited",
+      "Human-led customer support and project-defined back-office operations for businesses in the United States, United Kingdom and Canada.",
+    siteName: "SPS Nexus Tech",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "SPS Nexus Tech — human-led customer support outsourcing from India" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "SPS Nexus Tech | Customer Support Outsourcing",
+    title: "Customer Support Outsourcing from India | SPS Nexus Tech",
     description:
-      "People-led customer support and back-office services for US, Canadian and UK businesses.",
+      "Human-led customer support and back-office operations for businesses in the USA, UK and Canada.",
     creator: "@Abhishek1610200",
+    images: ["/opengraph-image"],
   },
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
 };
 
@@ -62,35 +63,55 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "Organization",
-              "@id": "https://www.iabhishekshukla.com/#organization",
-              name: "SPS Nexus Tech Private Limited",
-              legalName: "SPS NEXUS TECH PRIVATE LIMITED",
-              url: "https://www.iabhishekshukla.com/customer-support-outsourcing",
-              logo: "https://www.iabhishekshukla.com/sps-nexus-symbol.svg",
-              description:
-                "India-based provider of human-led customer support, contact centre and project-defined back-office outsourcing services.",
-              foundingDate: "2026-12-21",
-              email: "sales@iabhishekshukla.com",
-              address: {
-                "@type": "PostalAddress",
-                addressLocality: "New Delhi",
-                addressRegion: "Delhi",
-                addressCountry: "IN",
-              },
-              areaServed: [
-                { "@type": "Country", name: "United States" },
-                { "@type": "Country", name: "Canada" },
-                { "@type": "Country", name: "United Kingdom" },
-              ],
-              founder: {
-                "@type": "Person",
-                name: "Abhishek Shukla",
-                jobTitle: "Founder, Director & CEO",
-                sameAs: ["https://www.linkedin.com/in/abhishek-shukla-cx"],
-              },
-              sameAs: [
-                "https://companies.dubleu.co/company/sps-nexus-tech-private-limited-U82200DL2026PTC473526",
+              "@graph": [
+                {
+                  "@type": "Organization",
+                  "@id": "https://www.iabhishekshukla.com/#organization",
+                  name: "SPS Nexus Tech Private Limited",
+                  legalName: "SPS NEXUS TECH PRIVATE LIMITED",
+                  url: "https://www.iabhishekshukla.com/customer-support-outsourcing",
+                  logo: "https://www.iabhishekshukla.com/sps-nexus-symbol.svg",
+                  description: "India-based provider of human-led customer support, contact centre and project-defined back-office outsourcing services.",
+                  foundingDate: "2026-12-21",
+                  email: "sales@iabhishekshukla.com",
+                  address: {
+                    "@type": "PostalAddress",
+                    addressLocality: "New Delhi",
+                    addressRegion: "Delhi",
+                    addressCountry: "IN",
+                  },
+                  areaServed: [
+                    { "@type": "Country", name: "United States" },
+                    { "@type": "Country", name: "Canada" },
+                    { "@type": "Country", name: "United Kingdom" },
+                  ],
+                  contactPoint: [{
+                    "@type": "ContactPoint",
+                    contactType: "business enquiries",
+                    email: "sales@iabhishekshukla.com",
+                    availableLanguage: ["English"],
+                  }],
+                  founder: { "@id": "https://www.iabhishekshukla.com/#founder" },
+                  sameAs: ["https://companies.dubleu.co/company/sps-nexus-tech-private-limited-U82200DL2026PTC473526"],
+                },
+                {
+                  "@type": "Person",
+                  "@id": "https://www.iabhishekshukla.com/#founder",
+                  name: "Abhishek Shukla",
+                  jobTitle: "Founder, Director & CEO",
+                  url: "https://www.iabhishekshukla.com/business",
+                  worksFor: { "@id": "https://www.iabhishekshukla.com/#organization" },
+                  sameAs: ["https://www.linkedin.com/in/abhishek-shukla-cx"],
+                },
+                {
+                  "@type": "WebSite",
+                  "@id": "https://www.iabhishekshukla.com/#website",
+                  url: "https://www.iabhishekshukla.com/customer-support-outsourcing",
+                  name: "SPS Nexus Tech",
+                  alternateName: ["SPS Nexus Tech Private Limited"],
+                  publisher: { "@id": "https://www.iabhishekshukla.com/#organization" },
+                  inLanguage: "en",
+                },
               ],
             }),
           }}

@@ -1,5 +1,13 @@
+import type { Metadata } from "next";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+
+export const metadata: Metadata = {
+  title: "Terms of Service | SPS Nexus Tech",
+  description: "Website terms and the basis for discussing services with SPS Nexus Tech.",
+  alternates: { canonical: "/terms" },
+  robots: { index: false, follow: true },
+};
 
 export default function Page() {
   return (

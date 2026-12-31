@@ -3,18 +3,27 @@ import Link from "next/link";
 import { ArrowRight, CheckCircle2, Handshake, Users, Workflow } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Contact Centre & BPO Consulting | SPS Nexus Tech",
+  title: "Contact Centre Operations Consulting | Abhishek Shukla",
   description:
-    "Explore contact centre and BPO consulting for customer support workflows, service quality, agent handoffs and practical AI readiness. Remote advisory for support teams.",
+    "Independent contact centre operations advisory on service quality, agent workflows, workforce practices, reporting and practical improvement planning.",
   alternates: { canonical: "/contact-centre-bpo-consulting" },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: "https://www.iabhishekshukla.com/contact-centre-bpo-consulting",
-    title: "Contact Centre & BPO Consulting | SPS Nexus Tech",
+    title: "Contact Centre Operations Consulting | Abhishek Shukla",
     description:
-      "Explore contact centre and BPO consulting for customer support workflows, service quality, agent handoffs and practical AI readiness.",
-    siteName: "iAbhishekShukla.com",
+      "Advisory for contact centre workflows, agent enablement, quality assurance, operating metrics and responsible improvement.",
+    siteName: "Abhishek Shukla",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Contact centre operations consulting by Abhishek Shukla" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact Centre Operations Consulting | Abhishek Shukla",
+    description:
+      "Practical advisory for service quality, agent workflows and contact centre performance.",
+    creator: "@Abhishek1610200",
+    images: ["/opengraph-image"],
   },
 };
 

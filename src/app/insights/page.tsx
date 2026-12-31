@@ -3,18 +3,27 @@ import Link from "next/link";
 import { ArrowRight, BookOpen, ClipboardCheck } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "CX, AI & Operations Insights | Abhishek Shukla",
+  title: "Customer Support & Contact Centre Insights | SPS Nexus Tech",
   description:
-    "Practical guides for customer experience, AI adoption, and contact centre operations. Explore AI readiness, service performance metrics, and responsible improvement.",
+    "Practical guides on customer support operations, contact centre KPIs and responsible AI adoption for customer experience and operations leaders.",
   alternates: { canonical: "/insights" },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: "https://www.iabhishekshukla.com/insights",
-    title: "CX, AI & Operations Insights | Abhishek Shukla",
+    title: "Customer Support & Contact Centre Insights | SPS Nexus Tech",
     description:
-      "Practical guides for customer experience, AI adoption, and contact centre operations.",
-    siteName: "iAbhishekShukla.com",
+      "Explore practical guides for customer support leaders, contact centre teams and operations professionals.",
+    siteName: "SPS Nexus Tech",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Customer support and contact centre insights from SPS Nexus Tech" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Customer Support & Contact Centre Insights | SPS Nexus Tech",
+    description:
+      "Practical guides for customer support, contact centre operations and responsible AI adoption.",
+    creator: "@Abhishek1610200",
+    images: ["/opengraph-image"],
   },
 };
 
