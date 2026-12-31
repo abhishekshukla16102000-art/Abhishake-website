@@ -27,25 +27,27 @@ const inquiryHref = `mailto:${siteConfig.email}?subject=${encodeURIComponent(
 )}`;
 
 export const metadata: Metadata = {
-  title: "Business Consulting in CX, AI & Operations | Abhishek Shukla",
+  title: "Customer Experience & Operations Consulting | Abhishek Shukla",
   description:
-    "Explore practical business consulting in customer experience, AI adoption, operations and performance improvement with Abhishek Shukla. Discuss your team’s priorities and next steps.",
+    "Independent customer experience and operations consulting for organisations reviewing service quality, workflows, contact centre performance and practical AI readiness.",
   alternates: { canonical: "/business" },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: "https://www.iabhishekshukla.com/business",
-    title: "Business Consulting in CX, AI & Operations | Abhishek Shukla",
+    title: "Customer Experience & Operations Consulting | Abhishek Shukla",
     description:
-      "Explore customer experience, AI readiness and operational improvement services for organizations, alongside SPS Nexus Tech partnership opportunities.",
-    siteName: "iAbhishekShukla.com",
+      "Practical advisory for customer experience, contact centre performance, operational workflows and responsible AI readiness.",
+    siteName: "Abhishek Shukla",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Abhishek Shukla — customer experience and operations consulting" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Business Consulting in CX, AI & Operations | Abhishek Shukla",
+    title: "Customer Experience & Operations Consulting | Abhishek Shukla",
     description:
-      "Explore customer experience, AI readiness and operational improvement services for organizations, alongside SPS Nexus Tech partnership opportunities.",
+      "Independent advisory for customer experience, contact centre performance and operational improvement.",
     creator: "@Abhishek1610200",
+    images: ["/opengraph-image"],
   },
 };
 
