@@ -674,7 +674,7 @@ export default function CustomerSupportOutsourcingPage() {
             <div><p className="text-[11px] font-bold uppercase tracking-[0.15em] text-[#87959f]">Corporate identity number</p><p className="mt-2 text-sm font-semibold text-[#14283f]">U82200DL2026PTC473526</p></div>
             <div><p className="text-[11px] font-bold uppercase tracking-[0.15em] text-[#87959f]">Date of incorporation</p><p className="mt-2 text-sm font-semibold text-[#14283f]">21 December 2026</p></div>
             <div><p className="text-[11px] font-bold uppercase tracking-[0.15em] text-[#87959f]">Registered location</p><p className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-[#14283f]"><MapPin size={15} className="text-[#087f91}" /> New Delhi, Delhi, India</p></div>
-            <div><p className="text-[11px] font-bold uppercase tracking-[0.15em] text-[#87959f]">Business enquiries</p><a href="mailto:abhishek@iabhishekshukla.com" className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-[#087f91] hover:underline"><Mail size={15} /> Email the company</a></div>
+            <div><p className="text-[11px] font-bold uppercase tracking-[0.15em] text-[#87959f]">Business enquiries</p><a href="mailto:sales@iabhishekshukla.com" className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-[#087f91] hover:underline"><Mail size={15} /> sales@iabhishekshukla.com</a></div>
           </div>
           <a href="https://companies.dubleu.co/company/sps-nexus-tech-private-limited-U82200DL2026PTC473526" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-bold text-[#087f91] hover:text-[#075b67]">
             View company registration profile <ArrowUpRight size={16} />
@@ -695,7 +695,7 @@ export default function CustomerSupportOutsourcingPage() {
             <div className="mt-8 space-y-4 border-t border-white/15 pt-6">
               <div className="flex items-start gap-3">
                 <Mail size={18} className="mt-0.5 text-[#b7e66a]" />
-                <div><p className="text-[11px] font-bold uppercase tracking-[0.14em] text-slate-400">Business enquiries</p><a href="mailto:abhishek@iabhishekshukla.com" className="mt-1 inline-block text-sm font-semibold text-white hover:text-[#b7e66a]">abhishek@iabhishekshukla.com</a></div>
+                <div><p className="text-[11px] font-bold uppercase tracking-[0.14em] text-slate-400">Business enquiries</p><a href="mailto:sales@iabhishekshukla.com" className="mt-1 inline-block text-sm font-semibold text-white hover:text-[#b7e66a]">sales@iabhishekshukla.com</a></div>
               </div>
               <div className="flex items-start gap-3">
                 <MapPin size={18} className="mt-0.5 text-[#b7e66a]" />
@@ -736,7 +736,7 @@ export default function CustomerSupportOutsourcingPage() {
             <p>© {new Date().getFullYear()} SPS Nexus Tech Private Limited. All rights reserved.</p>
             <div className="flex flex-wrap gap-x-5 gap-y-3">
               <a href="https://www.linkedin.com/in/abhishek-shukla-cx" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 hover:text-white"><span aria-hidden="true" className="inline-flex h-4 w-4 items-center justify-center rounded-[3px] bg-[#0A66C2] text-[10px] font-extrabold leading-none text-white">in</span> LinkedIn</a>
-              <a href="mailto:abhishek@iabhishekshukla.com" className="hover:text-white">Business enquiries</a>
+              <a href="mailto:sales@iabhishekshukla.com" className="hover:text-white">sales@iabhishekshukla.com</a>
               <a href="https://companies.dubleu.co/company/sps-nexus-tech-private-limited-U82200DL2026PTC473526" target="_blank" rel="noopener noreferrer" className="hover:text-white">Company profile</a>
               <a href="/privacy" className="hover:text-white">Privacy</a>
               <a href="/terms" className="hover:text-white">Terms</a>
