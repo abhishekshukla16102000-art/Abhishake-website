@@ -3,21 +3,30 @@ import Link from "next/link";
 import { ArrowRight, CheckCircle2, ShieldCheck } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "AI Readiness Checklist for Businesses | 10 Questions Before a Pilot",
+  title: "AI Readiness Checklist: 10 Questions Before a Pilot",
   description:
-    "Use this practical AI readiness checklist to evaluate business value, data, workflow fit, risks, human oversight, and success measures before a pilot.",
+    "Use 10 practical questions to assess business value, workflow fit, data, risk and human oversight before starting an AI pilot.",
   alternates: { canonical: "/insights/ai-readiness-checklist" },
   openGraph: {
     type: "article",
     locale: "en_IN",
     url: "https://www.iabhishekshukla.com/insights/ai-readiness-checklist",
-    title: "AI Readiness Checklist for Businesses: 10 Questions Before a Pilot",
+    title: "AI Readiness Checklist: 10 Questions Before a Business Pilot",
     description:
-      "A practical checklist for business leaders assessing use cases, data readiness, risk, human oversight, and pilot success measures.",
+      "A practical checklist for leaders assessing business value, data readiness, risk, human oversight and pilot success measures.",
     publishedTime: "2026-10-18T00:00:00.000Z",
     modifiedTime: "2026-10-18T00:00:00.000Z",
-    authors: ["https://www.iabhishekshukla.com/"],
-    siteName: "iAbhishekShukla.com",
+    authors: ["https://www.iabhishekshukla.com/business"],
+    siteName: "SPS Nexus Tech",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "AI readiness checklist for business leaders" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "AI Readiness Checklist: 10 Questions Before a Pilot",
+    description:
+      "A practical checklist for business leaders planning a responsible AI pilot.",
+    creator: "@Abhishek1610200",
+    images: ["/opengraph-image"],
   },
 };
 
