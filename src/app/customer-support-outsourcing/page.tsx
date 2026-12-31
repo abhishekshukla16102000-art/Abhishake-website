@@ -25,23 +25,23 @@ import {
 export const metadata: Metadata = {
   title: "Customer Support Outsourcing from India | SPS Nexus Tech",
   description:
-    "Human-led customer support outsourcing from India for US, UK and Canadian businesses. Explore inbound calls, email support, order enquiries and back-office operations.",
+    "Human-led customer support outsourcing from India for US, UK and Canadian businesses. Scope calls, email, order support and back-office tasks. Enquire today.",
   alternates: { canonical: "/customer-support-outsourcing" },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: "https://www.iabhishekshukla.com/customer-support-outsourcing",
-    title: "Human-Led Customer Support Outsourcing for US, UK & Canada | SPS Nexus Tech",
+    title: "Customer Support Outsourcing from India | SPS Nexus Tech",
     description:
-      "Plan customer support, contact centre and project-defined back-office services around service hours, customer journeys and delivery readiness.",
+      "Human-led customer support outsourcing from India for US, UK and Canadian businesses. Scope calls, email, order support and back-office tasks. Enquire today.",
     siteName: "SPS Nexus Tech",
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "SPS Nexus Tech — human-led customer support outsourcing from India" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Human-Led Customer Support Outsourcing | SPS Nexus Tech",
+    title: "Customer Support Outsourcing from India | SPS Nexus Tech",
     description:
-      "People-led customer support and back-office services for businesses in the USA, UK and Canada.",
+      "Human-led customer support outsourcing from India for US, UK and Canadian businesses. Scope calls, email, order support and back-office tasks.",
     creator: "@Abhishek1610200",
     images: ["/opengraph-image"],
   },
@@ -207,6 +207,21 @@ const faqs = [
     answer:
       "SPS Nexus Tech does not currently claim ISO 27001 or SOC 2 certification. If a specific certification or control is mandatory for your procurement process, please raise it during discovery so we can assess fit transparently before making any commitment.",
   },
+  {
+    question: "How can SPS Nexus Tech plan customer support for US time zones?",
+    answer:
+      "We assess the required Eastern, Central, Mountain or Pacific service window, expected workload, staffing, daylight-saving changes and escalation coverage. Exact shifts and service levels are confirmed only after feasibility review and written agreement. We do not promise existing 24/7 coverage.",
+  },
+  {
+    question: "Can you scope customer service outsourcing around UK GMT and BST hours?",
+    answer:
+      "UK coverage is assessed around the requested working hours, GMT/BST seasonal changes, handovers, public-holiday expectations and the staffing plan. Any final schedule and service levels must be documented in the project scope before launch.",
+  },
+  {
+    question: "Can SPS Nexus Tech support Canadian time zones and French-language requirements?",
+    answer:
+      "We can assess Eastern, Central, Mountain and Pacific coverage requirements for a proposed project. French-language or Quebec-specific work is considered separately and is included only when qualified language capability, staffing and applicable operating requirements are verified and agreed. We do not currently promise bilingual coverage as a standard service.",
+  },
 ];
 
 export default function CustomerSupportOutsourcingPage() {
@@ -259,11 +274,10 @@ export default function CustomerSupportOutsourcingPage() {
               People-led CX delivery · India for US, UK & Canada
             </p>
             <h1 className="mt-6 max-w-3xl text-[2.65rem] font-semibold leading-[1.08] tracking-[-0.055em] text-[#10243b] sm:text-5xl lg:text-[3.9rem]">
-              Customer support that feels like{" "}
-              <span className="text-[#087f91]">part of your team.</span>
+              Customer support outsourcing from India for US, UK &amp; Canada.
             </h1>
             <p className="mt-6 max-w-xl text-base leading-8 text-[#536477] sm:text-lg">
-              India-based, human-led support for businesses in the United States, United Kingdom and Canada. We shape customer conversations and back-office workflows around your service hours, customer journey and operating requirements, rather than a one-size-fits-all package.
+              Get human-led customer support that feels like part of your team. SPS Nexus Tech is based in India and invites enquiries from US, UK and Canadian businesses. We scope inbound calls, agreed outbound follow-ups, customer email, order enquiries and defined back-office workflows around your customers, service windows and operating requirements.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-4">
               <a
@@ -400,6 +414,71 @@ export default function CustomerSupportOutsourcingPage() {
                 </article>
               );
             })}
+          </div>
+        </div>
+      </section>
+
+
+      <section id="markets" className="scroll-mt-28 border-y border-[#dfe8e3] bg-white px-5 py-20 sm:px-8 sm:py-24">
+        <div className="mx-auto max-w-7xl">
+          <div className="max-w-3xl">
+            <p className="text-xs font-bold uppercase tracking-[0.19em] text-[#087f91]">Markets we serve</p>
+            <h2 className="mt-4 text-3xl font-semibold leading-[1.12] tracking-[-0.04em] text-[#10243b] sm:text-4xl">
+              Customer support outsourcing shaped around your market.
+            </h2>
+            <p className="mt-5 text-base leading-8 text-[#667789]">
+              One service page, with the practical questions that matter to buyers in the United States, United Kingdom and Canada. Every engagement is assessed individually; working hours, staffing, pricing, data access and launch dates are confirmed only in a written project scope.
+            </p>
+          </div>
+
+          <div className="mt-10 grid gap-5 lg:grid-cols-3">
+            <article id="market-us" className="scroll-mt-28 rounded-[1.6rem] border border-[#dce7e0] bg-[#f5f8f5] p-6 sm:p-7">
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#087f91]">United States</p>
+              <h3 className="mt-3 text-xl font-semibold leading-tight text-[#10243b]">Customer support outsourcing for US businesses</h3>
+              <p className="mt-4 text-sm leading-7 text-[#5e6e80]">
+                Assess inbound calls, email, e-commerce order enquiries and defined back-office tasks around Eastern, Central, Mountain or Pacific service windows. Proposed schedules must account for daylight-saving changes, workload, staffing and escalation coverage.
+              </p>
+              <p className="mt-4 text-sm leading-7 text-[#5e6e80]">
+                USD commercial terms can be discussed and recorded in the proposal where agreed. Before any live data access, review confidentiality, access controls, retention, incident handling and applicable CCPA/CPRA or other state privacy requirements with the appropriate advisers.
+              </p>
+              <a href="#project-enquiry" className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-[#087f91] hover:text-[#075b67]">
+                Discuss a US project <ArrowUpRight size={15} aria-hidden="true" />
+              </a>
+            </article>
+
+            <article id="market-uk" className="scroll-mt-28 rounded-[1.6rem] border border-[#dce7e0] bg-[#f5f8f5] p-6 sm:p-7">
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#087f91]">United Kingdom</p>
+              <h3 className="mt-3 text-xl font-semibold leading-tight text-[#10243b]">Customer service outsourcing for UK businesses</h3>
+              <p className="mt-4 text-sm leading-7 text-[#5e6e80]">
+                Scope customer calls, email, post-purchase queries and defined admin workflows around agreed UK service hours. Scheduling should account for GMT/BST changes, handovers, public-holiday expectations and the coverage that can actually be staffed.
+              </p>
+              <p className="mt-4 text-sm leading-7 text-[#5e6e80]">
+                GBP commercial terms can be discussed where agreed. Where personal data is involved, the parties should document controller/processor roles, processing instructions, security measures and any required UK-to-India international transfer safeguards before access begins.
+              </p>
+              <a href="#project-enquiry" className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-[#087f91] hover:text-[#075b67]">
+                Discuss a UK project <ArrowUpRight size={15} aria-hidden="true" />
+              </a>
+            </article>
+
+            <article id="market-ca" className="scroll-mt-28 rounded-[1.6rem] border border-[#dce7e0] bg-[#f5f8f5] p-6 sm:p-7">
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#087f91]">Canada</p>
+              <h3 className="mt-3 text-xl font-semibold leading-tight text-[#10243b]">Customer support outsourcing for Canadian businesses</h3>
+              <p className="mt-4 text-sm leading-7 text-[#5e6e80]">
+                Review voice, email, order enquiries and project-defined back-office work across Eastern, Central, Mountain and Pacific time windows. The schedule, team profile and escalation model must be validated against the workload before coverage is confirmed.
+              </p>
+              <p className="mt-4 text-sm leading-7 text-[#5e6e80]">
+                CAD commercial terms can be discussed where agreed. Privacy requirements may include PIPEDA and applicable provincial laws. French-language or Quebec-specific support is assessed separately and is included only if qualified language coverage and the relevant operating requirements are explicitly confirmed.
+              </p>
+              <a href="#project-enquiry" className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-[#087f91] hover:text-[#075b67]">
+                Discuss a Canadian project <ArrowUpRight size={15} aria-hidden="true" />
+              </a>
+            </article>
+          </div>
+
+          <div className="mt-8 rounded-2xl border border-[#dce8e1] bg-[#f4f8f5] p-5 sm:p-6">
+            <p className="text-sm leading-7 text-[#526477]">
+              <strong className="text-[#14283f]">A note on readiness:</strong> a 10 to 20 seat pilot is a discussion range, not an existing capacity promise. Recruitment, training, service hours, language, pricing and go-live timing are subject to feasibility checks, written agreement and operational readiness. SPS Nexus Tech does not claim SOC 2 or ISO 27001 certification, or blanket compliance with any privacy law.
+            </p>
           </div>
         </div>
       </section>
