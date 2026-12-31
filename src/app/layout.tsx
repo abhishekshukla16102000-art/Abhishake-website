@@ -71,7 +71,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               description:
                 "India-based provider of human-led customer support, contact centre and project-defined back-office outsourcing services.",
               foundingDate: "2026-12-21",
-              email: "abhishek@iabhishekshukla.com",
+              email: "sales@iabhishekshukla.com",
               address: {
                 "@type": "PostalAddress",
                 addressLocality: "New Delhi",
