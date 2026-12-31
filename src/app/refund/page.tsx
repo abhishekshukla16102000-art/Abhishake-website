@@ -1,5 +1,13 @@
+import type { Metadata } from "next";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+
+export const metadata: Metadata = {
+  title: "Refund Policy | SPS Nexus Tech",
+  description: "How refund and cancellation terms are handled for separately agreed advisory engagements.",
+  alternates: { canonical: "/refund" },
+  robots: { index: false, follow: true },
+};
 
 export default function Page() {
   return (
