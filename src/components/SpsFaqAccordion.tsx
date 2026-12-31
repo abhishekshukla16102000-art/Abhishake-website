@@ -6,6 +6,11 @@ import { ArrowUpRight, ChevronDown, MessageCircleQuestion } from "lucide-react";
 const faqs = [
   {
     number: "01",
+    question: "What is customer support outsourcing from India?",
+    answer: "Customer support outsourcing from India means a business works with an India-based service provider to handle agreed customer-facing or related operational tasks. Depending on the project, this may include inbound calls, customer email, order and delivery enquiries, appointment follow-ups and defined back-office workflows. The channels, staffing, service hours, training, quality measures and data-access arrangements should be agreed before delivery begins.",
+  },
+  {
+    number: "12",
     question: "Which services can SPS Nexus Tech discuss?",
     answer: "We can assess inbound and outbound calling, customer email and query handling, e-commerce and order support, appointment follow-ups, and project-defined back-office work. The final scope depends on your workflow and requirements.",
   },
