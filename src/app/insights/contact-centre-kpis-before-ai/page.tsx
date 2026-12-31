@@ -5,7 +5,7 @@ import { ArrowRight, BarChart3, CheckCircle2 } from "lucide-react";
 export const metadata: Metadata = {
   title: "Contact Centre KPIs to Review Before AI Automation",
   description:
-    "Learn which contact centre metrics to baseline before an AI pilot, including resolution, quality, repeat contacts, transfers, service levels, and customer experience.",
+    "A practical guide to baselining contact centre quality, resolution, repeat contacts, service levels and handoffs before an AI pilot.",
   alternates: { canonical: "/insights/contact-centre-kpis-before-ai" },
   openGraph: {
     type: "article",
@@ -13,11 +13,20 @@ export const metadata: Metadata = {
     url: "https://www.iabhishekshukla.com/insights/contact-centre-kpis-before-ai",
     title: "Contact Centre KPIs to Review Before AI Automation",
     description:
-      "A practical guide to selecting contact centre measures before introducing AI assistance or automation.",
+      "Choose balanced contact centre measures for resolution, quality, repeat contacts, service levels, handoffs and customer experience.",
     publishedTime: "2026-10-18T00:00:00.000Z",
     modifiedTime: "2026-10-18T00:00:00.000Z",
-    authors: ["https://www.iabhishekshukla.com/"],
-    siteName: "iAbhishekShukla.com",
+    authors: ["https://www.iabhishekshukla.com/business"],
+    siteName: "SPS Nexus Tech",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Contact centre KPIs to review before AI automation" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact Centre KPIs to Review Before AI Automation",
+    description:
+      "A practical guide to measuring contact centre service quality and customer outcomes.",
+    creator: "@Abhishek1610200",
+    images: ["/opengraph-image"],
   },
 };
 
