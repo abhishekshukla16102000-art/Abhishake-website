@@ -44,6 +44,21 @@ const faqs = [
     question: "Do you hold ISO 27001 or SOC 2 certification?",
     answer: "SPS Nexus Tech does not currently claim ISO 27001 or SOC 2 certification. If a specific certification or control is mandatory for your procurement process, please raise it during discovery so we can assess fit transparently before making any commitment.",
   },
+  {
+    number: "09",
+    question: "How can SPS Nexus Tech plan customer support for US time zones?",
+    answer: "We assess the required Eastern, Central, Mountain or Pacific service window, expected workload, staffing, daylight-saving changes and escalation coverage. Exact shifts and service levels are confirmed only after feasibility review and written agreement. We do not promise existing 24/7 coverage.",
+  },
+  {
+    number: "10",
+    question: "Can you scope customer service outsourcing around UK GMT and BST hours?",
+    answer: "UK coverage is assessed around the requested working hours, GMT/BST seasonal changes, handovers, public-holiday expectations and the staffing plan. Any final schedule and service levels must be documented in the project scope before launch.",
+  },
+  {
+    number: "11",
+    question: "Can SPS Nexus Tech support Canadian time zones and French-language requirements?",
+    answer: "We can assess Eastern, Central, Mountain and Pacific coverage requirements for a proposed project. French-language or Quebec-specific work is considered separately and is included only when qualified language capability, staffing and applicable operating requirements are verified and agreed. We do not currently promise bilingual coverage as a standard service.",
+  },
 ];
 
 export default function SpsFaqAccordion() {
