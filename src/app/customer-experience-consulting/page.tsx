@@ -3,9 +3,9 @@ import Link from "next/link";
 import { ArrowRight, CheckCircle2, Compass, Users, Workflow } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Customer Experience Consulting for Businesses | Abhishek Shukla",
+  title: "Customer Experience Consulting | Abhishek Shukla",
   description:
-    "Improve customer journeys, service quality, contact centre performance and support operations with practical customer experience consulting from Abhishek Shukla.",
+    "Review customer journeys, repeat contacts, service quality and support workflows with practical customer experience consulting from Abhishek Shukla.",
   alternates: { canonical: "/customer-experience-consulting" },
   openGraph: {
     type: "website",
@@ -13,8 +13,17 @@ export const metadata: Metadata = {
     url: "https://www.iabhishekshukla.com/customer-experience-consulting",
     title: "Customer Experience Consulting for Businesses | Abhishek Shukla",
     description:
-      "Improve customer journeys, service quality, contact centre performance and support operations with practical customer experience consulting.",
-    siteName: "iAbhishekShukla.com",
+      "Practical customer experience advisory covering customer journeys, service quality, repeat contacts and support operations.",
+    siteName: "Abhishek Shukla",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Customer experience consulting by Abhishek Shukla" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Customer Experience Consulting | Abhishek Shukla",
+    description:
+      "Review customer journeys, service quality, repeat contacts and support workflows.",
+    creator: "@Abhishek1610200",
+    images: ["/opengraph-image"],
   },
 };
 
