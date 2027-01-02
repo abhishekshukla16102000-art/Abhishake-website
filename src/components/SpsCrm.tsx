@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useState, type FormEvent } from "react";
 
 type Row = Record<string, unknown> & { id: string };
 type Workspace = {
@@ -145,7 +145,7 @@ export default function SpsCrm() {
     } finally { setBusy(false); }
   }
 
-  async function createLead(event: React.FormEvent<HTMLFormElement>) {
+  async function createLead(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setBusy(true); setError(""); setNotice("");
     try {
@@ -214,7 +214,7 @@ export default function SpsCrm() {
     } finally { setBusy(false); }
   }
 
-  async function createDeal(event: React.FormEvent<HTMLFormElement>) {
+  async function createDeal(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const lead = workspace.leads.find((item) => item.id === dealForm.leadId);
     if (!lead) { setError("Select a lead before creating a deal."); return; }
@@ -311,7 +311,7 @@ export default function SpsCrm() {
     } finally { setBusy(false); }
   }
 
-  async function updateLead(event: React.FormEvent<HTMLFormElement>) {
+  async function updateLead(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (!editingLead) return;
     setBusy(true); setError(""); setNotice("");
