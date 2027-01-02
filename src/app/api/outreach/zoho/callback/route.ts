@@ -23,7 +23,7 @@ function sameState(a: string, b: string) {
 }
 
 function returnToAdmin(request: Request, state: string) {
-  const url = new URL("/sps-outreach-admin", request.url);
+  const url = new URL("/sps-crm", request.url);
   url.searchParams.set("zoho", state);
   return url;
 }
