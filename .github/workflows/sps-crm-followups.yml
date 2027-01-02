@@ -1,0 +1,21 @@
+name: SPS Nexus CRM follow-ups
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sps-crm-followups
+  cancel-in-progress: false
+
+jobs:
+  disabled-follow-up-worker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Verify scheduled follow-up sending is disabled
+        run: |
+          set -euo pipefail
+          echo "No follow-up send request issued. Automated delivery is disabled pending verified safety controls."
