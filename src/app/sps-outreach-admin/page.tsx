@@ -1,11 +1,5 @@
-import type { Metadata } from "next";
-import SpsOutreachAdmin from "@/components/SpsOutreachAdmin";
+import { redirect } from "next/navigation";
 
-export const metadata: Metadata = {
-  title: "SPS Nexus Tech Outreach Workspace",
-  robots: { index: false, follow: false },
-};
-
-export default function SpsOutreachAdminPage() {
-  return <SpsOutreachAdmin />;
+export default function LegacyOutreachAdminPage() {
+  redirect("/sps-crm");
 }
