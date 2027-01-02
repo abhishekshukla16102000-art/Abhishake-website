@@ -1,4 +1,4 @@
-import { saveOutreachRuntimeState } from "@/lib/crmStore";
+import { getOutreachRuntimeState, saveOutreachRuntimeState } from "@/lib/crmStore";
 import {
   OUTREACH_DAILY_LIMIT,
   OUTREACH_FROM_ADDRESS,
@@ -204,8 +204,15 @@ export async function POST(request: Request) {
     if (sentToday >= OUTREACH_DAILY_LIMIT) {
       return jsonError(`The controlled limit of ${OUTREACH_DAILY_LIMIT} individual external messages for today has been reached.`, 429);
     }
-    const remainingMs = session.lastExternalSendAt
-      ? OUTREACH_SEND_COOLDOWN_MS - (Date.now() - session.lastExternalSendAt)
+    const sharedState = process.env.FIREBASE_SERVICE_ACCOUNT_JSON
+      ? await getOutreachRuntimeState()
+      : null;
+    const lastExternalSendAt = Math.max(
+      session.lastExternalSendAt,
+      Number(sharedState?.lastExternalSendAt ?? 0),
+    );
+    const remainingMs = lastExternalSendAt
+      ? OUTREACH_SEND_COOLDOWN_MS - (Date.now() - lastExternalSendAt)
       : 0;
     if (remainingMs > 0) {
       return jsonError(`Please wait ${Math.ceil(remainingMs / 1000)} seconds before the next external send.`, 429);
