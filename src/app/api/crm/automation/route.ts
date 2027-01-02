@@ -24,7 +24,7 @@ export const dynamic = "force-dynamic";
 
 function authorised(request: Request) {
   const expected = process.env.CRM_CRON_SECRET ?? "";
-  const supplied = (request.headers.get("authorization") ?? "").replace(/^Bearer\\s+/i, "").trim();
+  const supplied = (request.headers.get("authorization") ?? "").replace(/^Bearer\s+/i, "").trim();
   if (expected.length < 32 || supplied.length !== expected.length) return false;
   return timingSafeEqual(Buffer.from(expected), Buffer.from(supplied));
 }
