@@ -6,7 +6,7 @@ import {
   timingSafeEqual,
 } from "node:crypto";
 
-export const OUTREACH_FROM_ADDRESS = "abhishek@iabhishekshukla.com";
+export const OUTREACH_FROM_ADDRESS = (process.env.OUTREACH_FROM_ADDRESS || "sales@iabhishekshukla.com").trim().toLowerCase();
 export const ZOHO_MAIL_BASE_URL = "https://mail.zoho.in";
 export const ZOHO_ACCOUNTS_BASE_URL = "https://accounts.zoho.in";
 export const ZOHO_SESSION_COOKIE = "__Host-sps-outreach-session";
