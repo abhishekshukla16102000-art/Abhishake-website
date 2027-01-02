@@ -6,7 +6,7 @@ import {
   timingSafeEqual,
 } from "node:crypto";
 
-export const OUTREACH_FROM_ADDRESS = "abhishek@iabhishekshukla.com";
+export const OUTREACH_FROM_ADDRESS = "sales@iabhishekshukla.com";
 export const ZOHO_MAIL_BASE_URL = "https://mail.zoho.in";
 export const ZOHO_ACCOUNTS_BASE_URL = "https://accounts.zoho.in";
 export const ZOHO_SESSION_COOKIE = "__Host-sps-outreach-session";
@@ -145,35 +145,26 @@ export async function refreshZohoAccessToken(refreshToken: string) {
   if (!clientId || !clientSecret) {
     throw new Error("Zoho OAuth client credentials are not configured.");
   }
-
   const form = new URLSearchParams({
     refresh_token: refreshToken,
     grant_type: "refresh_token",
     client_id: clientId,
     client_secret: clientSecret,
   });
-
   const response = await fetch(`${ZOHO_ACCOUNTS_BASE_URL}/oauth/v2/token`, {
     method: "POST",
     headers: { "Content-Type": "application/x-www-form-urlencoded" },
     body: form,
     cache: "no-store",
   });
-  const result = await response.json().catch(() => ({})) as {
-    access_token?: string;
-    error?: string;
-  };
+  const result = await response.json().catch(() => ({})) as { access_token?: string; error?: string };
   if (!response.ok || !result.access_token) {
     throw new Error("Zoho could not refresh the access token. Reconnect the mailbox.");
   }
   return result.access_token;
 }
 
-export async function zohoApi<T>(
-  accessToken: string,
-  path: string,
-  init: RequestInit = {},
-): Promise<ZohoEnvelope<T>> {
+export async function zohoApi<T>(accessToken: string, path: string, init: RequestInit = {}): Promise<ZohoEnvelope<T>> {
   const response = await fetch(`${ZOHO_MAIL_BASE_URL}${path}`, {
     ...init,
     headers: {
@@ -195,10 +186,7 @@ export async function zohoApi<T>(
   return result;
 }
 
-export async function getZohoAccountId(
-  accessToken: string,
-  expectedEmail = OUTREACH_FROM_ADDRESS,
-) {
+export async function getZohoAccountId(accessToken: string, expectedEmail = OUTREACH_FROM_ADDRESS) {
   const result = await zohoApi<Array<Record<string, unknown>>>(accessToken, "/api/accounts");
   const accounts = Array.isArray(result.data) ? result.data : [];
   const target = expectedEmail.toLowerCase();
@@ -246,7 +234,6 @@ export async function getRecentSentSummary(accessToken: string, accountId: strin
   if (!sentFolder || typeof sentFolder.folderId !== "string") {
     throw new Error("Zoho Sent folder could not be located; duplicate protection is unavailable.");
   }
-
   const recipients = new Set<string>();
   let sentToday = 0;
   const today = indiaCalendarDay();
@@ -265,13 +252,9 @@ export async function getRecentSentSummary(accessToken: string, accountId: strin
     );
     const rows = Array.isArray(page.data) ? page.data : [];
     for (const row of rows) {
-      for (const address of extractEmailAddresses(row.toAddress)) {
-        recipients.add(address.toLowerCase());
-      }
+      for (const address of extractEmailAddresses(row.toAddress)) recipients.add(address.toLowerCase());
       const sentAt = Number(row.sentDateInGMT ?? row.receivedTime);
-      if (Number.isFinite(sentAt) && sentAt > 0 && indiaCalendarDay(sentAt) === today) {
-        sentToday += 1;
-      }
+      if (Number.isFinite(sentAt) && sentAt > 0 && indiaCalendarDay(sentAt) === today) sentToday += 1;
     }
     if (rows.length < 200) break;
   }
@@ -279,12 +262,8 @@ export async function getRecentSentSummary(accessToken: string, accountId: strin
 }
 
 export async function sendZohoMessage(args: {
-  accessToken: string;
-  accountId: string;
-  fromAddress: string;
-  toAddress: string;
-  subject: string;
-  content: string;
+  accessToken: string; accountId: string; fromAddress: string;
+  toAddress: string; subject: string; content: string;
 }) {
   const response = await zohoApi<Record<string, unknown>>(
     args.accessToken,
