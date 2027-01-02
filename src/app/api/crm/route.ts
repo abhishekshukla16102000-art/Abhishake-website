@@ -28,7 +28,7 @@ function validCollection(value: unknown): value is Collection {
 function validEmail(value: unknown): value is string {
   return typeof value === "string" &&
     value.length <= 254 &&
-    /^[A-Z0-9.!#$%&'*+/=?^`{|}~-]+@[A-Z0-9](?:[A-Z0-9-]{0,61}[A-Z0-9])?(?:\\.[A-Z0-9](?:[A-Z0-9-]{0,61}[A-Z0-9])?)+$/i.test(value);
+    /^[A-Z0-9.!#$%&'*+/=?^`{|}~-]+@[A-Z0-9](?:[A-Z0-9-]{0,61}[A-Z0-9])?(?:\.[A-Z0-9](?:[A-Z0-9-]{0,61}[A-Z0-9])?)+$/i.test(value);
 }
 
 async function isSuppressed(email: string) {
@@ -150,12 +150,12 @@ export async function POST(request: Request) {
 
       const queued: CrmRecord[] = [];
       if (sequenceApproved) {
-        const firstName = String(lead.contactName ?? lead.name ?? "").trim().split(/\\s+/)[0] || "there";
+        const firstName = String(lead.contactName ?? lead.name ?? "").trim().split(/\s+/)[0] || "there";
         const company = String(lead.companyName ?? "your team");
         const common = [
           `Hi ${firstName},`,
           "",
-          `I wanted to follow up on my earlier note about human-led customer support support for ${company}.`,
+          `I wanted to follow up on my earlier note about human-led customer support for ${company}.`,
           "",
           "Would a brief conversation be useful to understand whether additional customer support capacity is something your team may need?",
           "",
@@ -165,7 +165,7 @@ export async function POST(request: Request) {
           "https://www.iabhishekshukla.com",
           "",
           "If this is not relevant, reply unsubscribe and I will not contact you again.",
-        ].join("\\n");
+        ].join("\n");
         const second = [
           `Hi ${firstName},`,
           "",
@@ -177,7 +177,7 @@ export async function POST(request: Request) {
           "https://www.iabhishekshukla.com",
           "",
           "If this is not relevant, reply unsubscribe and I will not contact you again.",
-        ].join("\\n");
+        ].join("\n");
         const due = [
           { step: 1, dueAt: now + 3 * 24 * 60 * 60 * 1000, body: common },
           { step: 2, dueAt: now + 7 * 24 * 60 * 60 * 1000, body: second },
