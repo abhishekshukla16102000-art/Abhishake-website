@@ -11,6 +11,7 @@ type Workspace = {
   activities: Row[];
   followups: Row[];
   suppressions: Row[];
+  automationPaused: boolean;
 };
 type OutreachStatus = {
   config?: { openAIConfigured?: boolean; zohoOAuthConfigured?: boolean; senderAddress?: string; model?: string };
@@ -102,6 +103,7 @@ export default function SpsCrm() {
       activities: data.activities ?? [],
       followups: data.followups ?? [],
       suppressions: data.suppressions ?? [],
+      automationPaused: data.automationPaused !== false,
     });
     try {
       const status = await api("/api/outreach") as unknown as OutreachStatus;
@@ -133,6 +135,18 @@ export default function SpsCrm() {
     } finally {
       setBusy(false);
     }
+  }
+
+  async function toggleAutomation() {
+    const nextPaused = !workspace.automationPaused;
+    setBusy(true); setError(""); setNotice("");
+    try {
+      const result = await api("/api/crm", "POST", { action: "pause-automation", paused: nextPaused });
+      setWorkspace((current) => ({ ...current, automationPaused: nextPaused }));
+      setNotice(String(result.message ?? (nextPaused ? "Automatic follow-ups paused." : "Automatic follow-ups enabled.")));
+    } catch (cause) {
+      setError(cause instanceof Error ? cause.message : "Could not change automatic follow-up setting.");
+    } finally { setBusy(false); }
   }
 
   async function refresh() {
@@ -451,6 +465,12 @@ export default function SpsCrm() {
             <span className={`rounded-full border px-3 py-2 text-xs ${outreach?.config?.openAIConfigured ? "border-emerald-500/30 bg-emerald-500/10 text-emerald-300" : "border-slate-700 bg-slate-900 text-slate-400"}`}>
               OpenAI drafts: {outreach?.config?.openAIConfigured ? "Ready" : "Not configured"}
             </span>
+            <span className={`rounded-full border px-3 py-2 text-xs ${workspace.automationPaused ? "border-amber-500/30 bg-amber-500/10 text-amber-200" : "border-emerald-500/30 bg-emerald-500/10 text-emerald-300"}`}>
+              Auto follow-ups: {workspace.automationPaused ? "Paused" : "Active"}
+            </span>
+            <button onClick={toggleAutomation} disabled={busy} className="rounded-full border border-amber-500/40 px-4 py-2 text-xs font-semibold text-amber-200 disabled:opacity-50">
+              {workspace.automationPaused ? "Enable follow-ups" : "Pause follow-ups"}
+            </button>
             {outreach?.sending && <span className="rounded-full border border-slate-700 bg-slate-900 px-3 py-2 text-xs text-slate-300">Emails today: {outreach.sending.sentToday ?? 0}/{outreach.sending.dailyLimit ?? 20}</span>}
             {outreach?.zoho?.connected && <button onClick={sendMailboxTest} disabled={busy} className="rounded-full border border-cyan-400/50 px-4 py-2 text-xs font-semibold text-cyan-200 disabled:opacity-50">Send mailbox test</button>}
             <button onClick={refresh} disabled={busy} className="rounded-full border border-slate-700 px-4 py-2 text-xs font-semibold hover:border-slate-500 disabled:opacity-50">Refresh</button>
