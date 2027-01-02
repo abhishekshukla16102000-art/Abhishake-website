@@ -60,7 +60,7 @@ The OAuth callback stores an encrypted refresh-token session in Firestore when t
 3. Confirm GitHub Actions is enabled for this repository.
 4. The workflow `.github/workflows/sps-crm-followups.yml` calls `https://www.iabhishekshukla.com/api/crm/automation` every 15 minutes. You can also start it manually from the Actions tab.
 
-The worker sends no more than one due follow-up per run and never sends to a suppressed address. It treats any matching inbound message as a reply and stops that lead's sequence. Review the Zoho Inbox and CRM activity history as part of daily sales operations.
+The schedule is offset to minutes 7, 22, 37 and 52 each hour to reduce queueing at the top of the hour. GitHub scheduled runs only execute from the default branch, can be delayed during high load, and may be disabled for a public repository after 60 days without repository activity. Enable/re-enable Actions and monitor the workflow in the Actions tab. The worker sends no more than one due follow-up per run and never sends to a suppressed address. It treats any matching inbound message as a reply and stops that lead's sequence. Review the Zoho Inbox and CRM activity history as part of daily sales operations.
 
 ## Important operating rules
 
