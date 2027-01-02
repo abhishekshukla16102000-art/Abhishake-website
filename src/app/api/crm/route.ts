@@ -95,11 +95,13 @@ export async function POST(request: Request) {
 
       if (collection === "leads") {
         const email = String(record.email ?? "").trim().toLowerCase();
-        if (!email || !validEmail(email)) return jsonError("A valid business email is required for a lead.");
-        if (await isSuppressed(email)) return jsonError("This email address is on the suppression list and cannot be contacted.", 409);
-        const existing = await listCrmRecords("leads", 1000);
-        if (existing.some((item) => String(item.email ?? "").toLowerCase() === email && item.archived !== true)) {
-          return jsonError("A lead with this email address already exists.", 409);
+        if (email && !validEmail(email)) return jsonError("Enter a valid business email or leave it blank until verified.");
+        if (email && await isSuppressed(email)) return jsonError("This email address is on the suppression list and cannot be contacted.", 409);
+        if (email) {
+          const existing = await listCrmRecords("leads", 1000);
+          if (existing.some((item) => String(item.email ?? "").toLowerCase() === email && item.archived !== true)) {
+            return jsonError("A lead with this email address already exists.", 409);
+          }
         }
         record.email = email;
       }
@@ -258,8 +260,14 @@ export async function PATCH(request: Request) {
 
     if (collection === "leads" && typeof patch.email === "string") {
       const email = patch.email.trim().toLowerCase();
-      if (!validEmail(email)) return jsonError("Enter a valid lead email.");
-      if (await isSuppressed(email)) return jsonError("This address is suppressed.", 409);
+      if (email && !validEmail(email)) return jsonError("Enter a valid lead email or leave it blank.");
+      if (email && await isSuppressed(email)) return jsonError("This address is suppressed.", 409);
+      if (email) {
+        const others = await listCrmRecords("leads", 1000);
+        if (others.some((item) => item.id !== id && String(item.email ?? "").toLowerCase() === email && item.archived !== true)) {
+          return jsonError("Another lead already uses this email address.", 409);
+        }
+      }
       patch.email = email;
     }
 
