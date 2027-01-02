@@ -61,6 +61,8 @@ export default function SpsCrm() {
   const [query, setQuery] = useState("");
   const [showLeadForm, setShowLeadForm] = useState(false);
   const [showDealForm, setShowDealForm] = useState(false);
+  const [editingLead, setEditingLead] = useState<Row | null>(null);
+  const [editLeadForm, setEditLeadForm] = useState({ contactName: "", title: "", email: "", phone: "" });
   const [selectedLead, setSelectedLead] = useState<Row | null>(null);
   const [emailSubject, setEmailSubject] = useState("Customer Support Partnership | SPS Nexus Tech");
   const [emailBody, setEmailBody] = useState("");
@@ -147,18 +149,23 @@ export default function SpsCrm() {
     event.preventDefault();
     setBusy(true); setError(""); setNotice("");
     try {
-      const accountResult = await api("/api/crm", "POST", {
-        action: "create",
-        collection: "accounts",
-        data: {
-          name: leadForm.companyName.trim(),
-          website: leadForm.website.trim(),
-          country: leadForm.country,
-          industry: leadForm.industry,
-          source: leadForm.source,
-          notes: leadForm.notes.trim(),
-        },
-      });
+      const existingAccount = workspace.accounts.find((item) =>
+        String(item.name ?? "").trim().toLowerCase() === leadForm.companyName.trim().toLowerCase()
+      );
+      const accountResult = existingAccount
+        ? { record: existingAccount }
+        : await api("/api/crm", "POST", {
+            action: "create",
+            collection: "accounts",
+            data: {
+              name: leadForm.companyName.trim(),
+              website: leadForm.website.trim(),
+              country: leadForm.country,
+              industry: leadForm.industry,
+              source: leadForm.source,
+              notes: leadForm.notes.trim(),
+            },
+          });
       const account = accountResult.record as Row;
       if (leadForm.contactName.trim()) {
         await api("/api/crm", "POST", {
@@ -304,6 +311,60 @@ export default function SpsCrm() {
     } finally { setBusy(false); }
   }
 
+  async function updateLead(event: React.FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (!editingLead) return;
+    setBusy(true); setError(""); setNotice("");
+    try {
+      const oldEmail = String(editingLead.email ?? "").toLowerCase();
+      const newEmail = editLeadForm.email.trim().toLowerCase();
+      await api("/api/crm", "PATCH", {
+        collection: "leads",
+        id: editingLead.id,
+        data: {
+          contactName: editLeadForm.contactName.trim(),
+          title: editLeadForm.title.trim(),
+          email: newEmail,
+          phone: editLeadForm.phone.trim(),
+        },
+      });
+      const existingContact = workspace.contacts.find((item) =>
+        item.accountId === editingLead.accountId &&
+        String(item.email ?? "").toLowerCase() === oldEmail
+      );
+      if (existingContact) {
+        await api("/api/crm", "PATCH", {
+          collection: "contacts",
+          id: existingContact.id,
+          data: {
+            name: editLeadForm.contactName.trim(),
+            title: editLeadForm.title.trim(),
+            email: newEmail,
+            phone: editLeadForm.phone.trim(),
+          },
+        });
+      } else if (editLeadForm.contactName.trim() || newEmail) {
+        await api("/api/crm", "POST", {
+          action: "create",
+          collection: "contacts",
+          data: {
+            accountId: String(editingLead.accountId ?? ""),
+            accountName: String(editingLead.companyName ?? ""),
+            name: editLeadForm.contactName.trim(),
+            title: editLeadForm.title.trim(),
+            email: newEmail,
+            phone: editLeadForm.phone.trim(),
+          },
+        });
+      }
+      setEditingLead(null);
+      await loadWorkspace();
+      setNotice("Lead and contact details updated.");
+    } catch (cause) {
+      setError(cause instanceof Error ? cause.message : "Could not update this lead.");
+    } finally { setBusy(false); }
+  }
+
   async function markReplied(lead: Row) {
     setBusy(true); setError(""); setNotice("");
     try {
@@ -413,13 +474,13 @@ export default function SpsCrm() {
               <select value={leadForm.industry} onChange={(e) => setLeadForm({ ...leadForm, industry: e.target.value })} className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-3 text-sm">{industries.map((item) => <option key={item}>{item}</option>)}</select>
               <input value={leadForm.contactName} onChange={(e) => setLeadForm({ ...leadForm, contactName: e.target.value })} className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-3 text-sm" placeholder="Decision-maker name" />
               <input value={leadForm.title} onChange={(e) => setLeadForm({ ...leadForm, title: e.target.value })} className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-3 text-sm" placeholder="Job title" />
-              <input required type="email" value={leadForm.email} onChange={(e) => setLeadForm({ ...leadForm, email: e.target.value })} className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-3 text-sm" placeholder="Verified business email *" />
+              <input type="email" value={leadForm.email} onChange={(e) => setLeadForm({ ...leadForm, email: e.target.value })} className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-3 text-sm" placeholder="Verified business email (optional)" />
               <input value={leadForm.phone} onChange={(e) => setLeadForm({ ...leadForm, phone: e.target.value })} className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-3 text-sm" placeholder="Phone (optional)" />
               <input value={leadForm.source} onChange={(e) => setLeadForm({ ...leadForm, source: e.target.value })} className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-3 text-sm" placeholder="Source (e.g. website research)" />
               <textarea value={leadForm.notes} onChange={(e) => setLeadForm({ ...leadForm, notes: e.target.value })} rows={3} className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-3 text-sm sm:col-span-2 lg:col-span-3" placeholder="Verified company context, source URL, qualification notes..." />
               <button type="submit" disabled={busy} className="rounded-full bg-cyan-300 px-5 py-3 text-sm font-semibold text-slate-950 disabled:opacity-50 sm:col-span-2 lg:col-span-3">{busy ? "Saving…" : "Save company, contact and lead"}</button>
             </form>
-            <p className="mt-3 text-xs text-slate-500">Only add verified business contact details. Do not guess personal emails. USA/UK only, and exclude BPOs, brokers, staffing firms and resellers from the client pipeline.</p>
+            <p className="mt-3 text-xs text-slate-500">Add a company before you know its decision-maker if needed. Only enter a verified business contact email; do not guess personal emails. USA/UK only, and exclude BPOs, brokers, staffing firms and resellers from the client pipeline.</p>
           </section>
         )}
 
@@ -447,7 +508,7 @@ export default function SpsCrm() {
                 ["Accounts", workspace.accounts.filter((x) => x.archived !== true).length],
                 ["Leads", workspace.leads.filter((x) => x.archived !== true).length],
                 ["Open deals", activeDeals.length],
-                ["Pipeline value", money(openPipeline, "USD")],
+                ["Pipeline value", Object.entries(activeDeals.reduce((totals, deal) => { const currency = String(deal.currency ?? "USD"); totals[currency] = (totals[currency] ?? 0) + Number(deal.value ?? 0); return totals; }, {} as Record<string, number>)).map(([currency, total]) => money(total, currency)).join(" · ") || "—"],
                 ["Follow-ups due", dueFollowups.length],
               ].map(([label, value]) => <div key={String(label)} className="rounded-2xl border border-slate-800 bg-slate-900/80 p-5"><p className="text-xs uppercase tracking-wider text-slate-500">{label}</p><p className="mt-3 text-2xl font-semibold tabular-nums">{value}</p></div>)}
             </div>
@@ -480,7 +541,7 @@ export default function SpsCrm() {
         {activeTab === "Leads" && (
           <section className="mt-6 rounded-2xl border border-slate-800 bg-slate-900 p-5">
             <div className="flex flex-wrap items-center justify-between gap-3"><h2 className="text-lg font-semibold">Leads and decision-makers</h2><input value={query} onChange={(e) => setQuery(e.target.value)} className="w-full max-w-xs rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm" placeholder="Search company, contact, email…" /></div>
-            <div className="mt-4 overflow-x-auto"><table className="w-full min-w-[1050px] text-left text-sm"><thead className="text-xs uppercase tracking-wider text-slate-500"><tr><th className="pb-3">Company / Contact</th><th className="pb-3">Country</th><th className="pb-3">Industry</th><th className="pb-3">Email</th><th className="pb-3">Status</th><th className="pb-3">Next action</th><th className="pb-3">Manage</th></tr></thead><tbody className="divide-y divide-slate-800">{filteredLeads.filter((x) => x.archived !== true).map((lead) => <tr key={lead.id}><td className="py-3"><p className="font-medium">{String(lead.companyName ?? "—")}</p><p className="mt-1 text-xs text-slate-500">{String(lead.contactName ?? "Contact not added")} · {String(lead.title ?? "")}</p></td><td className="py-3 text-slate-400">{String(lead.country ?? "—")}</td><td className="py-3 text-slate-400">{String(lead.industry ?? "—")}</td><td className="py-3 text-slate-300">{String(lead.email ?? "—")}</td><td className="py-3"><span className={`rounded-full border px-2.5 py-1 text-[11px] ${statusClass(lead.status)}`}>{String(lead.status ?? "new")}</span></td><td className="py-3 text-slate-400">{dateLabel(lead.lastContactedAt)}</td><td className="py-3"><div className="flex flex-wrap gap-2"><button onClick={() => { setSelectedLead(lead); setEmailContext(String(lead.notes ?? "")); setEmailBody(""); setConfirmedContact(false); }} className="text-xs font-semibold text-cyan-300">Email</button><button onClick={() => void markReplied(lead)} className="text-xs text-slate-300">Replied</button><button onClick={() => void suppressLead(lead)} className="text-xs text-rose-300">Do not contact</button></div></td></tr>)}</tbody></table>{!filteredLeads.length && <p className="py-10 text-center text-sm text-slate-500">No matching leads.</p>}</div>
+            <div className="mt-4 overflow-x-auto"><table className="w-full min-w-[1050px] text-left text-sm"><thead className="text-xs uppercase tracking-wider text-slate-500"><tr><th className="pb-3">Company / Contact</th><th className="pb-3">Country</th><th className="pb-3">Industry</th><th className="pb-3">Email</th><th className="pb-3">Status</th><th className="pb-3">Next action</th><th className="pb-3">Manage</th></tr></thead><tbody className="divide-y divide-slate-800">{filteredLeads.filter((x) => x.archived !== true).map((lead) => <tr key={lead.id}><td className="py-3"><p className="font-medium">{String(lead.companyName ?? "—")}</p><p className="mt-1 text-xs text-slate-500">{String(lead.contactName ?? "Contact not added")} · {String(lead.title ?? "")}</p></td><td className="py-3 text-slate-400">{String(lead.country ?? "—")}</td><td className="py-3 text-slate-400">{String(lead.industry ?? "—")}</td><td className="py-3 text-slate-300">{String(lead.email ?? "—")}</td><td className="py-3"><span className={`rounded-full border px-2.5 py-1 text-[11px] ${statusClass(lead.status)}`}>{String(lead.status ?? "new")}</span></td><td className="py-3 text-slate-400">{dateLabel(lead.lastContactedAt)}</td><td className="py-3"><div className="flex flex-wrap gap-2"><button onClick={() => { setEditingLead(lead); setEditLeadForm({ contactName: String(lead.contactName ?? ""), title: String(lead.title ?? ""), email: String(lead.email ?? ""), phone: String(lead.phone ?? "") }); }} className="text-xs font-semibold text-slate-200">Edit</button><button disabled={!String(lead.email ?? "").trim()} onClick={() => { setSelectedLead(lead); setEmailContext(String(lead.notes ?? "")); setEmailBody(""); setConfirmedContact(false); }} className="text-xs font-semibold text-cyan-300 disabled:cursor-not-allowed disabled:text-slate-600">{String(lead.email ?? "").trim() ? "Email" : "Add email first"}</button><button onClick={() => void markReplied(lead)} className="text-xs text-slate-300">Replied</button><button onClick={() => void suppressLead(lead)} className="text-xs text-rose-300">Do not contact</button></div></td></tr>)}</tbody></table>{!filteredLeads.length && <p className="py-10 text-center text-sm text-slate-500">No matching leads.</p>}</div>
           </section>
         )}
 
@@ -505,6 +566,25 @@ export default function SpsCrm() {
             <h2 className="text-lg font-semibold">Email and activity history</h2>
             <div className="mt-4 divide-y divide-slate-800">{[...workspace.activities].sort((a,b) => Number(b.occurredAt)-Number(a.occurredAt)).slice(0,100).map((item) => <div key={item.id} className="flex flex-col gap-2 py-4 sm:flex-row sm:items-center sm:justify-between"><div className="min-w-0"><p className="truncate text-sm font-medium">{String(item.subject ?? item.type ?? "Activity")}</p><p className="mt-1 truncate text-xs text-slate-500">{String(item.recipient ?? item.leadId ?? "")} · {String(item.direction ?? "")}</p></div><div className="flex items-center gap-3"><span className={`rounded-full border px-2.5 py-1 text-[11px] ${statusClass(item.result)}`}>{String(item.result ?? "logged")}</span><span className="text-xs text-slate-500">{dateLabel(item.occurredAt)}</span></div></div>)}{!workspace.activities.length && <p className="py-10 text-center text-sm text-slate-500">Email sends and CRM actions will appear here.</p>}</div>
           </section>
+        )}
+
+        {editingLead && (
+          <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-3 sm:p-6">
+            <section className="w-full max-w-xl rounded-3xl border border-slate-700 bg-slate-950 p-6 shadow-2xl">
+              <div className="flex items-start justify-between gap-3">
+                <div><p className="text-xs font-bold uppercase tracking-wider text-cyan-300">Update decision-maker</p><h2 className="mt-2 text-xl font-semibold">{String(editingLead.companyName ?? "Lead")}</h2></div>
+                <button onClick={() => setEditingLead(null)} className="text-sm text-slate-400">Close</button>
+              </div>
+              <form onSubmit={updateLead} className="mt-5 grid gap-3">
+                <input value={editLeadForm.contactName} onChange={(e) => setEditLeadForm({ ...editLeadForm, contactName: e.target.value })} className="rounded-xl border border-slate-700 bg-slate-900 px-3 py-3 text-sm" placeholder="Decision-maker name" />
+                <input value={editLeadForm.title} onChange={(e) => setEditLeadForm({ ...editLeadForm, title: e.target.value })} className="rounded-xl border border-slate-700 bg-slate-900 px-3 py-3 text-sm" placeholder="Job title" />
+                <input type="email" value={editLeadForm.email} onChange={(e) => setEditLeadForm({ ...editLeadForm, email: e.target.value })} className="rounded-xl border border-slate-700 bg-slate-900 px-3 py-3 text-sm" placeholder="Verified business email (optional)" />
+                <input value={editLeadForm.phone} onChange={(e) => setEditLeadForm({ ...editLeadForm, phone: e.target.value })} className="rounded-xl border border-slate-700 bg-slate-900 px-3 py-3 text-sm" placeholder="Phone (optional)" />
+                <button type="submit" disabled={busy} className="mt-2 rounded-full bg-cyan-300 px-5 py-3 text-sm font-semibold text-slate-950 disabled:opacity-50">{busy ? "Saving…" : "Save contact details"}</button>
+              </form>
+              <p className="mt-3 text-xs leading-5 text-slate-500">A verified business email is required before the CRM can send to this lead.</p>
+            </section>
+          </div>
         )}
 
         {selectedLead && (
