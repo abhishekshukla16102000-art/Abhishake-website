@@ -256,6 +256,18 @@ export default function SpsCrm() {
     }
   }
 
+  async function sendMailboxTest() {
+    setBusy(true); setError(""); setNotice("");
+    try {
+      const sender = String(outreach?.config?.senderAddress ?? "sales@iabhishekshukla.com");
+      const result = await api("/api/outreach", "POST", { action: "test", to: sender });
+      setNotice(String(result.message ?? "Test email accepted by Zoho."));
+      await loadWorkspace();
+    } catch (cause) {
+      setError(cause instanceof Error ? cause.message : "The mailbox test failed.");
+    } finally { setBusy(false); }
+  }
+
   async function generateDraft() {
     if (!selectedLead) return;
     setBusy(true); setError(""); setNotice("");
@@ -436,6 +448,11 @@ export default function SpsCrm() {
             <span className={`rounded-full border px-3 py-2 text-xs ${outreach?.zoho?.connected ? "border-emerald-500/30 bg-emerald-500/10 text-emerald-300" : "border-amber-500/30 bg-amber-500/10 text-amber-200"}`}>
               Zoho Mail: {outreach?.zoho?.connected ? "Connected" : "Not connected"}
             </span>
+            <span className={`rounded-full border px-3 py-2 text-xs ${outreach?.config?.openAIConfigured ? "border-emerald-500/30 bg-emerald-500/10 text-emerald-300" : "border-slate-700 bg-slate-900 text-slate-400"}`}>
+              OpenAI drafts: {outreach?.config?.openAIConfigured ? "Ready" : "Not configured"}
+            </span>
+            {outreach?.sending && <span className="rounded-full border border-slate-700 bg-slate-900 px-3 py-2 text-xs text-slate-300">Emails today: {outreach.sending.sentToday ?? 0}/{outreach.sending.dailyLimit ?? 20}</span>}
+            {outreach?.zoho?.connected && <button onClick={sendMailboxTest} disabled={busy} className="rounded-full border border-cyan-400/50 px-4 py-2 text-xs font-semibold text-cyan-200 disabled:opacity-50">Send mailbox test</button>}
             <button onClick={refresh} disabled={busy} className="rounded-full border border-slate-700 px-4 py-2 text-xs font-semibold hover:border-slate-500 disabled:opacity-50">Refresh</button>
             <button onClick={() => { setAuthorised(false); setWorkspace(emptyWorkspace); setAdminToken(""); }} className="rounded-full border border-slate-700 px-4 py-2 text-xs font-semibold text-slate-300 hover:border-slate-500">Lock</button>
           </div>
