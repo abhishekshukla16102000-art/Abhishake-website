@@ -51,7 +51,13 @@ async function cancelQueuedFollowups(leadId: string, reason: string) {
 
 async function workspace() {
   const [accounts, leads, contacts, deals, activities, followups, suppressions, automationSettings] = await Promise.all([
-    ...collections.map((collection) => listCrmRecords(collection, 500)),
+    listCrmRecords("accounts", 500),
+    listCrmRecords("leads", 500),
+    listCrmRecords("contacts", 500),
+    listCrmRecords("deals", 500),
+    listCrmRecords("activities", 500),
+    listCrmRecords("followups", 500),
+    listCrmRecords("suppressions", 500),
     getCrmRecord("private_settings", "crm_automation"),
   ]);
   return {
