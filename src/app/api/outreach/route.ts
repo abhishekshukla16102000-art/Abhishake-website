@@ -67,6 +67,7 @@ async function generateDraft(company: string, context: string) {
     },
     body: JSON.stringify({
       model,
+      store: false,
       input: [
         {
           role: "system",
