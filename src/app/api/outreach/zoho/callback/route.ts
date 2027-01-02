@@ -1,4 +1,5 @@
 import { timingSafeEqual } from "node:crypto";
+import { saveZohoServerSession } from "@/lib/crmStore";
 import {
   OUTREACH_FROM_ADDRESS,
   ZOHO_ACCOUNTS_BASE_URL,
@@ -22,7 +23,7 @@ function sameState(a: string, b: string) {
 }
 
 function returnToAdmin(request: Request, state: string) {
-  const url = new URL("/sps-outreach-admin", request.url);
+  const url = new URL("/sps-crm", request.url);
   url.searchParams.set("zoho", state);
   return url;
 }
@@ -92,6 +93,10 @@ export async function GET(request: Request) {
       sentToday: 0,
       lastExternalSendAt: 0,
     };
+
+    if (process.env.FIREBASE_SERVICE_ACCOUNT_JSON) {
+      await saveZohoServerSession(session);
+    }
 
     return redirectWithCookies(returnToAdmin(request, "connected"), [
       cookieHeader(ZOHO_SESSION_COOKIE, encryptSession(session), 60 * 60 * 24 * 30),
