@@ -9,7 +9,7 @@ This branch adds the private CRM at `/sps-crm`. It does not change the public we
 - OpenAI API for optional business-email drafts. The model is configurable with `OPENAI_MODEL`.
 - Zoho Mail OAuth and the Zoho Mail Messages API for delivery from `sales@iabhishekshukla.com`.
 - GitHub Actions runs the protected follow-up worker every 15 minutes. The worker sends at most one queued follow-up per run, enforces the existing 20-message India-day limit and five-minute cooldown, and stops sequences after a matching inbound reply or suppression.
-- The first email is always reviewed and sent individually. A separate approval checkbox is required before two automated follow-ups are queued.
+- The first email is always reviewed and sent individually. A separate approval checkbox is required before two automated follow-ups are queued. Global follow-up automation starts paused and must be explicitly enabled in the CRM.
 
 ## Required server environment variables
 
@@ -26,7 +26,7 @@ Add these in the website's Vercel project settings. Use Production and Preview e
 | `ZOHO_CLIENT_SECRET` | Zoho API Console OAuth client secret. |
 | `OUTREACH_FROM_ADDRESS` | `sales@iabhishekshukla.com`. Zoho must list this address as a valid sender on the authorised mailbox. |
 | `OPENAI_API_KEY` | OpenAI API key for email-draft generation. |
-| `OPENAI_MODEL` | Optional model override. Default: `gpt-6.3-astra`. |
+| `OPENAI_MODEL` | Optional model override. Default: `gpt-6-luna`. |
 
 Do not add any of these values to source files, commits, screenshots, or chat messages. Do not use the browser Firebase config/API key as a service-account credential.
 
@@ -60,7 +60,7 @@ The OAuth callback stores an encrypted refresh-token session in Firestore when t
 3. Confirm GitHub Actions is enabled for this repository.
 4. The workflow `.github/workflows/sps-crm-followups.yml` calls `https://www.iabhishekshukla.com/api/crm/automation` every 15 minutes. You can also start it manually from the Actions tab.
 
-The schedule is offset to minutes 7, 22, 37 and 52 each hour to reduce queueing at the top of the hour. GitHub scheduled runs only execute from the default branch, can be delayed during high load, and may be disabled for a public repository after 60 days without repository activity. Enable/re-enable Actions and monitor the workflow in the Actions tab. The worker sends no more than one due follow-up per run and never sends to a suppressed address. It treats any matching inbound message as a reply and stops that lead's sequence. Review the Zoho Inbox and CRM activity history as part of daily sales operations.
+The schedule is offset to minutes 7, 22, 37 and 52 each hour to reduce queueing at the top of the hour. GitHub scheduled runs only execute from the default branch, can be delayed during high load, and may be disabled for a public repository after 60 days without repository activity. Enable/re-enable Actions and monitor the workflow in the Actions tab. The worker sends no more than one due follow-up per run, remains globally paused until you enable it from the CRM, and never sends to a suppressed address. It treats any matching inbound message as a reply and stops that lead's sequence. Review the Zoho Inbox and CRM activity history as part of daily sales operations.
 
 ## Important operating rules
 
