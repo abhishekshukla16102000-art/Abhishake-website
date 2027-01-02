@@ -50,10 +50,14 @@ async function cancelQueuedFollowups(leadId: string, reason: string) {
 }
 
 async function workspace() {
-  const [accounts, leads, contacts, deals, activities, followups, suppressions] = await Promise.all(
-    collections.map((collection) => listCrmRecords(collection, 500)),
-  );
-  return { accounts, leads, contacts, deals, activities, followups, suppressions };
+  const [accounts, leads, contacts, deals, activities, followups, suppressions, automationSettings] = await Promise.all([
+    ...collections.map((collection) => listCrmRecords(collection, 500)),
+    getCrmRecord("private_settings", "crm_automation"),
+  ]);
+  return {
+    accounts, leads, contacts, deals, activities, followups, suppressions,
+    automationPaused: automationSettings?.paused !== false,
+  };
 }
 
 export async function GET(request: Request) {
@@ -86,6 +90,18 @@ export async function POST(request: Request) {
   }
 
   try {
+    if (payload.action === "pause-automation") {
+      if (typeof payload.paused !== "boolean") return jsonError("The automation pause state must be true or false.");
+      const saved = await saveCrmRecord("private_settings", {
+        paused: payload.paused,
+        changedAt: Date.now(),
+      }, "crm_automation");
+      return Response.json({
+        paused: saved.paused === true,
+        message: saved.paused === true ? "Automatic follow-ups paused." : "Automatic follow-ups enabled.",
+      }, { headers: { "Cache-Control": "private, no-store" } });
+    }
+
     if (payload.action === "create") {
       const collection = payload.collection;
       if (!validCollection(collection)) return jsonError("Choose a valid CRM module.");
