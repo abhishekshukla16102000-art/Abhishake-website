@@ -20,7 +20,7 @@ type OutreachStatus = {
 };
 
 const emptyWorkspace: Workspace = {
-  accounts: [], leads: [], contacts: [], deals: [], activities: [], followups: [], suppressions: [],
+  accounts: [], leads: [], contacts: [], deals: [], activities: [], followups: [], suppressions: [], automationPaused: true,
 };
 const stages = ["Qualification", "Needs Analysis", "Solution Fit", "Proposal Sent", "Negotiation", "Closed Won", "Closed Lost"];
 const industries = ["E-commerce / DTC", "Travel / Hospitality", "Logistics / Courier", "Home / Field Services", "Education / Training", "Other"];
@@ -121,6 +121,7 @@ export default function SpsCrm() {
         accounts: data.accounts ?? [], leads: data.leads ?? [], contacts: data.contacts ?? [],
         deals: data.deals ?? [], activities: data.activities ?? [], followups: data.followups ?? [],
         suppressions: data.suppressions ?? [],
+        automationPaused: data.automationPaused !== false,
       });
       try {
         setOutreach(await api("/api/outreach") as unknown as OutreachStatus);
