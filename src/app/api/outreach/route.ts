@@ -42,7 +42,7 @@ function getSession(request: Request) {
 async function generateDraft(company: string, context: string) {
   const apiKey = process.env.OPENAI_API_KEY;
   if (!apiKey) throw new Error("OPENAI_API_KEY is not configured in the server environment.");
-  const model = process.env.OPENAI_MODEL || "gpt-6.3-astra";
+  const model = process.env.OPENAI_MODEL || "gpt-6-luna";
 
   const prompt = [
     `Company name: ${company}`,
@@ -134,7 +134,7 @@ export async function GET(request: Request) {
       zohoOAuthConfigured: hasZohoOAuth,
       openAIConfigured: hasOpenAI,
       senderAddress: OUTREACH_FROM_ADDRESS,
-      model: process.env.OPENAI_MODEL || "gpt-6.3-astra",
+      model: process.env.OPENAI_MODEL || "gpt-6-luna",
     },
     zoho: { connected: zohoConnected, message: connectionMessage },
     sending: {
