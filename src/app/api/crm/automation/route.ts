@@ -101,6 +101,11 @@ export async function POST(request: Request) {
   if (!isCrmDatabaseConfigured()) return jsonError("CRM database is not configured.", 503);
 
   try {
+    const automationSettings = await getCrmRecord("private_settings", "crm_automation");
+    if (automationSettings?.paused !== false) {
+      return Response.json({ processed: 0, message: "Automatic follow-ups are globally paused." }, { headers: { "Cache-Control": "private, no-store" } });
+    }
+
     const session = await getZohoServerSession();
     if (!session) return jsonError("Zoho Mail is not connected for scheduled sending. Reconnect the mailbox from the CRM.", 409);
 
