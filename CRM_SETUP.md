@@ -26,7 +26,7 @@ Add these in the website's Vercel project settings. Use Production and Preview e
 | `ZOHO_CLIENT_SECRET` | Zoho API Console OAuth client secret. |
 | `OUTREACH_FROM_ADDRESS` | `sales@iabhishekshukla.com`. Zoho must list this address as a valid sender on the authorised mailbox. |
 | `OPENAI_API_KEY` | OpenAI API key for email-draft generation. |
-| `OPENAI_MODEL` | Optional model override. Default: `gpt-6-luna`. |
+| `OPENAI_MODEL` | Optional model override. Default: `gpt-6.3-astra`. |
 
 Do not add any of these values to source files, commits, screenshots, or chat messages. Do not use the browser Firebase config/API key as a service-account credential.
 
