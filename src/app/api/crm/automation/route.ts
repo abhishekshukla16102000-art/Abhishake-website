@@ -171,14 +171,30 @@ export async function POST(request: Request) {
         continue;
       }
 
-      const result = await sendZohoMessage({
-        accessToken,
-        accountId: session.accountId,
-        fromAddress: OUTREACH_FROM_ADDRESS,
-        toAddress: recipient,
-        subject: String(followup.subject ?? "Following up | SPS Nexus Tech"),
-        content: String(followup.body ?? ""),
-      });
+      await saveCrmRecord("followups", {
+        ...followup,
+        status: "sending",
+        attemptedAt: Date.now(),
+      }, followup.id);
+      let result: Record<string, unknown>;
+      try {
+        result = await sendZohoMessage({
+          accessToken,
+          accountId: session.accountId,
+          fromAddress: OUTREACH_FROM_ADDRESS,
+          toAddress: recipient,
+          subject: String(followup.subject ?? "Following up | SPS Nexus Tech"),
+          content: String(followup.body ?? ""),
+        });
+      } catch (error) {
+        await saveCrmRecord("followups", {
+          ...followup,
+          status: "failed",
+          failedAt: Date.now(),
+          failureReason: error instanceof Error ? error.message.slice(0, 300) : "Zoho send failed",
+        }, followup.id);
+        throw error;
+      }
       const now = Date.now();
       await saveCrmRecord("followups", {
         ...followup,
