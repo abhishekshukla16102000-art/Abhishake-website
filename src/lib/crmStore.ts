@@ -227,7 +227,7 @@ export async function getCrmRecord(collection: string, id: string): Promise<CrmR
 export async function saveCrmRecord(
   collection: string,
   data: Record<string, unknown>,
-  id = randomUUID(),
+  id: string = randomUUID(),
 ): Promise<CrmRecord> {
   safeCollection(collection);
   if (!id || id.includes("/")) throw new Error("Invalid record ID.");
