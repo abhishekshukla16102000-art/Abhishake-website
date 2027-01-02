@@ -5,7 +5,7 @@ import { useState } from "react";
 type OutreachStatus = {
   config: {
     zohoOAuthConfigured: boolean;
-    openRouterConfigured: boolean;
+    openAIConfigured: boolean;
     senderAddress: string;
     model: string;
   };
@@ -167,7 +167,7 @@ export default function SpsOutreachAdmin() {
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-300">SPS NEXUS TECH · Private tool</p>
           <h1 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Outreach workspace</h1>
           <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-300">
-            OpenRouter prepares a draft. Zoho Mail sends it from your business mailbox. Each message is reviewed and sent to one address at a time.
+            OpenAI prepares a draft. Zoho Mail sends it from your business mailbox. Each message is reviewed and sent to one address at a time.
           </p>
         </div>
 
@@ -193,8 +193,8 @@ export default function SpsOutreachAdmin() {
           <>
             <section className="grid gap-3 sm:grid-cols-3">
               <div className="rounded-2xl border border-slate-700 bg-slate-900 p-4">
-                <p className="text-xs text-slate-400">OpenRouter</p>
-                <p className="mt-2 text-sm font-semibold">{status?.config.openRouterConfigured ? "Configured" : "API key missing"}</p>
+                <p className="text-xs text-slate-400">OpenAI</p>
+                <p className="mt-2 text-sm font-semibold">{status?.config.openAIConfigured ? "Configured" : "API key missing"}</p>
                 <p className="mt-1 text-xs text-slate-400">{status?.config.model}</p>
               </div>
               <div className="rounded-2xl border border-slate-700 bg-slate-900 p-4">
@@ -247,8 +247,8 @@ export default function SpsOutreachAdmin() {
                 <textarea id="outreach-context" rows={3} value={context} onChange={(event) => setContext(event.target.value)} className="mt-2 w-full rounded-xl border border-slate-600 bg-slate-950 px-4 py-3 text-sm outline-none focus:border-cyan-400" placeholder="Paste a short factual description from the company's website or contact page. Do not include private customer data." />
               </div>
 
-              <button onClick={generateDraft} disabled={busy || !company.trim() || !status?.config.openRouterConfigured} className="mt-4 rounded-full border border-cyan-400/60 px-5 py-3 text-sm font-semibold text-cyan-200 disabled:cursor-not-allowed disabled:opacity-50">
-                {busy ? "Working…" : "Generate draft with OpenRouter"}
+              <button onClick={generateDraft} disabled={busy || !company.trim() || !status?.config.openAIConfigured} className="mt-4 rounded-full border border-cyan-400/60 px-5 py-3 text-sm font-semibold text-cyan-200 disabled:cursor-not-allowed disabled:opacity-50">
+                {busy ? "Working…" : "Generate draft with OpenAI"}
               </button>
 
               <div className="mt-6">
