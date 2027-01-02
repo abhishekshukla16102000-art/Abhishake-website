@@ -176,6 +176,11 @@ export async function POST(request: Request) {
         continue;
       }
 
+      const latestSettings = await getCrmRecord("private_settings", "crm_automation");
+      if (latestSettings?.paused !== false) {
+        return Response.json({ processed: 0, repliesStopped, message: "Automatic follow-ups were paused before delivery." }, { headers: { "Cache-Control": "private, no-store" } });
+      }
+
       await saveCrmRecord("followups", {
         ...followup,
         status: "sending",
